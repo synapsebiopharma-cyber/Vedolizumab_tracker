@@ -1,9 +1,63 @@
 {
-  "last_updated": "2026-11-29 16:32:11 IST",
+  "last_updated": "2026-11-30 08:48:39 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "HK inno.N’s K-CAB becomes first Korean P-CAB approved in Vietnam",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34032",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "11.30 15:17",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Onconic’s GERD drug Jaqbo wins China approval, triggering $5 million milestone",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34027",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "11.30 14:27",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Samyang Biopharm targets cystic fibrosis with dual-RNA therapy",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34025",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "11.30 12:59",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "Innovo Therapeutics aims to fund most R&D costs through business revenue by 2030",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34023",
+          "category": "Bio",
+          "author": "Kwon Min-seon",
+          "date": "11.30 11:07",
+          "new": false,
+          "tag": "Financial"
+        },
+        {
+          "title": "Celltrion looks to China to diversify beyond biosimilars",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34020",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "11.30 10:51",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "LucasBio wins Korean orphan drug designation for BK virus-targeted T-cell therapy",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34021",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "11.30 10:37",
+          "new": false,
+          "tag": "Pipeline"
+        },
         {
           "title": "Celltrion builds case for 2027 Japan launch of Remsima SC with 44-week data",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34015",
@@ -20,88 +74,7 @@
           "author": "Kim Ji-hye",
           "date": "11.27 16:11",
           "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "GC Cell sells 100,000 packs of personalized cancer therapy since 2007 approval",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34014",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "11.27 15:55",
-          "new": false,
           "tag": "Other"
-        },
-        {
-          "title": "Hanmi targets muscle loss as it expands obesity drug research beyond GLP-1",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34017",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "11.27 15:24",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Samsung Bioepis taps Chinese biotech for next-generation protein degradation technology",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34012",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "11.27 15:16",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "CG MedTech takes human tissue CDMO business commercial with Raycia launch",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34016",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "11.27 14:55",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Ferring to test Peptron’s long-acting injectable technology on its drug candidates",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34011",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "11.27 11:22",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Pfizer brings 1st maternal RSV vaccine to Korea, challenging antibody shots",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34008",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "11.27 10:07",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Targeted drug makes thyroid cancer cells more invasive, but combination reverses effect: Yonsei study",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34000",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "11.26 16:17",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Numeco wins Colombian approval for botulinum toxin product Newlux",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=33999",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "11.26 16:08",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Handok’s Tenelia improves glycemic control as add-on therapy in phase 3 trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34004",
-          "category": "Pharma",
-          "author": "Kwon Min-seon",
-          "date": "11.26 16:04",
-          "new": false,
-          "tag": "Clinical Trial"
         }
       ]
     }
