@@ -1,9 +1,18 @@
 {
-  "last_updated": "2026-11-30 08:48:39 IST",
+  "last_updated": "2026-11-30 20:33:09 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Study highlights need for early cholesterol monitoring in Rinvoq patients",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34037",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "11.30 17:36",
+          "new": false,
+          "tag": "Other"
+        },
         {
           "title": "HK inno.N’s K-CAB becomes first Korean P-CAB approved in Vietnam",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34032",
@@ -38,7 +47,7 @@
           "author": "Kwon Min-seon",
           "date": "11.30 11:07",
           "new": false,
-          "tag": "Financial"
+          "tag": "Other"
         },
         {
           "title": "Celltrion looks to China to diversify beyond biosimilars",
@@ -66,15 +75,6 @@
           "date": "11.27 16:51",
           "new": false,
           "tag": "Clinical Trial"
-        },
-        {
-          "title": "Cholesterol rises within 4 weeks of upadacitinib treatment, Korean study finds",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34013",
-          "category": "Hospital",
-          "author": "Kim Ji-hye",
-          "date": "11.27 16:11",
-          "new": false,
-          "tag": "Other"
         }
       ]
     }
