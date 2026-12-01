@@ -1,9 +1,81 @@
 {
-  "last_updated": "2026-11-30 20:33:09 IST",
+  "last_updated": "2026-12-01 16:23:36 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Samsung Bioepis’ Stelara biosimilar adds ulcerative colitis indication in Europe",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34050",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.01 16:26",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Korea ends prior approval for aHUS drugs, but reimbursement risks still delay care",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34048",
+          "category": "Pharma",
+          "author": "Koh Jung Min",
+          "date": "12.01 15:49",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "Patient group welcomes Rimqarto coverage, urges reimbursement for 2nd-line CAR-T therapy",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34047",
+          "category": "People",
+          "author": "Song Soo-youn",
+          "date": "12.01 15:08",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "Korea weighs real-world evidence for approval of drug-digital therapy combinations",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34046",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.01 14:48",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "Korea’s aging population strengthens case for publicly funded RSV vaccination: expert",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34045",
+          "category": "Pharma",
+          "author": "Koh Jung Min",
+          "date": "12.01 14:35",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "Neuracle Science eyes phase 2b hearing loss trial after early efficacy signal",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34044",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.01 14:22",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "Prazer Therapeutics taps former Yuhan research chief behind Leclaza to lead R&D",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34042",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.01 13:50",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "HK inno.N partners with Kakao Healthcare to sell Dexcom G7 glucose monitors",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34039",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.01 11:04",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "Study highlights need for early cholesterol monitoring in Rinvoq patients",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34037",
@@ -12,69 +84,6 @@
           "date": "11.30 17:36",
           "new": false,
           "tag": "Other"
-        },
-        {
-          "title": "HK inno.N’s K-CAB becomes first Korean P-CAB approved in Vietnam",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34032",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "11.30 15:17",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Onconic’s GERD drug Jaqbo wins China approval, triggering $5 million milestone",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34027",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "11.30 14:27",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Samyang Biopharm targets cystic fibrosis with dual-RNA therapy",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34025",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "11.30 12:59",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Innovo Therapeutics aims to fund most R&D costs through business revenue by 2030",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34023",
-          "category": "Bio",
-          "author": "Kwon Min-seon",
-          "date": "11.30 11:07",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Celltrion looks to China to diversify beyond biosimilars",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34020",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "11.30 10:51",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "LucasBio wins Korean orphan drug designation for BK virus-targeted T-cell therapy",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34021",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "11.30 10:37",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Celltrion builds case for 2027 Japan launch of Remsima SC with 44-week data",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34015",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "11.27 16:51",
-          "new": false,
-          "tag": "Clinical Trial"
         }
       ]
     }
