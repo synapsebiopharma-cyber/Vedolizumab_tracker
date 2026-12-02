@@ -1,9 +1,27 @@
 {
-  "last_updated": "2026-12-01 16:23:36 IST",
+  "last_updated": "2026-12-02 04:53:30 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Pharos iBio highlights Johns Hopkins findings on lasmotinib’s potential against drug-resistant AML",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34057",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.02 13:18",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "Gilead’s Trodelvy wins Korean approval for 1st-line treatment of advanced triple-negative breast cancer",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34053",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.02 10:09",
+          "new": false,
+          "tag": "FDA Approval"
+        },
         {
           "title": "Samsung Bioepis’ Stelara biosimilar adds ulcerative colitis indication in Europe",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34050",
@@ -12,42 +30,6 @@
           "date": "12.01 16:26",
           "new": false,
           "tag": "FDA Approval"
-        },
-        {
-          "title": "Korea ends prior approval for aHUS drugs, but reimbursement risks still delay care",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34048",
-          "category": "Pharma",
-          "author": "Koh Jung Min",
-          "date": "12.01 15:49",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Patient group welcomes Rimqarto coverage, urges reimbursement for 2nd-line CAR-T therapy",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34047",
-          "category": "People",
-          "author": "Song Soo-youn",
-          "date": "12.01 15:08",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Korea weighs real-world evidence for approval of drug-digital therapy combinations",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34046",
-          "category": "Policy",
-          "author": "Kwon Min-seon",
-          "date": "12.01 14:48",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Korea’s aging population strengthens case for publicly funded RSV vaccination: expert",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34045",
-          "category": "Pharma",
-          "author": "Koh Jung Min",
-          "date": "12.01 14:35",
-          "new": false,
-          "tag": "Other"
         },
         {
           "title": "Neuracle Science eyes phase 2b hearing loss trial after early efficacy signal",
@@ -59,15 +41,6 @@
           "tag": "Clinical Trial"
         },
         {
-          "title": "Prazer Therapeutics taps former Yuhan research chief behind Leclaza to lead R&D",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34042",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 13:50",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
           "title": "HK inno.N partners with Kakao Healthcare to sell Dexcom G7 glucose monitors",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34039",
           "category": "Device/ICT",
@@ -75,15 +48,6 @@
           "date": "12.01 11:04",
           "new": false,
           "tag": "Collaboration"
-        },
-        {
-          "title": "Study highlights need for early cholesterol monitoring in Rinvoq patients",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34037",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "11.30 17:36",
-          "new": false,
-          "tag": "Other"
         }
       ]
     }
