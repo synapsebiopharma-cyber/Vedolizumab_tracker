@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 04:53:30 IST",
+  "last_updated": "2026-12-02 21:48:47 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
@@ -11,7 +11,7 @@
           "author": "Kim Yoon-mi",
           "date": "12.02 13:18",
           "new": false,
-          "tag": "Pipeline"
+          "tag": "Clinical Trial"
         },
         {
           "title": "Gilead’s Trodelvy wins Korean approval for 1st-line treatment of advanced triple-negative breast cancer",
@@ -29,25 +29,7 @@
           "author": "Kim Yoon-mi",
           "date": "12.01 16:26",
           "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Neuracle Science eyes phase 2b hearing loss trial after early efficacy signal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34044",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 14:22",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "HK inno.N partners with Kakao Healthcare to sell Dexcom G7 glucose monitors",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34039",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 11:04",
-          "new": false,
-          "tag": "Collaboration"
+          "tag": "Pipeline"
         }
       ]
     }

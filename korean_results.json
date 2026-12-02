@@ -1,9 +1,73 @@
 {
-  "last_updated": "2026-12-02 04:53:30 IST",
+  "last_updated": "2026-12-02 21:48:47 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Same air pollution, unequal asthma risks: Korean study highlights health disparities",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34065",
+          "category": "Hospital",
+          "author": "Kim Eun-young",
+          "date": "12.02 17:05",
+          "new": false
+        },
+        {
+          "title": "Samsung Biologics targets 40% water reuse by 2030 as CDP gives it top marks again",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34064",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.02 16:42",
+          "new": false
+        },
+        {
+          "title": "[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34063",
+          "category": "Hospital",
+          "author": "Koh Jung Min",
+          "date": "12.02 16:27",
+          "new": false
+        },
+        {
+          "title": "Korea’s GLP-1 obesity drug supply hits $1.86 billion as HIRA steps up oversight",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34062",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.02 16:21",
+          "new": false
+        },
+        {
+          "title": "Darzalex coverage gap leaves transplant-ineligible myeloma patients paying full price",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34061",
+          "category": "Pharma",
+          "author": "Kim Yun-mi",
+          "date": "12.02 16:07",
+          "new": false
+        },
+        {
+          "title": "Youth dyslipidemia falls sharply in US but still affects 1 in 4 in Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34060",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.02 15:26",
+          "new": false
+        },
+        {
+          "title": "Hutom records 1st commercial sale in Hong Kong with RUS surgical planning system",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34059",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.02 14:10",
+          "new": false
+        },
+        {
+          "title": "Korea ranks 6th in clinical trials, yet just 5% of new drugs arrive within a year",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34058",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.02 14:00",
+          "new": false
+        },
         {
           "title": "Pharos iBio highlights Johns Hopkins findings on lasmotinib’s potential against drug-resistant AML",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34057",
@@ -98,70 +162,6 @@
           "category": "Policy",
           "author": "Kwon Min-seon",
           "date": "12.01 14:48",
-          "new": false
-        },
-        {
-          "title": "Korea’s aging population strengthens case for publicly funded RSV vaccination: expert",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34045",
-          "category": "Pharma",
-          "author": "Koh Jung Min",
-          "date": "12.01 14:35",
-          "new": false
-        },
-        {
-          "title": "Neuracle Science eyes phase 2b hearing loss trial after early efficacy signal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34044",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 14:22",
-          "new": false
-        },
-        {
-          "title": "Doctors warn ambulance routing overhaul will not solve emergency care shortages",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34043",
-          "category": "Policy",
-          "author": "Lim Su-min",
-          "date": "12.01 14:09",
-          "new": false
-        },
-        {
-          "title": "Prazer Therapeutics taps former Yuhan research chief behind Leclaza to lead R&D",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34042",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 13:50",
-          "new": false
-        },
-        {
-          "title": "Doctor ordered to pay $226,000 over missed lung cancer signs on routine X-ray",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34040",
-          "category": "Hospital",
-          "author": "Kim Eun-young",
-          "date": "12.01 13:38",
-          "new": false
-        },
-        {
-          "title": "[RSNA 2026] Philips says MRI machines that need no helium refills will reach US, Korea in 2027",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34041",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.01 11:34",
-          "new": false
-        },
-        {
-          "title": "HK inno.N partners with Kakao Healthcare to sell Dexcom G7 glucose monitors",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34039",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 11:04",
-          "new": false
-        },
-        {
-          "title": "Most routine blood tests don't need long fasts, massive AMC study finds",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34038",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 10:36",
           "new": false
         }
       ]
