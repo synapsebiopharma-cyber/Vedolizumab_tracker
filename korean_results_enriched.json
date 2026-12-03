@@ -1,35 +1,44 @@
 {
-  "last_updated": "2026-12-02 21:48:47 IST",
+  "last_updated": "2026-12-03 09:21:45 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
         {
-          "title": "Pharos iBio highlights Johns Hopkins findings on lasmotinib’s potential against drug-resistant AML",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34057",
+          "title": "CHA Biotech explores global open innovation collaboration with CIC",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34078",
           "category": "Bio",
           "author": "Kim Yoon-mi",
-          "date": "12.02 13:18",
+          "date": "12.03 15:58",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "Korea United Pharm ships 5 more incrementally modified drugs to UAE",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34076",
+          "category": "Pharma",
+          "author": "Park Gi-taek",
+          "date": "12.03 14:30",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "OliX begins phase 2a trial of male pattern hair loss treatment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34068",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 10:54",
           "new": false,
           "tag": "Clinical Trial"
         },
         {
-          "title": "Gilead’s Trodelvy wins Korean approval for 1st-line treatment of advanced triple-negative breast cancer",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34053",
+          "title": "Celltrion’s blood cancer drug Truxima holds US lead as newer biosimilars gain ground",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34066",
           "category": "Pharma",
           "author": "Kim Yoon-mi",
-          "date": "12.02 10:09",
+          "date": "12.03 09:51",
           "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Samsung Bioepis’ Stelara biosimilar adds ulcerative colitis indication in Europe",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34050",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 16:26",
-          "new": false,
-          "tag": "Pipeline"
+          "tag": "Other"
         }
       ]
     }

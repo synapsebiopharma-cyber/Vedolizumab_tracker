@@ -1,9 +1,145 @@
 {
-  "last_updated": "2026-12-02 21:48:47 IST",
+  "last_updated": "2026-12-03 09:21:45 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Cardiac arrest survival reaches record high in Korea, but regional gaps persist",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34083",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.03 17:03",
+          "new": false
+        },
+        {
+          "title": "HK inno.N becomes 1st Kosdaq-listed company to win KCGS ESG grand prize",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34082",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 16:58",
+          "new": false
+        },
+        {
+          "title": "Yuyu Pharma nearly triples packaging productivity at Jecheon plant",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34081",
+          "category": "Pharma",
+          "author": "Park Gi-taek",
+          "date": "12.03 16:55",
+          "new": false
+        },
+        {
+          "title": "When can a dark streak in a nail signal melanoma?",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34080",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.03 16:53",
+          "new": false
+        },
+        {
+          "title": "[Interview] Canadian dermatologist advocates long-term management of chronic hand eczema with delgocitinib",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34079",
+          "category": "Hospital",
+          "author": "Koh Jung Min",
+          "date": "12.03 16:48",
+          "new": false
+        },
+        {
+          "title": "CHA Biotech explores global open innovation collaboration with CIC",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34078",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 15:58",
+          "new": false
+        },
+        {
+          "title": "Health and welfare ministry’s 2027 budget rises 11.5%, with health spending up 8.4%",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34077",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.03 14:58",
+          "new": false
+        },
+        {
+          "title": "Korea United Pharm ships 5 more incrementally modified drugs to UAE",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34076",
+          "category": "Pharma",
+          "author": "Park Gi-taek",
+          "date": "12.03 14:30",
+          "new": false
+        },
+        {
+          "title": "[Interview] Treating CMV after stem cell transplant means weighing marrow suppression against kidney toxicity",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34075",
+          "category": "Hospital",
+          "author": "Kim Yun-mi",
+          "date": "12.03 14:13",
+          "new": false
+        },
+        {
+          "title": "ASCO opens abstract submissions for Breakthrough 2027 in Singapore",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34074",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 13:43",
+          "new": false
+        },
+        {
+          "title": "AMC becomes Asia's 1st to perform 2,000 minimally invasive retroperitoneal adrenalectomies",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34073",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 13:15",
+          "new": false
+        },
+        {
+          "title": "[RSNA 2026] Lunit and Microsoft bring hospital-tuned AI report drafts to radiologists",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34072",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.03 13:03",
+          "new": false
+        },
+        {
+          "title": "MRI marker of liver inflammation and fibrosis linked to cancer risk outside the liver",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34071",
+          "category": "Hospital",
+          "author": "Kim Eun-young",
+          "date": "12.03 11:39",
+          "new": false
+        },
+        {
+          "title": "Korean medical AI firms warn low reimbursement rates could threaten industry’s future",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34069",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 11:23",
+          "new": false
+        },
+        {
+          "title": "Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34070",
+          "category": "Policy",
+          "author": "You Ji-young",
+          "date": "12.03 11:19",
+          "new": false
+        },
+        {
+          "title": "OliX begins phase 2a trial of male pattern hair loss treatment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34068",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 10:54",
+          "new": false
+        },
+        {
+          "title": "Celltrion’s blood cancer drug Truxima holds US lead as newer biosimilars gain ground",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34066",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 09:51",
+          "new": false
+        },
         {
           "title": "Same air pollution, unequal asthma risks: Korean study highlights health disparities",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34065",
@@ -26,142 +162,6 @@
           "category": "Hospital",
           "author": "Koh Jung Min",
           "date": "12.02 16:27",
-          "new": false
-        },
-        {
-          "title": "Korea’s GLP-1 obesity drug supply hits $1.86 billion as HIRA steps up oversight",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34062",
-          "category": "Policy",
-          "author": "Lim Su-min",
-          "date": "12.02 16:21",
-          "new": false
-        },
-        {
-          "title": "Darzalex coverage gap leaves transplant-ineligible myeloma patients paying full price",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34061",
-          "category": "Pharma",
-          "author": "Kim Yun-mi",
-          "date": "12.02 16:07",
-          "new": false
-        },
-        {
-          "title": "Youth dyslipidemia falls sharply in US but still affects 1 in 4 in Korea",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34060",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.02 15:26",
-          "new": false
-        },
-        {
-          "title": "Hutom records 1st commercial sale in Hong Kong with RUS surgical planning system",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34059",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.02 14:10",
-          "new": false
-        },
-        {
-          "title": "Korea ranks 6th in clinical trials, yet just 5% of new drugs arrive within a year",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34058",
-          "category": "Policy",
-          "author": "Kwon Min-seon",
-          "date": "12.02 14:00",
-          "new": false
-        },
-        {
-          "title": "Pharos iBio highlights Johns Hopkins findings on lasmotinib’s potential against drug-resistant AML",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34057",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.02 13:18",
-          "new": false
-        },
-        {
-          "title": "Blocking cancer cells’ ‘don’t eat me’ signal shows promise in advanced gastric cancer",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34054",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.02 13:08",
-          "new": false
-        },
-        {
-          "title": "[RSNA 2026] Coreline Soft shifts US strategy toward imaging partners as it eyes majority of revenue from America",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34056",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.02 12:16",
-          "new": false
-        },
-        {
-          "title": "Eisai seeks Korean reimbursement for Leqembi as dementia specialists urge access to early-stage care",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34055",
-          "category": "Pharma",
-          "author": "Koh Jung Min",
-          "date": "12.02 11:23",
-          "new": false
-        },
-        {
-          "title": "Gilead’s Trodelvy wins Korean approval for 1st-line treatment of advanced triple-negative breast cancer",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34053",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.02 10:09",
-          "new": false
-        },
-        {
-          "title": "Home rehabilitation launched for people with severe disabilities at 10% copay",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34052",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.01 17:04",
-          "new": false
-        },
-        {
-          "title": "Government to pilot psychiatric emergency transport teams as emergency admissions more than triple",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34051",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.01 16:45",
-          "new": false
-        },
-        {
-          "title": "Samsung Bioepis’ Stelara biosimilar adds ulcerative colitis indication in Europe",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34050",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 16:26",
-          "new": false
-        },
-        {
-          "title": "Ewha professor wins SICOM award for study on body fat measurement discrepancies",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34049",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.01 15:58",
-          "new": false
-        },
-        {
-          "title": "Korea ends prior approval for aHUS drugs, but reimbursement risks still delay care",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34048",
-          "category": "Pharma",
-          "author": "Koh Jung Min",
-          "date": "12.01 15:49",
-          "new": false
-        },
-        {
-          "title": "Patient group welcomes Rimqarto coverage, urges reimbursement for 2nd-line CAR-T therapy",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34047",
-          "category": "People",
-          "author": "Song Soo-youn",
-          "date": "12.01 15:08",
-          "new": false
-        },
-        {
-          "title": "Korea weighs real-world evidence for approval of drug-digital therapy combinations",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34046",
-          "category": "Policy",
-          "author": "Kwon Min-seon",
-          "date": "12.01 14:48",
           "new": false
         }
       ]
