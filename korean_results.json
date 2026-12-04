@@ -1,9 +1,33 @@
 {
-  "last_updated": "2026-12-03 09:21:45 IST",
+  "last_updated": "2026-12-04 01:19:25 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "[RSNA 2026] Neurophet targets 35% of revenue from US as RapidAI starts selling its Alzheimer's software",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34086",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.04 09:25",
+          "new": false
+        },
+        {
+          "title": "BTS’ Jin marks birthday with ￦100 million each to Asan, Korea University hospital",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34088",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.04 09:14",
+          "new": false
+        },
+        {
+          "title": "SK Biopharmaceuticals completes $795 million Biohaven licensing deal despite FDA partial clinical hold",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34084",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 18:24",
+          "new": false
+        },
         {
           "title": "Cardiac arrest survival reaches record high in Korea, but regional gaps persist",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34083",
@@ -138,30 +162,6 @@
           "category": "Pharma",
           "author": "Kim Yoon-mi",
           "date": "12.03 09:51",
-          "new": false
-        },
-        {
-          "title": "Same air pollution, unequal asthma risks: Korean study highlights health disparities",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34065",
-          "category": "Hospital",
-          "author": "Kim Eun-young",
-          "date": "12.02 17:05",
-          "new": false
-        },
-        {
-          "title": "Samsung Biologics targets 40% water reuse by 2030 as CDP gives it top marks again",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34064",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.02 16:42",
-          "new": false
-        },
-        {
-          "title": "[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34063",
-          "category": "Hospital",
-          "author": "Koh Jung Min",
-          "date": "12.02 16:27",
           "new": false
         }
       ]

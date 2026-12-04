@@ -1,9 +1,18 @@
 {
-  "last_updated": "2026-12-03 09:21:45 IST",
+  "last_updated": "2026-12-04 01:19:25 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "SK Biopharmaceuticals completes $795 million Biohaven licensing deal despite FDA partial clinical hold",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34084",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.03 18:24",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "CHA Biotech explores global open innovation collaboration with CIC",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34078",
@@ -14,15 +23,6 @@
           "tag": "Collaboration"
         },
         {
-          "title": "Korea United Pharm ships 5 more incrementally modified drugs to UAE",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34076",
-          "category": "Pharma",
-          "author": "Park Gi-taek",
-          "date": "12.03 14:30",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
           "title": "OliX begins phase 2a trial of male pattern hair loss treatment",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34068",
           "category": "Bio",
@@ -30,15 +30,6 @@
           "date": "12.03 10:54",
           "new": false,
           "tag": "Clinical Trial"
-        },
-        {
-          "title": "Celltrion’s blood cancer drug Truxima holds US lead as newer biosimilars gain ground",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34066",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.03 09:51",
-          "new": false,
-          "tag": "Other"
         }
       ]
     }
