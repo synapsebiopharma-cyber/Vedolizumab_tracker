@@ -1,9 +1,81 @@
 {
-  "last_updated": "2026-12-04 01:19:25 IST",
+  "last_updated": "2026-12-04 16:20:42 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Hugel affiliate Across wins $50 million export award",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34100",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.04 16:31",
+          "new": false,
+          "tag": "Financial"
+        },
+        {
+          "title": "Gates Foundation looks to deepen ties with Korean biotech industry",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34099",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.04 16:13",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "Daewoong launches Nabota in Kuwait, its 7th Middle Eastern market",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34096",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.04 15:29",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "L&K Biomed wins Brazilian approval for expandable spinal cage",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34094",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.04 15:04",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Boryung to invest in US AI startup Cheiron, deploy its platform companywide",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34092",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.04 13:59",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "[RSNA 2026] Samsung to launch AI-powered tablet ultrasound in US anesthesia market in May",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34089",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.04 10:26",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "[RSNA 2026] Korean startup Barreleye runs breast ultrasound AI on GE scanners",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34085",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.04 10:20",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "[RSNA 2026] Neurophet targets 35% of revenue from US as RapidAI starts selling its Alzheimer's software",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34086",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.04 09:25",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "SK Biopharmaceuticals completes $795 million Biohaven licensing deal despite FDA partial clinical hold",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34084",
@@ -12,24 +84,6 @@
           "date": "12.03 18:24",
           "new": false,
           "tag": "Collaboration"
-        },
-        {
-          "title": "CHA Biotech explores global open innovation collaboration with CIC",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34078",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.03 15:58",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "OliX begins phase 2a trial of male pattern hair loss treatment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34068",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.03 10:54",
-          "new": false,
-          "tag": "Clinical Trial"
         }
       ]
     }
