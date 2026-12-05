@@ -1,9 +1,17 @@
 {
-  "last_updated": "2026-12-04 16:20:42 IST",
+  "last_updated": "2026-12-05 08:10:38 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "[RSNA 2026] GE HealthCare plans mid-2027 global launch of spectral imaging on compact CT scanner",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34102",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.05 06:38",
+          "new": false
+        },
         {
           "title": "Hugel affiliate Across wins $50 million export award",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34100",
@@ -154,14 +162,6 @@
           "category": "Pharma",
           "author": "Park Gi-taek",
           "date": "12.03 16:55",
-          "new": false
-        },
-        {
-          "title": "When can a dark streak in a nail signal melanoma?",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34080",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.03 16:53",
           "new": false
         }
       ]
