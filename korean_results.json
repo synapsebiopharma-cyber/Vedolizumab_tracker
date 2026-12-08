@@ -1,9 +1,121 @@
 {
-  "last_updated": "2026-12-07 21:00:06 IST",
+  "last_updated": "2026-12-08 11:05:54 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Just 1% of eligible Alzheimer’s patients in Korea have received lecanemab",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34133",
+          "category": "Hospital",
+          "author": "Lim Su-min",
+          "date": "12.08 16:50",
+          "new": false
+        },
+        {
+          "title": "Korea, Canada to launch joint AI-driven healthcare research in 2027",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34132",
+          "category": "Policy",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 16:33",
+          "new": false
+        },
+        {
+          "title": "Specialized MRI more than doubles 1st-target success in focused ultrasound surgery for tremor: AMC analysis",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34131",
+          "category": "Hospital",
+          "author": "Kwak Sung-sun",
+          "date": "12.08 16:29",
+          "new": false
+        },
+        {
+          "title": "[Interview] Korea expands COPD screening, but access to biologics remains limited",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34130",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 16:22",
+          "new": false
+        },
+        {
+          "title": "Hanmi Pharm CEO steps down after 9 months amid boardroom discord",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34129",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 15:59",
+          "new": false
+        },
+        {
+          "title": "Stigma, red tape delay HIV care in Korea, prompting call for same-day treatment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34128",
+          "category": "Pharma",
+          "author": "Koh Jung Min",
+          "date": "12.08 15:49",
+          "new": false
+        },
+        {
+          "title": "Daewoong taps Italy’s Menarini to expand diabetes drug Enblo into Africa",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34127",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 14:49",
+          "new": false
+        },
+        {
+          "title": "Korean patients call for emergency access to pancreatic cancer drug daraxonrasib",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34126",
+          "category": "People",
+          "author": "You Ji-young",
+          "date": "12.08 14:27",
+          "new": false
+        },
+        {
+          "title": "Lawmaker urges drug import reform after rare disease patient faces high costs, long wait",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34124",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.08 14:15",
+          "new": false
+        },
+        {
+          "title": "Amorepacific Group posts record US Amazon holiday sales as derma beauty, haircare surge",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34123",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 13:59",
+          "new": false
+        },
+        {
+          "title": "LG H&H, Hanyang University reveal how probiotic vesicles help repair UV-damaged skin cells",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34122",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 13:44",
+          "new": false
+        },
+        {
+          "title": "LG Chem to exclusively market Merck’s cardiovascular drug Concor in Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34121",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 12:57",
+          "new": false
+        },
+        {
+          "title": "K-CAB architect takes helm at HK inno.N in Kolmar Group reshuffle",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34120",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 11:25",
+          "new": false
+        },
+        {
+          "title": "Korean researchers develop AI tool for personalized heart failure treatment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34119",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 10:57",
+          "new": false
+        },
         {
           "title": "OliX’s Lilly-licensed obesity and MASH drug candidate meets phase 1 safety goals",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34118",
@@ -50,118 +162,6 @@
           "category": "Hospital",
           "author": "You Ji-young",
           "date": "12.07 16:18",
-          "new": false
-        },
-        {
-          "title": "Korea extends Crysvita coverage to adults, addressing XLH treatment gap",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34113",
-          "category": "Policy",
-          "author": "Kim Kyoung-Won",
-          "date": "12.07 16:06",
-          "new": false
-        },
-        {
-          "title": "Nearly 97% of cancer patients living alone report unmet needs: SMC study",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34112",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 16:03",
-          "new": false
-        },
-        {
-          "title": "Huons cuts smart insulin pen price by 20% as Korea expands insurance coverage",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34110",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 14:33",
-          "new": false
-        },
-        {
-          "title": "GC Genome expands AI blood test to cover 15 cancer types",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34107",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 13:54",
-          "new": false
-        },
-        {
-          "title": "[Column] 5 proposals to strengthen Korea’s medical device industry in 2027",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34109",
-          "category": "Opinion",
-          "author": "Lee Jin-hyu",
-          "date": "12.07 13:43",
-          "new": false
-        },
-        {
-          "title": "CHA Biotech to recruit 13 startups for government-backed biotech accelerator",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34108",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 13:31",
-          "new": false
-        },
-        {
-          "title": "Echocardiography specialists warn low fees threaten care for critically ill heart patients",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34106",
-          "category": "Hospital",
-          "author": "You Ji-young",
-          "date": "12.07 13:10",
-          "new": false
-        },
-        {
-          "title": "SK Biopharmaceuticals plots cenobamate’s next wave of global expansion at AES in US",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34105",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 11:09",
-          "new": false
-        },
-        {
-          "title": "Plastic surgery tops residency applications as many hospitals draw none in essential specialties",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34104",
-          "category": "Hospital",
-          "author": "Koh Jung Min",
-          "date": "12.07 11:03",
-          "new": false
-        },
-        {
-          "title": "Binex, Merck partner to integrate biologics development, manufacturing and BioReliance testing",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34067",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 10:00",
-          "new": false
-        },
-        {
-          "title": "Celltrion’s subcutaneous Herzuma meets pharmacokinetic equivalence criteria in phase 1 trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34103",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 09:46",
-          "new": false
-        },
-        {
-          "title": "[RSNA 2026] GE HealthCare plans mid-2027 global launch of spectral imaging on compact CT scanner",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34102",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.05 06:38",
-          "new": false
-        },
-        {
-          "title": "Hugel affiliate Across wins $50 million export award",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34100",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "12.04 16:31",
-          "new": false
-        },
-        {
-          "title": "Gates Foundation looks to deepen ties with Korean biotech industry",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34099",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.04 16:13",
           "new": false
         }
       ]

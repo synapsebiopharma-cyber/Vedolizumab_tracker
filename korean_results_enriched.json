@@ -1,78 +1,33 @@
 {
-  "last_updated": "2026-12-07 21:00:06 IST",
+  "last_updated": "2026-12-08 11:05:54 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Daewoong taps Italy’s Menarini to expand diabetes drug Enblo into Africa",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34127",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 14:49",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "LG Chem to exclusively market Merck’s cardiovascular drug Concor in Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34121",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.08 12:57",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "OliX’s Lilly-licensed obesity and MASH drug candidate meets phase 1 safety goals",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34118",
           "category": "Bio",
           "author": "Kim Yoon-mi",
           "date": "12.07 17:01",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "Korea extends Crysvita coverage to adults, addressing XLH treatment gap",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34113",
-          "category": "Policy",
-          "author": "Kim Kyoung-Won",
-          "date": "12.07 16:06",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Huons cuts smart insulin pen price by 20% as Korea expands insurance coverage",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34110",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 14:33",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "GC Genome expands AI blood test to cover 15 cancer types",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34107",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 13:54",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "CHA Biotech to recruit 13 startups for government-backed biotech accelerator",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34108",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 13:31",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "SK Biopharmaceuticals plots cenobamate’s next wave of global expansion at AES in US",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34105",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 11:09",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Binex, Merck partner to integrate biologics development, manufacturing and BioReliance testing",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34067",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 10:00",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Celltrion’s subcutaneous Herzuma meets pharmacokinetic equivalence criteria in phase 1 trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34103",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.07 09:46",
           "new": false,
           "tag": "Clinical Trial"
         }
