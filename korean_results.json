@@ -1,9 +1,105 @@
 {
-  "last_updated": "2026-12-09 22:43:45 IST",
+  "last_updated": "2026-12-10 14:41:12 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "CG MedTech wins Korean approval for in-house production of 3D-printed spinal implant",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34164",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 16:39",
+          "new": false
+        },
+        {
+          "title": "Smartphone-readable sensor developed for age-related odor",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34163",
+          "category": "Hospital",
+          "author": "Lim Woong",
+          "date": "12.10 16:05",
+          "new": false
+        },
+        {
+          "title": "Bleeding remains a burden for Korean hemophilia patients despite preventive treatment: survey",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34162",
+          "category": "People",
+          "author": "You Ji-young",
+          "date": "12.10 15:55",
+          "new": false
+        },
+        {
+          "title": "Access to medical subsidies to be expanded for rare disease patients starting in 2027",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34161",
+          "category": "Policy",
+          "author": "Kim Kyoung-Won",
+          "date": "12.10 15:51",
+          "new": false
+        },
+        {
+          "title": "Korea University Guro Hospital adds Siemens Healthineers’ 3T MRI to boost diagnostic capacity",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34160",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 15:40",
+          "new": false
+        },
+        {
+          "title": "JW Shinyak seeks to expand sales of Pierre Fabre’s hair care product in Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34159",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 14:48",
+          "new": false
+        },
+        {
+          "title": "Korea’s IBD cases more than triple in 15 years as treatment shifts toward targeted therapies",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34158",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.10 14:32",
+          "new": false
+        },
+        {
+          "title": "[Interview] Blocking IL-17F helps clear psoriasis. How close is a cure?",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34157",
+          "category": "Pharma",
+          "author": "Koh Jung Min",
+          "date": "12.10 14:09",
+          "new": false
+        },
+        {
+          "title": "Korea’s biohealth exports forecast to grow 15% in 2027 as cosmetics drive growth",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34156",
+          "category": "Policy",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 13:37",
+          "new": false
+        },
+        {
+          "title": "BMI misses obesity-related health risks in older Koreans, study finds",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34155",
+          "category": "Hospital",
+          "author": "Kwon Min-seon",
+          "date": "12.10 10:44",
+          "new": false
+        },
+        {
+          "title": "CKD Bio wins Indonesian approval for halal-certified botulinum toxin Tyemvers",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34154",
+          "category": "K-Beauty",
+          "author": "Kwon Min-seon",
+          "date": "12.10 10:33",
+          "new": false
+        },
+        {
+          "title": "SABCS 2026: LigaChem’s ADC posts 47% response rate in breast cancer after Enhertu",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34153",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 10:18",
+          "new": false
+        },
         {
           "title": "Organon Korea to launch latex-free Orgalutran syringe for fertility treatment",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34152",
@@ -66,102 +162,6 @@
           "category": "Policy",
           "author": "Kim Yoon-mi",
           "date": "12.09 15:01",
-          "new": false
-        },
-        {
-          "title": "Daewoong secures licensing option for US biotech Qymune’s bispecific cancer drug",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34143",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 14:34",
-          "new": false
-        },
-        {
-          "title": "Dong-A ST expands AI healthcare portfolio with exclusive DOU deal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34144",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 14:13",
-          "new": false
-        },
-        {
-          "title": "Doctors warn against ‘factory-style’ aesthetic care as Korea’s market expands",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34142",
-          "category": "Hospital",
-          "author": "Koh Jung Min",
-          "date": "12.09 13:57",
-          "new": false
-        },
-        {
-          "title": "Korea finally approved its first abortion pill. When can women actually get it?",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34141",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 13:20",
-          "new": false
-        },
-        {
-          "title": "Data lapse at Korea’s drug regulator leaves doctors’ and clinics’ names exposed on AI website",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34139",
-          "category": "Policy",
-          "author": "Kwon Min-seon",
-          "date": "12.09 10:40",
-          "new": false
-        },
-        {
-          "title": "[Global Pharma Leadership Voices] Sometimes progress begins with a better question",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34138",
-          "category": "Opinion",
-          "author": "Claire Kim",
-          "date": "12.09 09:56",
-          "new": false
-        },
-        {
-          "title": "Celltrion says allergy drug Omlyclo to replace Xolair on US regional insurer’s formulary",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34137",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 09:40",
-          "new": false
-        },
-        {
-          "title": "Just 1% of eligible Alzheimer’s patients in Korea have received lecanemab",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34133",
-          "category": "Hospital",
-          "author": "Lim Su-min",
-          "date": "12.08 16:50",
-          "new": false
-        },
-        {
-          "title": "Korea, Canada to launch joint AI-driven healthcare research in 2027",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34132",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.08 16:33",
-          "new": false
-        },
-        {
-          "title": "Specialized MRI more than doubles 1st-target success in focused ultrasound surgery for tremor: AMC analysis",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34131",
-          "category": "Hospital",
-          "author": "Kwak Sung-sun",
-          "date": "12.08 16:29",
-          "new": false
-        },
-        {
-          "title": "[Interview] Korea expands COPD screening, but access to biologics remains limited",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34130",
-          "category": "Hospital",
-          "author": "Kim Yun-mi",
-          "date": "12.08 16:22",
-          "new": false
-        },
-        {
-          "title": "Hanmi Pharm CEO steps down after 9 months amid boardroom discord",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34129",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.08 15:59",
           "new": false
         }
       ]

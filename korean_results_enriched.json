@@ -1,9 +1,45 @@
 {
-  "last_updated": "2026-12-09 22:43:45 IST",
+  "last_updated": "2026-12-10 14:41:12 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "CG MedTech wins Korean approval for in-house production of 3D-printed spinal implant",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34164",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 16:39",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "JW Shinyak seeks to expand sales of Pierre Fabre’s hair care product in Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34159",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 14:48",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "CKD Bio wins Indonesian approval for halal-certified botulinum toxin Tyemvers",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34154",
+          "category": "K-Beauty",
+          "author": "Kwon Min-seon",
+          "date": "12.10 10:33",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "SABCS 2026: LigaChem’s ADC posts 47% response rate in breast cancer after Enhertu",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34153",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.10 10:18",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
         {
           "title": "Organon Korea to launch latex-free Orgalutran syringe for fertility treatment",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34152",
@@ -30,42 +66,6 @@
           "date": "12.09 15:22",
           "new": false,
           "tag": "Clinical Trial"
-        },
-        {
-          "title": "Daewoong secures licensing option for US biotech Qymune’s bispecific cancer drug",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34143",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 14:34",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Dong-A ST expands AI healthcare portfolio with exclusive DOU deal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34144",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 14:13",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Korea finally approved its first abortion pill. When can women actually get it?",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34141",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 13:20",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Celltrion says allergy drug Omlyclo to replace Xolair on US regional insurer’s formulary",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34137",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 09:40",
-          "new": false,
-          "tag": "Other"
         }
       ]
     }
