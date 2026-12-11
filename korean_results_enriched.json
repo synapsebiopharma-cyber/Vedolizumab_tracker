@@ -1,9 +1,45 @@
 {
-  "last_updated": "2026-12-11 00:33:46 IST",
+  "last_updated": "2026-12-11 15:30:44 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Gilead Sciences Korea, KDCA partner to improve HIV and hepatitis care",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34176",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 17:47",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "Boryung partners with Konkuk University to expand space life sciences research",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34175",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 15:35",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "HLB Innovation’s CAR-T therapy shows early promise in lymphoma ahead of ASH",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34168",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 13:53",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "J&J wins Korean approval for 1st oral IL-23 receptor-targeting drug for psoriasis",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34166",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 13:29",
+          "new": false,
+          "tag": "FDA Approval"
+        },
         {
           "title": "CG MedTech wins Korean approval for in-house production of 3D-printed spinal implant",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34164",
@@ -21,51 +57,6 @@
           "date": "12.10 14:48",
           "new": false,
           "tag": "Collaboration"
-        },
-        {
-          "title": "CKD Bio wins Indonesian approval for halal-certified botulinum toxin Tyemvers",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34154",
-          "category": "K-Beauty",
-          "author": "Kwon Min-seon",
-          "date": "12.10 10:33",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "SABCS 2026: LigaChem’s ADC posts 47% response rate in breast cancer after Enhertu",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34153",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.10 10:18",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "Organon Korea to launch latex-free Orgalutran syringe for fertility treatment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34152",
-          "category": "Pharma",
-          "author": "You Ji-young",
-          "date": "12.09 16:57",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "Onconic targets muscle loss in cancer patients with OCN-501, expanding beyond obesity",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34149",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 15:49",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Hanmi highlights early, intensive cholesterol and blood pressure control at APCIS 2026",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34145",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 15:22",
-          "new": false,
-          "tag": "Clinical Trial"
         }
       ]
     }

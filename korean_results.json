@@ -1,9 +1,97 @@
 {
-  "last_updated": "2026-12-11 00:33:46 IST",
+  "last_updated": "2026-12-11 15:30:44 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Gilead Sciences Korea, KDCA partner to improve HIV and hepatitis care",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34176",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 17:47",
+          "new": false
+        },
+        {
+          "title": "Boryung partners with Konkuk University to expand space life sciences research",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34175",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 15:35",
+          "new": false
+        },
+        {
+          "title": "[Interview] Growth hormone treatment for Prader-Willi syndrome should extend beyond childhood, expert says",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34174",
+          "category": "Hospital",
+          "author": "You Ji-young",
+          "date": "12.11 15:30",
+          "new": false
+        },
+        {
+          "title": "US Medicare billing changes could give Laseroptek an edge in UVB laser market, company says",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34173",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 15:08",
+          "new": false
+        },
+        {
+          "title": "Ewha Mokdong Hospital seeks recognition of emergency care record in tertiary hospital evaluation",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34171",
+          "category": "Hospital",
+          "author": "Kwak Sung-sun",
+          "date": "12.11 14:56",
+          "new": false
+        },
+        {
+          "title": "New technique spares nearly 80% of patients with early breast cancer from lymph node surgery",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34170",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.11 14:52",
+          "new": false
+        },
+        {
+          "title": "Fertility experts explore benefits of early LH supplementation in ovarian stimulation",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34169",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 14:27",
+          "new": false
+        },
+        {
+          "title": "HLB Innovation’s CAR-T therapy shows early promise in lymphoma ahead of ASH",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34168",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 13:53",
+          "new": false
+        },
+        {
+          "title": "Beyond organ donation: Korea weighs medical research involving brain-dead individuals",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34167",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.11 13:42",
+          "new": false
+        },
+        {
+          "title": "J&J wins Korean approval for 1st oral IL-23 receptor-targeting drug for psoriasis",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34166",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 13:29",
+          "new": false
+        },
+        {
+          "title": "Korea’s health spending-to-GDP ratio rises most in Asia-Pacific over 6 years, with patients bearing high costs: OECD",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34165",
+          "category": "Policy",
+          "author": "Kim Yoon-mi",
+          "date": "12.11 11:09",
+          "new": false
+        },
         {
           "title": "CG MedTech wins Korean approval for in-house production of 3D-printed spinal implant",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34164",
@@ -74,94 +162,6 @@
           "category": "Policy",
           "author": "Kim Yoon-mi",
           "date": "12.10 13:37",
-          "new": false
-        },
-        {
-          "title": "BMI misses obesity-related health risks in older Koreans, study finds",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34155",
-          "category": "Hospital",
-          "author": "Kwon Min-seon",
-          "date": "12.10 10:44",
-          "new": false
-        },
-        {
-          "title": "CKD Bio wins Indonesian approval for halal-certified botulinum toxin Tyemvers",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34154",
-          "category": "K-Beauty",
-          "author": "Kwon Min-seon",
-          "date": "12.10 10:33",
-          "new": false
-        },
-        {
-          "title": "SABCS 2026: LigaChem’s ADC posts 47% response rate in breast cancer after Enhertu",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34153",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.10 10:18",
-          "new": false
-        },
-        {
-          "title": "Organon Korea to launch latex-free Orgalutran syringe for fertility treatment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34152",
-          "category": "Pharma",
-          "author": "You Ji-young",
-          "date": "12.09 16:57",
-          "new": false
-        },
-        {
-          "title": "Nearly 1 in 3 stomach cancer patients miss long-term follow-up after surgery, with lower survival rates",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34151",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.09 16:54",
-          "new": false
-        },
-        {
-          "title": "CT surveillance linked to 34% lower mortality risk in long-term lung cancer survivors",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34150",
-          "category": "Hospital",
-          "author": "Kim Eun-young",
-          "date": "12.09 16:22",
-          "new": false
-        },
-        {
-          "title": "Onconic targets muscle loss in cancer patients with OCN-501, expanding beyond obesity",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34149",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 15:49",
-          "new": false
-        },
-        {
-          "title": "Hanmi highlights early, intensive cholesterol and blood pressure control at APCIS 2026",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34145",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 15:22",
-          "new": false
-        },
-        {
-          "title": "GC Biopharma earns CDP’s top climate rating and EcoVadis silver medal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34148",
-          "category": "Pharma",
-          "author": "Kwon Min-seon",
-          "date": "12.09 15:21",
-          "new": false
-        },
-        {
-          "title": "Huons earns top family-friendly certification for 12 consecutive years",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34147",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 15:19",
-          "new": false
-        },
-        {
-          "title": "Expats praise Korea’s healthcare but call for clearer guidance on accessing care",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34146",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.09 15:01",
           "new": false
         }
       ]
