@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 00:45:37 IST",
+  "last_updated": "2026-12-12 15:00:47 IST",
   "companies": [
     {
       "company": "Polpharma",
@@ -99,6 +99,14 @@
           "tag": "FDA Approval"
         },
         {
+          "date": "2026-12-09 09:44",
+          "title": "Alvotech Chairman Says US Patent Office Must ‘Step Up’ To Preserve Biosimilar Competition - insights.citeline.com",
+          "source": "insights.citeline.com",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPdGhfRlB5blhlSUw5VkxvdXAzU0JwcXQyTEk4ZUI1cjdobV9kNHJfZEpHLV9GbUxnUl8tVVFpMngxUnJZVzFlcVU4Y3BXdW1tU3ZKcE1Ga1RMUmYzV1NyWFpYUzBJcGFONzkwamRPRGV5dDZlczRIejdOd0hJTnBPcm8tOGZaam9lcExDaEt5d3A0ZWNxckdkeURmZ2xacDZGNWhyaURJeVJIQVFaem41N1NJcDlqMVJzanNpMVlPZDAxd05RMWo0N09LNFJqQmdCd0dpY2lmam4yb3paemdjSnpTYWc2aURRcDVsZDNuWlNhUzhMNXlqbHEwcjg3R3VOcmZrRml1MUIwNjlkLU5weDg1WQ?oc=5",
+          "new": false,
+          "tag": "Other"
+        },
+        {
           "date": "2026-12-07 09:33",
           "title": "Alvotech: Jyelei's Potential With Teva (NASDAQ:ALVO) - Seeking Alpha",
           "source": "Seeking Alpha",
@@ -118,7 +126,7 @@
           "date": "2026-12-04 10:53",
           "title": "Alvotech's(ALVO) AVT06 Receives FDA Approval; U.S. Launch Preparations Underway With Teva - Nasdaq",
           "source": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3kwb3kwTUk0QTVicjFwWlVBTFFEU3BJYmkxNUZ6ZkhrckY0N3kyWnExSmROWndlY3M0Z0JFMDNOWjJNazRnb0NZNDV5VTBIYUR2UGxOUVBTdjlsaGtiVHNIcEhyQjhreVd5cUszeXlVV3JocmVMVU1Gd0xWOVFDdWdRS2NpdmgyelhMSm9CM3pEY011cjI2bkpLQ04zV0VRLXA0ZFg5NmVMOW5pNzZn?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQOkwb3kwTUk0QTVicjFwWlVBTFFEU3BJYmkxNUZ6ZkhrckY0N3kyWnExSmROWndlY3M0Z0JFMDNOWjJNazRnb0NZNDV5VTBIYUR2UGxOUVBTdjlsaGtiVHNIcEhyQjhreVd5cUszeXlVV3JocmVMVU1Gd0xWOVFDdWdRS2NpdmgyelhMSm9CM3pEY011cjI2bkpLQ04zV0VRLXA0ZFg5NmVMOW5pNzZn?oc=5",
           "new": false,
           "tag": "FDA Approval"
         }
@@ -215,7 +223,7 @@
           "source": "Reuters",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUnBtdlppRnFEZGM4eURSaVpaV1hMcWpnNi02eElFdXRIX0xyZDMtMm1JRWoyOHN0MTVERG1DS1E4aWlGUTNaNWk2Q2Q3R21XRnpHM0VscEUyNU4yUkpXLWZ0SmVxcnlDZ0JyeWdaQ0dKd0E1Y3UwWVZpbXE1el9yR3Fob2V4UGs4R2diYjNNQ0R1SS1jZUc1WkFiYmFSTEVabFdJYzBPc3pyeEFxMkVjX29FUXNTcmR6YlEtWUNmWHQwdVQzbXN3?oc=5",
           "new": false,
-          "tag": "Other"
+          "tag": "Pipeline"
         }
       ],
       "pipeline": [
@@ -924,7 +932,7 @@
           "source": "Fierce Biotech",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzg4aV9rSm1la0ZyX2FGQkN3YUZ6ZzdQeEpQSklTOUFveEtaWE10OEI3S181cFpad2F6SXhnU0JXclBhQWlEamVCRTFLQUpKdkFUeGR0ZzZrZFhCMWFiYkxDdkQwQ0NCOUJNZ2VCMTRpcDUxdU8tU2xtckd5ODFHSUFlR080S1kyaG5mcnpDSktyTXk0QVZhazMtZw?oc=5",
           "new": false,
-          "tag": "Acquisition"
+          "tag": "Collaboration"
         }
       ],
       "pipeline": [
@@ -1113,14 +1121,6 @@
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNam1FWnpMbWNwS1FtLVllWks2RU5DN05hR29LclJLaVBTbmFzNlZZb0tWMzBjZHZsREFoMk5zazMwMlV3ZHduZVIxblNJaHRQdjRENWcyWV9rV0YyUk9VczBLZDh2eXNkeFp5SjYtTGZYb1Y5c0pvZ1BuNzZPUVp0bFNXSTd4WXJuLXAtOGhoN3JiT1dXbkY4UUhWWU9ZZHp5ZWI0MGJUS3NyY3dQS1dzSENxSUJ5bEdia0YyZ0htODZfN090MnF0NUNaR2RrcnFfTlg1dEh2WlY?oc=5",
           "new": false,
           "tag": "Collaboration"
-        },
-        {
-          "date": "2026-08-31 07:00",
-          "title": "Samsung Biologics to launch takeover bid for PolyPeptide in September - Reuters",
-          "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEFEemRJeE82dnFZQllZQTAwWWNKaXdJTTFfZVdKbjlwRDBMeDdnYzNrUFFWUGRkOTdpNTdIS0JSZlkwcXRIcmJsWU1zeGVadjlXV0VCQ0pJcVV5eGZYcHN0elNpS2tyWEphaElrNjE0MHZFVEFTdXhYbkU2ejhOVlhCRFFORXZ6SnNYLUc4bE9IakhQNm15LXVrQ1BQcW5VSjZmc1F5QzlTcXRhbXhYNHBzNUdsQQ?oc=5",
-          "new": false,
-          "tag": "Acquisition"
         }
       ],
       "pipeline": [
@@ -1698,20 +1698,12 @@
       ],
       "google_news": [
         {
-          "date": "2026-04-28 05:11",
-          "title": "Samsung Bioepis Releases Second Quarter 2026 US Biosimilar Market Report - BioSpace",
-          "source": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObm04M09GWUZuN19HNVRpR3ZLZkRsZkRYeFBZVVVYb1NRa285b3c1OEd3UG84Q01xSnBMSkN1WnNQTmVrbWhVeXFlRC16bG5IR3QySlFGdEFvU1M0SzFvVUtQNjZYZzZjdm90TGUyYi0wWExKQUtHNlZwdU80MHJ6MVN3VnJOQ3NVTlh5WXVudl9rUHJIQWhtNDl0X2dySGFPSU1USUVzQ0NPYzk0TVFtSFFB?oc=5",
-          "new": false,
-          "tag": "Other"
-        },
-        {
           "date": "2026-02-17 08:00",
           "title": "Samsung Bioepis reaches settlement agreement for Eylea (aflibercept) biosimilar - Ophthalmology Times",
           "source": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVndVNWRGdEx4OGl6Z09zZC1WNlN1SWJVRWllN2lsTW03N1AzUzA5UTQ5UW1pelpTdXBZQl8xTnZZbGszeThSZlBQZDAwU01udXNsMFRUX1hScXBxV1RPX1JYNHluNTdPYUZiem5KVk1QSWtVSWRwQ3huYTVEX09odTl2b0czS21tRmZGb3V5Nnh6TU1nMW1kSE5hd1dpbUtsZHRSWXloYUdPeXNNWUxmUjJQWV90c3hK?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVndVNWRGdEx4OGl6Z09zZC1WNlN1SWJVRWllN2lsTW03N1AzUzA5UTQ5UW1pelpTdXBZQl8xTnZZbGszeThSZlBQZDAwU01udVNsMFRUX1hScXBxV1RPX1JYNHluNTdPYUZiem5KVk1QSWtVSWRwQ3huYTVEX09odTl2b0czS21tRmZGb3V5Nnh6TU1nMW1kSE5hd1dpbUtsZHRSWXloYUdPeXNNWUxmUjJQWV90c3hK?oc=5",
           "new": false,
-          "tag": "Other"
+          "tag": "Financial"
         },
         {
           "date": "2026-03-18 07:00",
@@ -2401,12 +2393,12 @@
           "tag": "Pipeline"
         },
         {
-          "date": "2026-12-09 11:00",
-          "title": "Strides Pharma Obtains ECOWAS Approval to Acquire Sandoz Generics in Africa - Drug Store News",
-          "source": "Drug Store News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlRNZ0gxVUZYc2ZqUV9FRG5Uam9Kamd1b08wSmZ5b2VuMG90aWk4dy12N1RUenY3VEVKUXVlbzh1RzBIRnpmbGF5QUhNdkN5Yl90NkZkMEduOGdacnpJQTNvWkgwa1l0QjNJYmdrQ0tXNlIycDhkbHFyZUVscHRTdU9SMDBjS1J2WldUT01BYmRQT3dHM0ZUd09Kcw?oc=5",
+          "date": "2026-03-18 07:00",
+          "title": "Sandoz announces partnership agreement with Samsung Bioepis - Sandoz",
+          "source": "Sandoz",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWZHSGpkSEsyYjd4WkdCdENZblJQTDZydUFGQUQxWlBYT3BDdGhkSjlpLTMxWU84U3dlR2l5czliY3NtLXVUUEhWX0toZm5vRVQ1V2FReFZmblcxRjBoOFlEc1h4UlQ3T3BSMWlMWEozOHlRWlQ4X184eHlxUjlWVi1XR19aX2tWajVWUTdhZVljN284cF9vU3NNbnE5ZlcyZGdyZFFudm90N1VZd1E?oc=5",
           "new": false,
-          "tag": "Acquisition"
+          "tag": "Collaboration"
         }
       ],
       "pipeline": []
@@ -2488,15 +2480,15 @@
           "date": "2026-10-14 07:00",
           "title": "Biocon settles Roche's US patent lawsuit over proposed breast-cancer drug copy - Reuters",
           "source": "Reuters",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNakdfLU5JOGdUeGJxZlJYWF8xWk9GMGlHeUcwNkNVcVFZYlNaWmZmeTViUDJDQnZQc09uOG9GV2NnRDNqNnNheTR1OGl2UnFkM1pFUmhZd0NsZHF0WTF4aER5dGxRMnd5TEFqUWxjcWgwcjRqT0NVTWgzZmx1WVdQVjh4dmItcGZBUWNFcDFuemVRNmZOZS03ZU9WNzJNVW94UUlhTkE1Ui1KX1pSaTQ0Y1VCWlZxQW9fMmNrLVdsSWZ5T09OR0YyY0loLWtZQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNakdfLU5JOGdUeGJxZlJYWF8xWk9GMGlHeUcwNkNVcVFZYlNaWmZmeTViUDJDQnZQc09uOG9GV2NnRDNqNnNheTR1OGl2UnFkM1pFUmhZd05EaHF0WTF4aER5dGxRMnd5TEFqUWxjcWgwcjRqT0NVTWgzZmx1WVdQVjh4dmItcGZBUWNFcDFuemVRNmZOZS03ZU9WNzJNVW94UUlhTkE1Ui1KX1pSaTQ0Y1VCWlZxQW9fMmNrLVdsSWZ5T09OR0YyY0loLWtZQQ?oc=5",
           "new": false,
-          "tag": "Other"
+          "tag": "Financial"
         },
         {
           "date": "2026-11-18 08:00",
           "title": "Biocon’s Pebrilzo Becomes First Breast Cancer Treatment Biosimilar Approved Under EMA’s Tailored Clinical Approach - BioPharm International",
           "source": "BioPharm International",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZzMxQTJ1RXVHczhyRkx3WDRpMnowMW5Qb2cwSG9LMlhCc3czd1d2dWktLUNOdVEzeDlFUzNDbU1RcHR3NTZwWExOMjF6Q3ltbGU1d2xyYWtMd21leHNrc0pVWEhXTEk0NnZGOHZTUmRaTHBDZ0daR2VmY3BNSUNFY1dyVjQyYkg4NmlOaVRBSENmbWwtTnlWU3FnNFl5UHZmS0poTVJDaXZJZ2ZqbXhGQlR3UWp3UERNaHBFREBOa1VZWjNVTk91LVVWT0dFWmlHNkc2bnAyR0NEQlhONjZjeDVsRXRMcUg1Skhpd1VR?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZzMxQTJ1RXVHczhyRkx3WDRpMnowMW5Qb2cwSG9LMlhCc3czd1d2dWktLUNOdVEzeDlFUzNDbU1RcHR3NTZwWExOMjF6Q3ltbGU1d2xyYWtMd21leHNrc0pVWEhXTEk0NnZGOHZTUmRaTHBDZ0daR2VmY3BNSUNFY1dyVjQyYkg4NmlNalFDSENmbWwtTnlWU3FnNFl5UHZmS0poTVJDaXZJZ2ZqbXhGQlR3UWp3UERNaHlURUFOblVZWjNVTk91LVVWT0dFWmlHNkc2bnAyR0NEQlhONjZjeDVsRXRMcUg1Skhpd1VR?oc=5",
           "new": false,
           "tag": "FDA Approval"
         }
@@ -2706,7 +2698,7 @@
           "date": "2025-09-02 07:00",
           "title": "MS Pharma and Polpharma Biologics Partner to Expand Biosimilar Access in MENA - BioPharm International",
           "source": "BioPharm International",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnZJTXU0d2lXNEl2TmZtNkNKOUVpX0h1WU0wV0EwT1lrWm0tc19EREdxUnhUNEZ6VGtMQ21yOUxzV2NGU3VVRWNYeFgyZk50MGZ4U0ltSVRHdmw3TUQ4QnNlZFdtaE5OSy1fdUdjdjhQUFNxVzdJTmZwTURKWkowU291TGNkSXlFeGY0bDlsVkVwM0JFZWFSR0kwZTF3SUNjTkFnTWtDb1VoeHBybWV3bndONXFZcXZhMGlZQw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNnZJTXU0d2lXNEl2TmZtNkNKOUVpX0h1WU0wV0EwT1lrWm0tc19EREdxUnhUNEZ6VGtMQ21yOUxzV2NGU3VVRWNYeFgyZk50MGZ4U0ltSVRHdmw3TUQ4QnNlZFdtaE5OSy1fdUdjdjhQUFNxVzdJTmZwTURKWkowU291TGNkSXlFeGY0bDlsVkVwM0JFZWFSR0kwZTF3SUNjTkZuTWtDb1VoeHBybWV3bndONXFZcXZhMGlZQw?oc=5",
           "new": false,
           "tag": "Collaboration"
         }
@@ -2822,20 +2814,12 @@
       ],
       "google_news": [
         {
-          "date": "2026-04-28 05:11",
-          "title": "Samsung Bioepis Releases Second Quarter 2026 US Biosimilar Market Report - BioSpace",
-          "source": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObm04M09GWUZuN19HNVRpR3ZLZkRsZkRYeFBZVVVYb1NRa285b3c1OEd3UG84Q01xSnBMSkN1WnNQTmVrbWhVeXFlRC16bG5IR3QySlFGdEFvU1M0SzFvVUtQNjZYZzZjdm90TGUyYi0wWExKQUtHNlZwdU80MHJ6MVN3VnJOQ3NVTlh5WXVudl9rUHJIQWhtNDl0X2dySGFPSU1USUVzQ0NPYzk0TVFtSFFB?oc=5",
-          "new": false,
-          "tag": "Other"
-        },
-        {
           "date": "2026-02-17 08:00",
           "title": "Samsung Bioepis reaches settlement agreement for Eylea (aflibercept) biosimilar - Ophthalmology Times",
           "source": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVndVNWRGdEx4OGl6Z09zZC1WNlN1SWJVRWllN2lsTW03N1AzUzA5UTQ5UW1pelpTdXBZQl8xTnZZbGszeThSZlBQZDAwU01udXNsMFRUX1hScXBxV1RPX1JYNHluNTdPYUZiem5KVk1QSWtVSWRwQ3huYTVEX09odTl2b0czS21tRmZGb3V5Nnh6TU1nMW1kSE5hd1dpbUtsZHRSWXloYUdPeXNNWUxmUjJQWV90c3hK?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVndVNWRGdEx4OGl6Z09zZC1WNlN1SWJVRWllN2lsTW03N1AzUzA5UTQ5UW1pelpTdXBZQl8xTnZZbGszeThSZlBQZDAwU01udVNsMFRUX1hScXBxV1RPX1JYNHluNTdPYUZiem5KVk1QSWtVSWRwQ3huYTVEX09odTl2b0czS21tRmZGb3V5Nnh6TU1nMW1kSE5hd1dpbUtsZHRSWXloYUdPeXNNWUxmUjJQWV90c3hK?oc=5",
           "new": false,
-          "tag": "Other"
+          "tag": "Financial"
         },
         {
           "date": "2026-03-18 07:00",
