@@ -1,9 +1,121 @@
 {
-  "last_updated": "2026-12-13 23:02:58 IST",
+  "last_updated": "2026-12-14 14:38:48 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Why patients with left-sided colorectal cancer tend to fare better than those with right-sided tumors",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34189",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.14 17:16",
+          "new": false
+        },
+        {
+          "title": "Korea’s home dialysis program gains traction as new peritoneal dialysis patients rise",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34183",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 17:09",
+          "new": false
+        },
+        {
+          "title": "CHA Biotech wins government funding for recurrent corneal erosion treatment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34182",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 16:43",
+          "new": false
+        },
+        {
+          "title": "[Interview] Making chronic itch visible: Korean researchers turn to AI to improve eldercare",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34188",
+          "category": "Hospital",
+          "author": "You Ji-young",
+          "date": "12.14 16:30",
+          "new": false
+        },
+        {
+          "title": "Korea’s new drug coverage for CTEPH exposes gaps in diagnosis and referral",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34187",
+          "category": "Pharma",
+          "author": "Koh Jung Min",
+          "date": "12.14 15:45",
+          "new": false
+        },
+        {
+          "title": "Stroke fatality rates rise in Korea despite fewer heart attacks and strokes",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34186",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.14 15:40",
+          "new": false
+        },
+        {
+          "title": "Daewoong explores new uses for fat-dissolving injection beyond double chin treatment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34184",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 15:32",
+          "new": false
+        },
+        {
+          "title": "Handok launches roll-on minoxidil treatment for male pattern hair loss",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34181",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 15:24",
+          "new": false
+        },
+        {
+          "title": "Korea falls 86 reviewers short of staffing target for faster drug and device approvals",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34185",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.14 15:22",
+          "new": false
+        },
+        {
+          "title": "Hugel taps global dermatologists for market insights at KOREADERMA 2026",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34178",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 13:27",
+          "new": false
+        },
+        {
+          "title": "[ASH 2026] LigaChem Bio’s single-payload CD33 ADC shows potential to address toxicity in AML",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34180",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 13:08",
+          "new": false
+        },
+        {
+          "title": "ABL Bio’s ABL103 combination shrinks tumors in 7 of 8 evaluable breast cancer patients",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34179",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 11:37",
+          "new": false
+        },
+        {
+          "title": "Celltrion’s 5-minute breast cancer injection clears key European regulatory hurdle",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34177",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 09:34",
+          "new": false
+        },
+        {
+          "title": "Retrograde aortic dissection patients twice as likely to need further intervention: Ewha study",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34172",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.14 09:00",
+          "new": false
+        },
         {
           "title": "Gilead Sciences Korea, KDCA partner to improve HIV and hepatitis care",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34176",
@@ -50,118 +162,6 @@
           "category": "Hospital",
           "author": "Kim Kyoung-Won",
           "date": "12.11 14:52",
-          "new": false
-        },
-        {
-          "title": "Fertility experts explore benefits of early LH supplementation in ovarian stimulation",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34169",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.11 14:27",
-          "new": false
-        },
-        {
-          "title": "HLB Innovation’s CAR-T therapy shows early promise in lymphoma ahead of ASH",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34168",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.11 13:53",
-          "new": false
-        },
-        {
-          "title": "Beyond organ donation: Korea weighs medical research involving brain-dead individuals",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34167",
-          "category": "Policy",
-          "author": "Lim Su-min",
-          "date": "12.11 13:42",
-          "new": false
-        },
-        {
-          "title": "J&J wins Korean approval for 1st oral IL-23 receptor-targeting drug for psoriasis",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34166",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.11 13:29",
-          "new": false
-        },
-        {
-          "title": "Korea’s health spending-to-GDP ratio rises most in Asia-Pacific over 6 years, with patients bearing high costs: OECD",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34165",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.11 11:09",
-          "new": false
-        },
-        {
-          "title": "CG MedTech wins Korean approval for in-house production of 3D-printed spinal implant",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34164",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.10 16:39",
-          "new": false
-        },
-        {
-          "title": "Smartphone-readable sensor developed for age-related odor",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34163",
-          "category": "Hospital",
-          "author": "Lim Woong",
-          "date": "12.10 16:05",
-          "new": false
-        },
-        {
-          "title": "Bleeding remains a burden for Korean hemophilia patients despite preventive treatment: survey",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34162",
-          "category": "People",
-          "author": "You Ji-young",
-          "date": "12.10 15:55",
-          "new": false
-        },
-        {
-          "title": "Access to medical subsidies to be expanded for rare disease patients starting in 2027",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34161",
-          "category": "Policy",
-          "author": "Kim Kyoung-Won",
-          "date": "12.10 15:51",
-          "new": false
-        },
-        {
-          "title": "Korea University Guro Hospital adds Siemens Healthineers’ 3T MRI to boost diagnostic capacity",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34160",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.10 15:40",
-          "new": false
-        },
-        {
-          "title": "JW Shinyak seeks to expand sales of Pierre Fabre’s hair care product in Korea",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34159",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.10 14:48",
-          "new": false
-        },
-        {
-          "title": "Korea’s IBD cases more than triple in 15 years as treatment shifts toward targeted therapies",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34158",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.10 14:32",
-          "new": false
-        },
-        {
-          "title": "[Interview] Blocking IL-17F helps clear psoriasis. How close is a cure?",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34157",
-          "category": "Pharma",
-          "author": "Koh Jung Min",
-          "date": "12.10 14:09",
-          "new": false
-        },
-        {
-          "title": "Korea’s biohealth exports forecast to grow 15% in 2027 as cosmetics drive growth",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34156",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.10 13:37",
           "new": false
         }
       ]
