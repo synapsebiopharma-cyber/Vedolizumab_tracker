@@ -1,9 +1,18 @@
 {
-  "last_updated": "2026-12-14 14:38:48 IST",
+  "last_updated": "2026-12-15 04:01:19 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Lunit joins 700,000-woman UK trial to assess AI’s role in national breast screening",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34191",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 11:23",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
         {
           "title": "CHA Biotech wins government funding for recurrent corneal erosion treatment",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34182",
@@ -20,7 +29,7 @@
           "author": "Kim Yoon-mi",
           "date": "12.14 15:32",
           "new": false,
-          "tag": "Clinical Trial"
+          "tag": "Pipeline"
         },
         {
           "title": "Handok launches roll-on minoxidil treatment for male pattern hair loss",

@@ -1,9 +1,25 @@
 {
-  "last_updated": "2026-12-14 14:38:48 IST",
+  "last_updated": "2026-12-15 04:01:19 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Lunit joins 700,000-woman UK trial to assess AI’s role in national breast screening",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34191",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 11:23",
+          "new": false
+        },
+        {
+          "title": "Huons Meditech secures Chinese court ruling against counterfeit aesthetic treatment needles",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34190",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 11:14",
+          "new": false
+        },
         {
           "title": "Why patients with left-sided colorectal cancer tend to fare better than those with right-sided tumors",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34189",
@@ -146,22 +162,6 @@
           "category": "Device/ICT",
           "author": "Kim Yoon-mi",
           "date": "12.11 15:08",
-          "new": false
-        },
-        {
-          "title": "Ewha Mokdong Hospital seeks recognition of emergency care record in tertiary hospital evaluation",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34171",
-          "category": "Hospital",
-          "author": "Kwak Sung-sun",
-          "date": "12.11 14:56",
-          "new": false
-        },
-        {
-          "title": "New technique spares nearly 80% of patients with early breast cancer from lymph node surgery",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34170",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.11 14:52",
           "new": false
         }
       ]
