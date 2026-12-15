@@ -1,9 +1,54 @@
 {
-  "last_updated": "2026-12-15 04:01:19 IST",
+  "last_updated": "2026-12-15 19:44:56 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "L’Oréal’s venture fund, Weiss deepen bets on Korea’s OliX with ￦45 bil. investment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34201",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 18:18",
+          "new": false,
+          "tag": "Financial"
+        },
+        {
+          "title": "[ASH 2026] GC Cell’s CD5-targeting CAR-NK therapy shows 53% response rate in phase 1a trial",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34196",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 15:41",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "[ASH 2026] Curocell’s CAR-T therapy shows 53.5% three-year survival in hard-to-treat lymphoma",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34195",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 15:33",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "HK inno.N takes aim at Japan’s $706 million P-CAB market with K-CAB licensing deal",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34194",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 14:31",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "AbTis strikes 1st global ADC platform licensing deal with US biotech Whitehawk",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34192",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 13:58",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "Lunit joins 700,000-woman UK trial to assess AI’s role in national breast screening",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34191",
@@ -12,6 +57,15 @@
           "date": "12.15 11:23",
           "new": false,
           "tag": "Clinical Trial"
+        },
+        {
+          "title": "Huons Meditech secures Chinese court ruling against counterfeit aesthetic treatment needles",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34190",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.15 11:14",
+          "new": false,
+          "tag": "Other"
         },
         {
           "title": "CHA Biotech wins government funding for recurrent corneal erosion treatment",
@@ -39,51 +93,6 @@
           "date": "12.14 15:24",
           "new": false,
           "tag": "Other"
-        },
-        {
-          "title": "[ASH 2026] LigaChem Bio’s single-payload CD33 ADC shows potential to address toxicity in AML",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34180",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.14 13:08",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "ABL Bio’s ABL103 combination shrinks tumors in 7 of 8 evaluable breast cancer patients",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34179",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.14 11:37",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "Celltrion’s 5-minute breast cancer injection clears key European regulatory hurdle",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34177",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.14 09:34",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Gilead Sciences Korea, KDCA partner to improve HIV and hepatitis care",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34176",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.11 17:47",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Boryung partners with Konkuk University to expand space life sciences research",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34175",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.11 15:35",
-          "new": false,
-          "tag": "Collaboration"
         }
       ]
     }
