@@ -1,9 +1,36 @@
 {
-  "last_updated": "2026-12-15 19:44:56 IST",
+  "last_updated": "2026-12-16 03:07:24 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "JW Holdings enters AI-powered lab automation market through exclusive deal with China’s XtalPi",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34203",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.16 10:20",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "Celltrion’s experimental FcRn inhibitor lowers IgG levels in primates",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34205",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.16 10:18",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "Hugel looks beyond toxins and fillers with US regenerative aesthetics deal",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34202",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.16 09:36",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "L’Oréal’s venture fund, Weiss deepen bets on Korea’s OliX with ￦45 bil. investment",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34201",
@@ -74,25 +101,7 @@
           "author": "Kim Yoon-mi",
           "date": "12.14 16:43",
           "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Daewoong explores new uses for fat-dissolving injection beyond double chin treatment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34184",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.14 15:32",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Handok launches roll-on minoxidil treatment for male pattern hair loss",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34181",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.14 15:24",
-          "new": false,
-          "tag": "Other"
+          "tag": "Financial"
         }
       ]
     }
