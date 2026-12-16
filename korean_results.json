@@ -1,9 +1,81 @@
 {
-  "last_updated": "2026-12-16 03:07:24 IST",
+  "last_updated": "2026-12-16 11:53:03 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "GI Innovation seeks progress in drug licensing talks at JP Morgan Healthcare Conference",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34216",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.16 16:48",
+          "new": false
+        },
+        {
+          "title": "Korea, Taiwan and Japan strengthen cooperation on kidney disease management",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34215",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.16 16:12",
+          "new": false
+        },
+        {
+          "title": "Bill would require foreign-trained nurses to pass preliminary exam for Korean licensure",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34213",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.16 15:41",
+          "new": false
+        },
+        {
+          "title": "[Interview] IBD treatments are restoring patients’ lives, but Korea’s reimbursement rules still delay access",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34212",
+          "category": "Hospital",
+          "author": "Koh Jung Min",
+          "date": "12.16 14:54",
+          "new": false
+        },
+        {
+          "title": "Ewha Mokdong Hospital upgrades cardiac cath lab to improve emergency care",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34211",
+          "category": "Hospital",
+          "author": "Kim Eun-young",
+          "date": "12.16 14:26",
+          "new": false
+        },
+        {
+          "title": "Huons targets growing high-concentration artificial tears market with exclusive NEUL deal",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34210",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.16 14:18",
+          "new": false
+        },
+        {
+          "title": "Korea’s drug reviewers hear firsthand what rare disease treatments mean to patients and families",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34209",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.16 14:08",
+          "new": false
+        },
+        {
+          "title": "Onconic seeks H. pylori indication for Jaqbo just weeks after first Chinese approval",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34207",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.16 13:43",
+          "new": false
+        },
+        {
+          "title": "[ASH 2026] Hanmi's tuspetinib combination shows 79.4% composite complete remission rate in newly diagnosed AML",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34206",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.16 13:17",
+          "new": false
+        },
         {
           "title": "JW Holdings enters AI-powered lab automation market through exclusive deal with China’s XtalPi",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34203",
@@ -90,78 +162,6 @@
           "category": "Pharma",
           "author": "Kim Yoon-mi",
           "date": "12.15 14:31",
-          "new": false
-        },
-        {
-          "title": "Korea fast-tracked medical innovations. Now companies fear a regulatory bottleneck",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34193",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.15 14:06",
-          "new": false
-        },
-        {
-          "title": "AbTis strikes 1st global ADC platform licensing deal with US biotech Whitehawk",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34192",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 13:58",
-          "new": false
-        },
-        {
-          "title": "Lunit joins 700,000-woman UK trial to assess AI’s role in national breast screening",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34191",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 11:23",
-          "new": false
-        },
-        {
-          "title": "Huons Meditech secures Chinese court ruling against counterfeit aesthetic treatment needles",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34190",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 11:14",
-          "new": false
-        },
-        {
-          "title": "Why patients with left-sided colorectal cancer tend to fare better than those with right-sided tumors",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34189",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.14 17:16",
-          "new": false
-        },
-        {
-          "title": "Korea’s home dialysis program gains traction as new peritoneal dialysis patients rise",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34183",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.14 17:09",
-          "new": false
-        },
-        {
-          "title": "CHA Biotech wins government funding for recurrent corneal erosion treatment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34182",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.14 16:43",
-          "new": false
-        },
-        {
-          "title": "[Interview] Making chronic itch visible: Korean researchers turn to AI to improve eldercare",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34188",
-          "category": "Hospital",
-          "author": "You Ji-young",
-          "date": "12.14 16:30",
-          "new": false
-        },
-        {
-          "title": "Korea’s new drug coverage for CTEPH exposes gaps in diagnosis and referral",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34187",
-          "category": "Pharma",
-          "author": "Koh Jung Min",
-          "date": "12.14 15:45",
           "new": false
         }
       ]
