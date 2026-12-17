@@ -1,9 +1,45 @@
 {
-  "last_updated": "2026-12-16 18:16:12 IST",
+  "last_updated": "2026-12-17 06:17:01 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Hemophilia B patients await access to gene therapy that could end lifelong injections",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34223",
+          "category": "People",
+          "author": "Kim Yun-mi",
+          "date": "12.17 15:05",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "JW Pharmaceutical to tap microgravity in space for AI-driven drug discovery",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34218",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.17 10:41",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "Roche launches liver cancer detection algorithm as Korea’s 1st digital in vitro diagnostic device under new law",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34217",
+          "category": "Device/ICT",
+          "author": "Kim Yoon-mi",
+          "date": "12.17 10:36",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "Celltrion expands into eye diseases in Brazil with Eydenzelt launch",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34219",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.17 10:35",
+          "new": false,
+          "tag": "Other"
+        },
         {
           "title": "GI Innovation seeks progress in drug licensing talks at JP Morgan Healthcare Conference",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34216",
@@ -75,33 +111,6 @@
           "date": "12.15 18:18",
           "new": false,
           "tag": "Financial"
-        },
-        {
-          "title": "[ASH 2026] GC Cell’s CD5-targeting CAR-NK therapy shows 53% response rate in phase 1a trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34196",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 15:41",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "[ASH 2026] Curocell’s CAR-T therapy shows 53.5% three-year survival in hard-to-treat lymphoma",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34195",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 15:33",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "HK inno.N takes aim at Japan’s $706 million P-CAB market with K-CAB licensing deal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34194",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 14:31",
-          "new": false,
-          "tag": "Collaboration"
         }
       ]
     }
