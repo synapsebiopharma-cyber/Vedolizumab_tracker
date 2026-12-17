@@ -1,40 +1,9 @@
 {
-  "last_updated": "2026-12-17 06:16:31 IST",
+  "last_updated": "2026-12-17 14:34:11 IST",
   "companies": [
     {
       "company": "Polpharma",
-      "website": [
-        {
-          "date": "15 September 2026",
-          "title": "Science’s future chooses Polpharma. The company tops the Universum 2026 ranking",
-          "link": "https://polpharma.pl/en/sciences-future-chooses-polpharma-the-company-tops-the-universum-2026-ranking/",
-          "new": false
-        },
-        {
-          "date": "21 July 2026",
-          "title": "Polpharma Strengthens Its Position in Central and Eastern Europe – Biofarm, the Leader of the Romanian Market, Joins the Group",
-          "link": "https://polpharma.pl/en/polpharma-strengthens-its-position-in-central-and-eastern-europe-biofarm-the-leader-of-the-romanian-market-joins-the-group/",
-          "new": false
-        },
-        {
-          "date": "20 May 2026",
-          "title": "Polish RNA Technology Platform",
-          "link": "https://polpharma.pl/en/polish-rna-technology-platform/",
-          "new": false
-        },
-        {
-          "date": "13 March 2026",
-          "title": "Polpharma opens an office in India, strengthening global collaboration and API supply chain resilience",
-          "link": "https://polpharma.pl/en/polpharma-opens-an-office-in-india-strengthening-global-collaboration-and-api-supply-chain-resilience/",
-          "new": false
-        },
-        {
-          "date": "12 February 2026",
-          "title": "Polpharma SA launches a project under the STEP initiative",
-          "link": "https://polpharma.pl/en/polpharma-sa-launches-a-project-under-the-step-initiative/",
-          "new": false
-        }
-      ],
+      "website": [],
       "google_news": [
         {
           "date": "2026-12-09 14:02",
@@ -51,17 +20,17 @@
           "new": false
         },
         {
-          "date": "2026-12-12 06:18",
-          "title": "Zydus, Polpharma Biologics Sign Guselkumab Biosimilar Deal for North America - Machine Maker",
-          "source": "Machine Maker",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzlZalBJTmFRaTg1M3E3eVlmY3E1VFpZY1lnbU5kcHZYTnZ0M25ENl9NekZSQkpoSjFNZXhZeUt0LWhzSi1FQjRGVG5iMDVKUS1UZS05eUNMeS1RTWxHRWhYV0U1TUlZclBSNERGMWc4V3ppTjhmQldnX3RvX2k1Unh6YWNjUHlWR2pobXA2UURQOHhBZzctLXE0XzdKdzQ0OVhkbmRKelBrcGVxLUE?oc=5",
-          "new": false
-        },
-        {
           "date": "2026-12-09 14:02",
           "title": "Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada - PR Newswire",
           "source": "PR Newswire",
           "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSW1sT0lGZjBPUVJTODVSUUhfbEdKcUhsTk05bm8zT3YwUm1jTE40ME9wdGZHMHFYQ0JZOExrWjF2UUxydFByOXpQVUdmWTBsdmRzRExyNjVJNG1Idlp3QW5QNjVWbVk4V2k5Q21ZaEJ2aEJfWU1jM1NfUElyN0FNWkhwMW5JZndrZl84ckExVGtWMnV5akVCS3dfUmZxWDZpaFkzM1kyOWxua2ZYcGhINldLTHc5SlJWWXpJMG1KUGY2SzQtNFo5WXRyNlhaQlhhUXVRUmZjQUhmYkhQWnNBR3Q4WXdVRUpOVUd2MTZEdXhjX1R5WFhWZEo0Rk9Gb3M1RGJ1WkJnUXVYY2FyaWFPRXNfejNEVTdZd2dkMVVLLUJDWnpWWWljQXFXUQ?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-12 06:18",
+          "title": "Zydus, Polpharma Biologics Sign Guselkumab Biosimilar Deal for North America - Machine Maker",
+          "source": "Machine Maker",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPXzlZalBJTmFRaTg1M3E3eVlmY3E1VFpZY1lnbU5kcHZYTnZ0M25ENl9NekZSQkpoSjFNZXhZeUt0LWhzSi1FQjRGVG5iMDVKUS1UZS05eUNMeS1RTWxHRWhYV0U1TUlZclBSNERGMWc4V3ppTjhmQldnX3RvX2k1Unh6YWNjUHlWR2pobXA2UURQOHhBZzctLXE0XzdKdzQ0OVhkbmRKelBrcGVxLUE?oc=5",
           "new": false
         },
         {
@@ -79,13 +48,6 @@
           "new": false
         },
         {
-          "date": "2026-12-10 17:47",
-          "title": "Zydus Lifesciences Inks Deal with Polpharma Biologics for Proposed Tremfya Biosimilar in US, Canada - Medical Dialogues",
-          "source": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMXg5c2dlcTNUVjVnV0lBUU5rWmNfaUNqLWpTSGo3OXc3MmY1NVVxeEhFV3YyNTdXMGhrUUFuU2F0RUQ1ak9Gc1hpcVdXaXg1aUJLTHdoLTF2Q0FFTzVMTXJaM1J6b1dqWEJTTFgzVnVkLVpFVlNQZTE2RHRDaXFLTGhvWDlBU3JHRGFzU2x6Rk1tSDRicjFGaFgtSXBDc0xWYnhFU0VoOXgycHZ6YlpUMjdiQTEwaXAwMFVvNGhKQV9sbGIwZ0c1Xzd3UF85MWNzTjlEeWVpa3dldGgwMXV1NElsTUF5b2xCa0HSAe8BQVVfeXFMTlNYX3NKdTdnaHRJbS1MU0d2VUpzTGdoQW1xVzBqR2loV0xkX1RMZlpxWUYtY2JhZktnQjFlWGlPaHp1UWhLbmxuLWFvYUozc3pONWRmMDZKY0tsRWpIZUlSRWRMQ2lFeENNaDYwNC03OENMb2Jrc29CSUhJMG9wbDdMNVd3andDMUVkY29jeXpabVktQWJOLWNNbnJnYlczTFdjYVh5MElMSExrMFloVkdVbWVrX3FmZXlHbjJucXRTS1d2UVM5b094REcxUnItVEE5bjAyX3BvYm0tc3JLdG1udkZ2YVoyb2JUYW1iY3c?oc=5",
-          "new": false
-        },
-        {
           "date": "2026-08-03 07:00",
           "title": "Polpharma Biologics gains FDA and EMA review acceptances - PharmaTimes",
           "source": "PharmaTimes",
@@ -97,6 +59,13 @@
           "title": "Polpharma and Fresenius Kabi's Vedolizumab Biosimilar PB016 Clears FDA, EMA Review Acceptance - BioPharm International",
           "source": "BioPharm International",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGRfUUwzQmI1S2hCNXMyUTZaSFFySFYtdmxJRGx4b2VYNm41MkVsakNfS1kyU3gybVZsZ2FFZXRHTTVwdzBIeEk1cm56Z0JnanhPM0F2b1VrQU85WDFrczZqMWlrQTN5eEI5dVlDaTlEeXp4NTNrRlQxOXpRQlNITS1ialpzRnplbW5LQjljVDlleHBjZ2N5ZkFpSmdQV0RyVHRBNUlQVlNEXzZNRld4d3RFMDFwcTRuczRXb2tqWjhSZ3M4TndnX09CNWxPVlNG?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-10 17:47",
+          "title": "Zydus Lifesciences Inks Deal with Polpharma Biologics for Proposed Tremfya Biosimilar in US, Canada - Medical Dialogues",
+          "source": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMXg5c2dlcTNUVjVnV0lBUU5rWmNfaUNqLWpTSGo3OXc3MmY1NVVxeEhFV3YyNTdXMGhrUUFuU2F0RUQ1ak9Gc1hpcVdXaXg1aUJLTHdoLTF2Q0FFTzVMTXJaM1J6b1dqWEJTTFgzVnVkLVpFVlNQZTE2RHRDaXFLTGhvWDlBU3JHRGFzU2x6Rk1tSDRicjFGaFgtSXBDc0xWYnhFU0VoOXgycHZ6YlpUMjdiQTEwaXAwMFVvNGhKQV9sbGIwZ0c1Xzd3UF85MWNzTjlEeWVpa3dldGgwMXV1NElsTUF5b2xCa0HSAe8BQVVfeXFMTlNYX3NKdTdnaHRJbS1MU0d2VUpzTGdoQW1xVzBqR2loV0xkX1RMZlpxWUYtY2JhZktnQjFlWGlPaHp1UWhLbmxuLWFvYUozc3pONWRmMDZKY0tsRWpIZUlSRWRMQ2lFeENNaDYwNC03OENMb2Jrc29CSUhJMG9wbDdMNVd3andDMUVkY29jeXpabVktQWJOLWNNbnJnYlczTFdjYVh5MElMSExrMFloVkdVbWVrX3FmZXlHbjJucXRTS1d2UVM5b094REcxUnItVEE5bjAyX3BvYm0tc3JLdG1udkZ2YVoyb2JUYW1iY3c?oc=5",
           "new": false
         },
         {
@@ -149,6 +118,13 @@
           "title": "Alvotech (ALVO) Stock Still Looks Cheap Following A 76% Slide - Yahoo Finance",
           "source": "Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTG0wOXpiMjMwSWZsM0szRm85eHdRNm5XaUVaYUVZejAxWTE3SXlHd0RCQy1zZzI1TEZoSm1tcXJ1S2NIZGpQVUdNMTNuNXcxTVBBdWZ5NDhNMTNRWjVNd2k4cXA3NGd1RkZBTGo0WUM2UEwwMWE5bFZJc1JFS2ZOT3FTeXNfVWJ2aENvaXBZQ0pzOVBWNHFPN210R2s?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-17 01:24",
+          "title": "Alvotech And AbbVie Resolve Disputes Relating To Alvotech's Adalimumab Biosimilar In Europe - Legal 500",
+          "source": "Legal 500",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMC01LXJvbzV1d3pmZTZ2RVlESjB1cGNRUlJZdnN6dXhSUjM5R1lEU3IwNldlWk1HV3M4b1I5VVlZa2ZjTWZSbWNPcGE3TzdxTzJ5dWZTR1NkbmR5Q2YtMVZtSWpqS2NEcllDcUZBcHNEWVJiOXR6cXhDVlVua0NSNzBFN2ZLblhxY1pFX2h1UXdRbHJ5QjI1dGJsdjh3UzR1TFlwTDI4VUtkSHYzX0drV09ESEg4NVpPUlVmNi1WUDJRQlZneE9lQnZSMVZRQzFpTnh4aEszOG9ZU1FFOUticzVSLWotWm5sVFBEaHpZUmtfMjZfcXMxeW1wMlRJVVBFUVR6WHdvZ1owTTQ?oc=5",
           "new": true
         },
         {
@@ -159,31 +135,10 @@
           "new": false
         },
         {
-          "date": "2026-12-07 14:14",
-          "title": "Alvotech Stock Gains 19.3% on Three FDA Biosimilar Approvals - Nasdaq",
-          "source": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVZ0OC1TTTgxWXQweWRsc1B6bnpvNDJJZXBIUkV3SVotS0NZQmhBZ3RoS3FqWE9lcV9VcjNQYXBqbVhLZS13dHpLdXpIV21kQjFIZGh6Ulc3bkJJdy1Gb252ZmJXWUxBSGRjUW9TaHZRc0dLVm9mdDFlSUdOcW50VEdodzd4UXlSZ1BLRWVoWnA?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-10-07 07:00",
-          "title": "Alvotech and LOTTE Biologics announce US-based manufacturing agreement to increase global supply - BioSpace",
-          "source": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbENzZDZ3SWdNekZmTU9BSklFSGUzTE9FNGR1Zzg0OHNOYk44clM3VU9vQVRpOVlCVXdLNFVtMURjN2E3b1NYV2UzT1BjcTR3V0JaUEZGUHlyRHg1eWwtZVdXUElqMHZXUHV1YnJSSXpjMF9pSm53RnpvbTI2Z0o2d3I3bnkzMVFRVTR5ZV9oOGxSVTlVcGthQ0Q1V2ZndjNjZTNHU2JPaklQT1g4elgwSkVCaVdUOWpJVk83dy1DLVRlajJEWEpQVERFRFRqTXFESmc?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-12-10 21:00",
-          "title": "Alvotech(ALVO) Stock Price Today | Quotes & News - Moomoo",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQeUNxR2ZfSnZFU19fTVAzdWE1aDh6SlRrcHZJc21CdjhBcUJmd3ROYTNKQndtQjdvTFhvN09IWDFzVXp5eDVyazk1dC15TmV1X0dqMFdnNVVxdGswdV9CVXNib0sxeGxIU3FwaTBMS2p6aVJYZkY2S1RNZXBONUc0ZDVBMldlWENwMjJqeFltRUpkbGUtREZzZVBoWUtGM0ZJQ2RBYTJtV0hETmNCNnpYSGNXdFdybnRhYkJHeTZBYTdWNF9OaDFNeUppeXlHZjJIMTdyam9qZWRhVi10MEJrTnZjT0k2TlhYR05CQnQxOW5raVpScEh6X0FjVDRXOFFUTWRSUzdVMW1xNmtWd09HOHVGWGVlYmh4TzJCWVBLaWcydHRaUW9GQWRrUTNSTTNnZE42WUtwaW1pclJtLVJxMGlqYlRRMFRSb3NLR0RvVDNZdFVUU0x0SFJodXkzSHMyV2JOMDNKWQ?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-12-11 08:49",
-          "title": "FDA Approves SIMPONI® And SIMPONI ARIA® Biosimilars From Teva/Alvotech Partnership - Legal 500",
-          "source": "Legal 500",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEtJQXIxS2E0alpyQ2RTamw5Y0pRMXZTWmtaelRKNWE1V1htN0pQVnVMbE9va3duLUhabVphX21idDhGR0pmYWJ2Q2JfWkZsQzgxb0NRZ1AxQmNRSXRvbmhmVEtyUDYtelFGUWdJaHdGYVlCMGJ1RDlEdFdDNmVWZGJMZ3pNZU5LLVBYRE9GTy16VGp5VVBHOHBvMVk2eE84VFh0dTFmY3pHeU50UkJlOUp1M1BlN3dCX2stZktSRVVFN2JtSXF1SlpEbkFWRmt1VDBYTFUtUEJDQmotVGpkN2w3aDhNX2otczhRWW5sTU1Ya1ZNelo3b0ZYaTI?oc=5",
+          "date": "2026-12-14 19:35",
+          "title": "Alvotech (ALVO) Stock Drops 10.6% Today - GuruFocus",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Cd1lUSmZPdWZybVN5eTZTSUpuSW9DT2M4VG56alRTZ0JjYXVLWDloYXlJOEtlaVZWN0RNQmREamVJZUlGNTdsWG5FcTFhclIxZndvX1hCWFBrcXMyRGc4ZE8wUm9seTdPWllUZXgtZnNmQkVvWDFaSGEwc2NUeVU?oc=5",
           "new": false
         },
         {
@@ -194,17 +149,10 @@
           "new": false
         },
         {
-          "date": "2026-10-05 07:00",
-          "title": "Alvotech Wins FDA Nod for 2nd Simlandi Manufacturing Suite - BioPharm International",
-          "source": "BioPharm International",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVYtc2Q1a19EQ1o3NmRrTXI2VldhZGthak14QjhPNlBuZXNvQmhxaXVWT0t2aE4tWXN1WGJUR3JMNFpUR1ktdXVSTHQ4X212Wk9JQ2lzRDBZZDhQd1AzeDRTRzNDU3F5TngxdDFHRHEtU25ST0lWZmFrQW5ZZHgwUUY0ZXprekZRd0FKcWlZVHZRV0pxd2g1XzJFSkdyUQ?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-12-05 08:00",
-          "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
-          "source": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
+          "date": "2026-10-07 07:00",
+          "title": "Alvotech and LOTTE Biologics announce US-based manufacturing agreement to increase global supply - BioSpace",
+          "source": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbENzZDZ3SWdNekZmTU9BSklFSGUzTE9FNGR1Zzg0OHNOYk44clM3VU9vQVRpOVlCVXdLNFVtMURjN2E3b1NYV2UzT1BjcTR3V0JaUEZGUHlyRHg1eWwtZVdXUElqMHZXUHV1YnJSSXpjMF9pSm53RnpvbTI2Z0o2d3I3bnkzMVFRVTR5ZV9oOGxSVTlVcGthQ0Q1V2ZndjNjZTNHU2JPaklQT1g4elgwSkVCaVdUOWpJVk83dy1DLVRlajJEWEpQVERFRFRqTXFESmc?oc=5",
           "new": false
         },
         {
@@ -212,6 +160,27 @@
           "title": "Alvotech (ALVO) Wins FDA Approvals, Is The Stock Still Cheap? - Yahoo Finance",
           "source": "Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNak1NWGtERk9MMFF5b3AwRDc2UXJtY2t3WHFhT0tIMHMzbzFyVFRWUTNBdUJEdFRLQWhlNFViVVUwUjJQUFZGVndRbEszZDZYY0l1TE9PNVRMNUZxOUU3RWZxTzdKVXZfZk5jeW0wa0tzenN6QXZ0U0VFTG8yb3BNLTA4MFlJSldiQWwyM2Z5MHdNWUdlbjdyeHo1UENNUQ?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-04 08:00",
+          "title": "Alvotech extends rally as FDA approves biosimilar to J&J’s Simponi - Seeking Alpha",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaldVRU00ZGFTOXZtUzdtUHNNVEpHdTVDZVcxUVk1b2pEWGRqTUxnNFFTZ3ZXTkVFdURVQkp0WUxWWC1TOFJuRkNvS21mYzVYaVF4bEExZE9lRkxWYXQwMHhrOTlQOENEVjZYbDFUVDFFRUVTa0xyX2Y5R1BQd29rZnltLTQ?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-11 08:49",
+          "title": "FDA Approves SIMPONI® And SIMPONI ARIA® Biosimilars From Teva/Alvotech Partnership - Legal 500",
+          "source": "Legal 500",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMEtJQXIxS2E0alpyQ2RTamw5Y0pRMXZTWmtaelRKNWE1V1htN0pQVnVMbE9va3duLUhabVphX21idDhGR0pmYWJ2Q2JfWkZsQzgxb0NRZ1AxQmNRSXRvbmhmVEtyUDYtelFGUWdJaHdGYVlCMGJ1RDlEdFdDNmVWZGJMZ3pNZU5LLVBYRE9GTy16VGp5VVBHOHBvMVk2eE84VFh0dTFmY3pHeU50UkJlOUp1M1BlN3dCX2stZktSRVVFN2JtSXF1SlpEbkFWRmt1VDBYTFUtUEJDQmotVGpkN2w3aDhNX2otczhRWW5sTU1Ya1ZNelo3b0ZYaTI?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-11-27 08:00",
+          "title": "Alvotech (ALVO) Stock May Be A Bargain As Its US Appeal Starts - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamJweXZzT1pWc3NveFdpTGZzNEdSNkxKOHBBWmpvN210S01Rc2piak5xMFlDSnNsS1pZTXF5a0piSDBaUDlId2FUMkpYY05laVF2V2ljcl95MlJSLUpwbTJ0OC1od1ZVaXB0U21welVUR1ZxcUNTVGpUMXgwOFltWW1sLUs5NU1SelNvSHBWNWJLZDQ4UUY0UnZJZXI?oc=5",
           "new": false
         }
       ],
@@ -270,10 +239,10 @@
           "new": false
         },
         {
-          "date": "2026-12-16 16:59",
-          "title": "Fresenius Medical Care AG (FME) Managing Body Member Buys €201K in Shares - TradingView",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUkxTNldORVpPaklTcnRYYjdKM1JVc0FWRHQwMGlfaW9LMFdIRVV1YkJyUkdmWHN5NllYUDU3dDlVV2dmOVJxbUY1YVVfSHhuVDc4ejNHSEF4ZFBUVWlCQWJJcFhUSnFGdTI4cE1tTFdPMlMyYjdtWjlfUGFkX0p6ZGlyZVJPZUlQTy1EaTdNNlFXTW5LREFLT3daSTZBSUw3YVBNSmpoWHo3elFDUWdyRTEyRTB6dUV1XzVvZmc0Ty1RbHVvbUVoeVNZSlA?oc=5",
+          "date": "2026-12-15 03:15",
+          "title": "3 Key Earnings Takeaways for Investors in Fresenius Medical Care - The Motley Fool",
+          "source": "The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3lyRzJaVGFMQTdnQldJRkRaaWhBTHlLLVItVDZtbGxtZVgxdGZtWHc0YzZaT2o1ZzVNZ1ZhYVl2MDgzTS1kREZCaVBvZDNnVUJUSEhXejhJeS1rWVFQWjVleWY5anNKRFAyVU1qRlJ3ZU1qOFpJRzZjS2MxMlFTa0ZhN3VEQ3pYUGtvUTc1Sl9DR2pRbXdLbndKNUI4Z3RtZjRqcFZqYUs5dWhEdVM4c0UweUE?oc=5",
           "new": false
         },
         {
@@ -284,18 +253,18 @@
           "new": false
         },
         {
-          "date": "2026-10-07 07:00",
-          "title": "Shervin J. Korangy appointed CEO of Fresenius Medical Care to lead the next phase of strategic development and long-term profitable growth - Fresenius Medical Care",
+          "date": "2026-10-20 07:00",
+          "title": "Statement Regarding United States Department of Health and Human Services' Release of the Kidney Care National Plan - Fresenius Medical Care",
           "source": "Fresenius Medical Care",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZlNRSE16c2Q3aDNDZkNkQnNVTnNGcm13VXhDMnNuZWt4b2l6c2t2aE1BbTB0UWYzekpzR1M3TFd4VTBmYWl1Q3N5RUtMR1M3Vm5aLV82eXQ4X1R2SFd2RlM4X1ZzcU5WRVZlUkc0bXFvbVJoam5Mbmx3NVl5dXJJSDRLWVpaUFhjMnNFdFJ1bFk1S2lvT1lnRU1Kd29mYmJaalJTS2NYaTBxRkVoTl9wQ3dSWERzTS00NHpoTVFIeE1JVG9RQlVsYnhNTHVfOWMtZTZXMlB1YUlCUDRHU0FBZ29RelduR0k4M1JXN2hNdVJvdkY4ZUtKZzNpTm9nb2s?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWE0tNnVHZ2pZaE0ySG94aF9FVWoxNjc3ZE82eWRVNHk3RE03N2xXS0psQzJZMzNocHQ2LW9DdmY5bHB6bGREdUczV0RQOWNSRFdDV3RPYlF4SU9mRWo1N3EyLWdTTDZmcVkwRHJHV2tuYWRnUXdJemg5S0VPYjIzY3FrTVZCVzR0VmI4QmIwUVNKZ0NwXzVtU0tZdjBJNUhFRVIw?oc=5",
           "new": false
         },
         {
-          "date": "2026-12-15 03:15",
-          "title": "3 Key Earnings Takeaways for Investors in Fresenius Medical Care - The Motley Fool",
-          "source": "The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3lyRzJaVGFMQTdnQldJRkRaaWhBTHlLLVItVDZtbGxtZVgxdGZtWHc0YzZaT2o1ZzVNZ1ZhYVl2MDgzTS1kREZCaVBvZDNnVUJUSEhXejhJeS1rWVFQWjVleWY5anNKRFAyVU1qRlJ3ZU1qOFpJRzZjS2MxMlFTa0ZhN3VEQ3pYUGtvUTc1Sl9DR2pRbXdLbndKNUI4Z3RtZjRqcFZqYUs5dWhEdVM4c0UweUE?oc=5",
-          "new": false
+          "date": "2026-12-16 16:59",
+          "title": "Fresenius Medical Care AG: Dr. Jörg Häring, buy - TradingView",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUVpsMThnbV9SMVVyX2p4enpTaUVvT2tEaWxUSU9VSlZPaV9TcXJTOVFheUsyd1R5dUxpbHFVcW9wTjMwOFV4SXEyT0FFVFRBTVBZR0hBZUlQVGhFQ01hZG5ybWEtZWJMWXhqcFRndFFUOHROMEU5eV9Lb1ZTMEFvcXNlRm5DNWZtTmdHYlJIeXFRZ3ZmSm5kcjFFa09sWm8?oc=5",
+          "new": true
         },
         {
           "date": "2026-12-15 22:01",
@@ -312,10 +281,10 @@
           "new": false
         },
         {
-          "date": "2026-12-07 16:48",
-          "title": "Fresenius Medical Care AG Resolves to Cancel 2,800,000 Treasury Shares to Reduce Share Capital - Nasdaq",
-          "source": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZF9KSmY2WFMxVURQMUNHN1N0NDZOUU4yVWVSQWtJTC1vbGNIS1dfbW9zMXpsSkhRTG9QRWZRWGp0THpWMHB2STB4M3JocjN6R3ViNHY4TEdXZm13NnhWeE9tbGFkMHIzM1RnNEZiYlQ0aGplUjVka01BZWt6V1FTbm1VaEdaRDVXMnJGX190M0pobHFuUFpqQkJuTEFMYXFZMHVSQjNvQlVMc01SbDF3aEczZXRxcUlURkE?oc=5",
+          "date": "2026-07-07 07:00",
+          "title": "Infusion Pump Correction: Fresenius Kabi Issues Correction for dropped or jarred Ivenix Large Volume Infusion Pumps - U.S. Food and Drug Administration (.gov)",
+          "source": "U.S. Food and Drug Administration (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQd3huRUdsSEE4QU54djZnOURwREdhd0JmbXFMMDNEclhFb0JqUVBjR0J3eUZWZnFaa1U4enVzck90UHNRZmgyZjlHQ3dsaE1GaVFCNWxFNHpFMDV1R0ZUUFVIMkMtZU5HckxYZjVkbndxZm4za2V5T0tOdEZqTzVtdWRra01ZTXpFZkZHcVZiT2JTQ3Vnd0pTclY4WW5MWEQ1akpWQVFIWHRtZXZuaEgzM2JqTlptVnNlWm4yWklsX28xM0hNcEZ4NkpxS1p1Ymt0U0RRSGhuU3NwZUx1TTFWTlk0bzFaLUdQX3pBbFFSR2hjX0dKamxGcklTdDZwVWZf?oc=5",
           "new": false
         },
         {
@@ -326,10 +295,10 @@
           "new": false
         },
         {
-          "date": "2026-12-16 15:42",
-          "title": "Fresenius Medical Care AG (FME) BlackRock Reports 6.86% Total Voting Rights - TradingView",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNHYtZTdhM0l2V0o1R010Ni1oei1kY21IYlFwNDlybGxsOTJMWlRWMTFHeFlwbS1mV1U3WTJnc3NTdXB4TjhtQjJXdVFHTzhaSFd1N2VscWFuYnZtN0Vubk83XzZhblhoeFZ2aXhrN1B5U2wtdVJEMHh0M3RUTThISlBYOENHdlk2UkFtUEo0R2tQV2UzdmFaM1FDelE5TDJsQk5wM3VyaGFCTXdYQWExY1pWbTlIVUhTQ3Jla3lCcTF1RFZ3VWFoaVBUSVVjU00?oc=5",
+          "date": "2026-10-07 07:00",
+          "title": "Shervin J. Korangy appointed CEO of Fresenius Medical Care to lead the next phase of strategic development and long-term profitable growth - Fresenius Medical Care",
+          "source": "Fresenius Medical Care",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZlNRSE16c2Q3aDNDZkNkQnNVTnNGcm13VXhDMnNuZWt4b2l6c2t2aE1BbTB0UWYzekpzR1M3TFd4VTBmYWl1Q3N5RUtMR1M3Vm5aLV82eXQ4X1R2SFd2RlM4X1ZzcU5WRVZlUkc0bXFvbVJoam5Mbmx3NVl5dXJJSDRLWVpaUFhjMnNFdFJ1bFk1S2lvT1lnRU1Kd29mYmJaalJTS2NYaTBxRkVoTl9wQ3dSWERzTS00NHpoTVFIeE1JVG9RQlVsYnhNTHVfOWMtZTZXMlB1YUlCUDRHU0FBZ29RelduR0k4M1JXN2hNdVJvdkY4ZUtKZzNpTm9nb2s?oc=5",
           "new": false
         }
       ],
@@ -361,20 +330,6 @@
           "new": false
         },
         {
-          "date": "2026-12-07 23:52",
-          "title": "Ex-Sun Pharma executive takes charge of Dr Reddy’s API business - ETPharma",
-          "source": "ETPharma",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDNWTHgzRzFseG1oY1VhazB1Z3REWEQ5cnNNaUFWVDdwclhMekFkSE1jZ28xdlBtbTI5OVNuYTkwR2hzNC1sU3B3WW1QaGhtRGtFMDVaVDZOOFhEUFJLOE5pWUNLbXBhLTVjTjJWaVRXQVdpOE16bzdKUDR3UF8wc21uSzJzSW9weUNrWVJyZzhfQWZwUG5VMVd4SDB3Y0lwa1NXWWdGeUhDUG5YTUo4Q2kwbldtTmJkOEx2a1RDMVR1WXhEeU5IMW1EZ0Fmb1pKSlJF0gHYAUFVX3lxTE9Gb2I1MUZsajU4V0NiLWZvMENoZ2tLRzIyMVFKNTZFWWdNZ3pfZmZudUxpRHR3RHVkcVBtSGtEMU5QQWtUWDJqQXZzcnNCSVQ4NF9xM0ZhbC11UDRadmRxNHJ0SS0xVE1RaDRteGhCWGlSZUNVRm1Rd19FVF90bnk0Z2RYWXBBYjdvRVFESnJVRVR6NVFOanUxUnZTXzhKSUJTUDNmU3hIMWRreVdKRzBQUl8zNGhuU2lRdk9tcWpPV0Zjd3M4anFZMkUtU0plQTJ4ZkhiSXk4Nw?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-12-16 16:15",
-          "title": "Satheesh Reddy Elected Fellow Of US Aero Body - Deccan Chronicle",
-          "source": "Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM19DZTZZLU8tS0lmMmFhTzNKZmtIOHp5dWJKXzh5bnNUS3otRFVtOEJ6V1ZFNllXXzIwdzZVY0NVcFVfMGxRb0JpcXlqM3A3clFUemh3QWlZVjBZNDVKejVtZ2I1UlpVdkV4SHBPQXJ0U2ZxUUNQbERjWFZMV3hqUEhWcElfWDRibnVWVjB1SVRYUXlSbE54SHJmV0ZxbFJpdk8tXy05cm5hUGVZNlFFSNIBtgFBVV95cUxORlNzREFpMHlJVHU5MS1PNkpKRTMtbE1ISnFCc0xtUTJ4b3lIZXA0RGVPbXNBRWRhbnNUSEQzeGk0ZHdxbDQ5N1lUaFJsV0s0aEpRZDVzc2piYk5FU2ViU3B5SEtaZDE3SkRkbWVxQkpnSU5ZbkNNX1ZGTGNnc0d3WGxQRXhySWl5dmRSd1BQMkxjZWxRY3hPUnY1UWJwNzROQUVqSGZhVG52M3VIQ2RGVmtNdzRJQQ?oc=5",
-          "new": true
-        },
-        {
           "date": "2026-12-14 10:58",
           "title": "Dr Reddy's Receives Tax Penalty Of 1.2 Million Rupees - TradingView",
           "source": "TradingView",
@@ -382,17 +337,10 @@
           "new": false
         },
         {
-          "date": "2026-12-11 14:59",
-          "title": "Dr Reddy's Laboratories contracts green power for Indian ops - Renewables Now",
-          "source": "Renewables Now",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamp3S1ptdWZBRk5DZXBINzc1R0ZvNGNEc0o0SVl6em9mR20yWVNDbXE2VmpJeU5zY3A1eG9LQVdqN1c0cWRsNnNueDNZSkVNYXBoWXVTNUFfZEFBM2k1MjFlY1RvZld0UHBUTFhJMUMxVVVnbHNlQV93RmM1WFYwMzEydDlVWG1mMDZuWlIxd0J1Yk9GdTM0cmx1cmRBdnhX?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-12-07 08:00",
-          "title": "US FDA clears Dr. Reddy’s denosumab biosimilars - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lSm9FbVpWQ2NOQk5WVHdEZXE5X3V5amVpRTlkck5kQmU0cGstMDNzZVZWbnhQV005Q0NqZHdpWWZERFNNaDdQcjdhemRYSkY4RXd0eVczZzBUX04wb0JvVlk3aXZkcUJ3MzhSRGhjVTNKRHRzOVR3?oc=5",
+          "date": "2026-12-07 23:52",
+          "title": "Ex-Sun Pharma executive takes charge of Dr Reddy’s API business - pharma.economictimes.indiatimes.com",
+          "source": "pharma.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUDNWTHgzRzFseG1oY1VhazB1Z3REWEQ5cnNNaUFWVDdwclhMekFkSE1jZ28xdlBtbTI5OVNuYTkwR2hzNC1sU3B3WW1QaGhtRGtFMDVaVDZOOFhEUFJLOE5pWUNLbXBhLTVjTjJWaVRXQVdpOE16bzdKUDR3UF8wc21uSzJzSW9weUNrWVJyZzhfQWZwUG5VMVd4SDB3Y0lwa1NXWWdGeUhDUG5YTUo4Q2kwbldtTmJkOEx2a1RDMVR1WXhEeU5IMW1EZ0Fmb1pKSlJF0gHYAUFVX3lxTE9Gb2I1MUZsajU4V0NiLWZvMENoZ2tLRzIyMVFKNTZFWWdNZ3pfZmZudUxpRHR3RHVkcVBtSGtEMU5QQWtUWDJqQXZzcnNCSVQ4NF9xM0ZhbC11UDRadmRxNHJ0SS0xVE1RaDRteGhCWGlSZUNVRm1Rd19FVF90bnk0Z2RYWXBBYjdvRVFESnJVRVR6NVFOanUxUnZTXzhKSUJTUDNmU3hIMWRreVdKRzBQUl8zNGhuU2lRdk9tcWpPV0Zjd3M4anFZMkUtU0plQTJ4ZkhiSXk4Nw?oc=5",
           "new": false
         },
         {
@@ -403,10 +351,31 @@
           "new": false
         },
         {
-          "date": "2026-12-11 02:23",
-          "title": "Biocon, Cipla, Dr Reddy's: Jefferies Sees Earnings Recovery Ahead. Which Pharma Stock Has The Edge? - NDTV Profit",
+          "date": "2026-12-07 08:00",
+          "title": "US FDA clears Dr. Reddy’s denosumab biosimilars - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lSm9FbVpWQ2NOQk5WVHdEZXE5X3V5amVpRTlkck5kQmU0cGstMDNzZVZWbnhQV005Q0NqZHdpWWZERFNNaDdQcjdhemRYSkY4RXd0eVczZzBUX04wb0JvVlk3aXZkcUJ3MzhSRGhjVTNKRHRzOVR3?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-14 14:59",
+          "title": "Dr. Reddy's Laboratories Limited Discloses Fire Incident at Srikakulam Facility - Nasdaq",
+          "source": "Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb3BuNTQ5SnFHTjNRVTA1U3pmT2o2TE5yZUFUdHRwYTRNY2ZnVmEwWFJESHA2WFJINVlJVW1ONXJqYmVKQ0pKd3RSM2xvMVpEeGpyVFJpZ1pEX3FMMG5SR00wUmhsWFlZaFEyckZqa19LUGYtRm9TTkQ3YnBDTFl6U21xUmdDd0NJd1FmRUN0QmJCRm1lMlJvVEtaX3ZOZlY3bTVzVVZ6bE1Gdw?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-06 22:20",
+          "title": "Dr. Reddy’s wins FDA approval for two denosumab biosimilars (RDY:NYSE) - Seeking Alpha",
+          "source": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnNrN2hXMHNybVdfZVQwLVVENmJBY3VlaUYzUHdlbUYtZldTd0tKUmhZenpfNGtmM0d1dlhnaGstTWwtcVlHMENBWHlDSmZjZFdDWmcwY21LcFQ5NHA5MXVReXpGN1h2d2NCaW5zTkhVeGZyR2F0SUYtV3NQTDhNbnN4UENCNy1XR2VicGxoMjdoWEFyODFtcXI2dFI?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-13 18:30",
+          "title": "Stocks To Watch Today: Maruti Suzuki, NTPC Green, Dr Reddy's, Glenmark Pharma & More - NDTV Profit",
           "source": "NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaUQ1WEtHOUlHQ3VYdThpNm9fLUtrMVpyTWRlMmVsTmh4VnJKUkV2OEZwOWd5UmpUdVEtbFV0czlCOVBWM0NHN3lWRWF5SGd6U2hTYl9PaERlT3NPMDFRTnlTNk1idGl2d05KM0VIbEZjUi01RXg4ejR5OG13azdaZ1ZxdmVzS2RaZlhpZkQtSlN4NnJGcUdzUWFBX2pEemNEQ25lLV9FYzRjV3lMNUh4RUxfQ3FpWEdSVlQxMENTTTVpaE9xamh0bEN1Z1VaVkE3TVRHTDlpaDlXNTN1R0dWR3lTZE01ajRRVU45WTFhNU5PWi1hSlQta0ROT3drUTBHcWNQeVVTYkcyX3Z2aEVB0gGXAkFVX3lxTE5YZDFBbFRETDhhbTVZSVZJRVk1R0V1Sk1nRU15OG83Vm9HUjloNy1VSjNHZ0hNWlRjMW9GRzJMZkhmYXFLNVZqYlVpbTNFVldHZjZXSEhIQ1IydjhLTTBMWXpWQmpweFAtaHlHQWNSRENwWmRtaW84alRkVm1iT3lMc1h3b2xxejFFWnh2OVNJb2p3aTNxSXlVX2oxQmxiSm5mOExuWk0tbnpCMGp1Uzl2enVReXB3WlhjbGpBZ21QSDlKN3ZVbm5QUzdocHVmcHcyMzRISW9Xc1l0eVd6UFpDQ3NIT0g5NzlDcDhzYVZGXzhNeEI4d2xoM0FDeG5PbVpVY2tlTWJCcHpoYVRoMnR5VHdWRnRHQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3RsYmJvcDF0aGgzd24zU3VTbG5tRXA2dXI3akhkZWhYTktqR0lsOE5LZmVNWHdaa29aN1BQRGFXTXJPTDgxT3oyeDF2SVVmQzQzeXpfRUpaRnpVQzhaLW9rVzl0bmFScWtIQUpRek5MMlhPc3VwTGc0YmItd216MmI3Tl9ZbWRTZ1piakx3Qm5adzl0YXM1V2xqSWFEbmFLdUduMERVcTRoV0t4STVlRWNiYWZPYXFJbGcwdC1n0gHGAUFVX3lxTE5MR1o1aWtBTjRUeUpfYlh5YVRqby1XRDBRWVhWTkNwOU9veTdjT2xuWW8wUTdvaV9YV3o0ZzJqcjAwcUctUFZzM2xWX0RieE43YldmQ0wzcXJkSVB5VWJRWWU0UlNfTkh4Q1QzZEI3TjEyNHI3YWg3OEtSaXRZanUtYnl3S2w5S0M4TTdQNENWeXlxamRlWVdqUHZzQ3FnLXFGRlozbmhHTzQtZU5FcXZ5NU9wbVo1SjRPeEVYMndsTkxfMHdqQQ?oc=5",
           "new": false
         }
       ],
@@ -1095,31 +1064,31 @@
       ],
       "google_news": [
         {
-          "date": "2026-12-17 00:19",
-          "title": "Celltrion launches Eylea biosimilar in Brazil - Aju Press",
-          "source": "Aju Press",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZkcwMEF3Z1VucGJTbGViWVNvLUNEMzc1NDRyZXR1UGdsZ01ucGdjcW1OUlNXbkhiVFVfVGNKUG9JNHJKUjZGek9Mc05rSldDT2lva3RjUEFUNjQ?oc=5",
-          "new": true
-        },
-        {
           "date": "2026-12-17 05:17",
           "title": "Celltrion brings eye drug Eydenzelt to Brazil in market push - The Korea Times",
           "source": "The Korea Times",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEdVMnNkUDgtTlYzbW5NVENZS0VxTl9JT2Z5eG1xejVud21uc05GX1hpV0sxam56VFpYVUNYb2tneHdaM2ZaSTRIRlRRSHhHcWhUVUxwcThQTGRmQlNLdFhoZTVVUXFJVkVKc1VMdUFyVFRUeFhNN29HU1lmNTZxSmZmM0J5TGJkY1RyVDh2OENFcDlCR24weUVYSU1xYnZJd19NQTlkWEcxY1hOUUZYWXR4YUwzWEMx0gG-AUFVX3lxTE50MWdaSi1PZjlWTWZ2OXVjQ1dmTEM1ZVlWRDJ6VTNZalU5dm0tTXhSUEtYUS0zdlF5UVlGZXZHME9wZXNRemVmVUVlblFoMllrNXBmUXUzRmFjSzZhQi1uS1pQelh0aWxsV0RucDJGalVfMXVQT3hIQjFiY0pkeGZ1ZXBfQm1xR05FU2pRNEpabzg1eW85QUtFSHpfQ01lck1UNFlla0dUcFZlLVlrZkxYRVJVQjluVHgyS1ZvS2c?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-17 09:28",
+          "title": "Celltrion Launches Ophthalmic Drug Idenzelt in Brazil - marketscreener.com",
+          "source": "marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkotZDBsMmtoUElWb0N3WTRzNVBJVWJid3R1U0xyRFFxa2dpSG54a1gxZUNfRDlOLXhQN09sLUFfVGxVcXBEOVFBeWQ0SXl4Tzh6V2FXNTBIT01qakl4M1lCSFFUeFNCRUp6UjMzRWJIVWNzS1JzS3VOTTRrei1VVUVPWEEtZGF0cTk1VVNwVVlmVDNXN3MwV1FVNzY2WElmWmhTblV2dV90Zw?oc=5",
           "new": true
         },
         {
-          "date": "2026-12-17 01:13",
-          "title": "Celltrion launches eye disease biosimilar Eydenzelt in Brazil - Chosunbiz",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5",
-          "new": true
+          "date": "2026-12-17 00:19",
+          "title": "Celltrion launches Eylea biosimilar in Brazil - Aju Press",
+          "source": "Aju Press",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VZkcwMEF3Z1VucGJTbGViWVNvLUNEMzc1NDRyZXR1UGdsZ01ucGdjcW1OUlNXbkhiVFVfVGNKUG9JNHJKUjZGek9Mc05rSldDT2lva3RjUEFUNjQ?oc=5",
+          "new": false
         },
         {
-          "date": "2026-12-17 01:51",
-          "title": "Celltrion Launches Eydenzelt in Brazil to Expand Drug Portfolio - 매일경제",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UU21IV2p0TnVxbU82VTllbWVTVVJKYjZadWlOLUlybFdRX2x3X2tlc2xGQjZxLXVjS1U0SVVvS2FsSldWOTAzdWVidw?oc=5",
+          "date": "2026-12-17 06:29",
+          "title": "Korean biotech Podo Therapeutics to test Celltrion cancer candidate in organoids - 더파마뉴스",
+          "source": "더파마뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNENtUnA5VUNiTXg0cnFLaFpXcU5uQU5sVDh2aFh0UWFNSFRGRHZGNjlrTTJCcmNUaVZUOVh6d3hQY0p2U1dFTTZKZXZnNVFic011ZnZhcDR0ZlhRclM1WHpCc3M5TThVcHR1WlRmZkk4QmRweFBQb3FMTHc3bkt6TjVLa3hSU0ZRM0g3SmNwVGZQenhyVVRZd3pJQWVjd1NSWnFYRU85bVpHTmdNbU9idHRjbkFvb195?oc=5",
           "new": true
         },
         {
@@ -1127,7 +1096,7 @@
           "title": "Celltrion Launches Eye Disease Biosimilar in Brazil, Expanding Its Latin American Presence - Korea IT Times",
           "source": "Korea IT Times",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kRnZQeEVXNld5Sk9yUkd3Q2hOZjFMNkwyLUZNNGpLNjZqZXFwT0dfbUxzb2dkb0o5dmZnZWFMXzVueWg4UWx4U2J3cG40RXdqRlIwUU5DUVFPRDZXWHczZGlQVG9QdDEtSHdSTFpENTA?oc=5",
-          "new": true
+          "new": false
         },
         {
           "date": "2026-12-14 00:34",
@@ -1137,32 +1106,32 @@
           "new": false
         },
         {
-          "date": "2026-12-16 02:37",
-          "title": "Celltrion reports lower IgG with myasthenia gravis candidate CT-P77 - 더파마뉴스",
-          "source": "더파마뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1odDFUVFItVG5rUGZfWGdKMW9QVmg5c0NnRmdFblk0UnBLRnRuSndUNXNVaC1VOWxqcGtvdUhkNTBEbW1HQ3JDUXF5Ml80cU04bnU0MTBaeTU4RVFoaDdNQXZuRWFQa3J3bmU5X25xU21WY3Jh?oc=5",
+          "date": "2026-12-17 01:13",
+          "title": "Celltrion launches eye disease biosimilar Eydenzelt in Brazil - Chosunbiz",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZjJHUy1NYnduNTQ3QmVWbmpZdjNrZl94eW1JUmlVaDVMS1JIN0c2bUlTU2xybUN5d0Zpa3gxa21NRkNEcy1Db191bmhMZVZ0VVdURGpJU196QnN2Z3Q3TGttdExpc1R0NWctRFphbTAwb2NxWG0tR21qbkRhYUNHUNIBlAFBVV95cUxOTnRPdENZRjBOM2EwYkx3TU9IT2djTXFlWWVCRDRjeWZUSVdxb2g4dkV2RjROSGhwQWtmTVRQRmRBVWlpQVFXRnBVRTNqSVN3ekFOS1BqbkszU2poZGhlZ3I5MGJnTjZGSlJXMWJSc08zNDdRNW1YUWdIMlNTS0NQcHpJaVFueGcxMTZzWGVQb0R6MV9N?oc=5",
           "new": false
         },
         {
-          "date": "2026-12-17 00:23",
-          "title": "Celltrion Launches 'Idenjel' in Brazil, Aiming to Accelerate Growth in Central and South America Business - 머니투데이",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZV1VaVnlOR3RTOHJaak9Xc3Z3am9DZ011S1M4X1Y4VnN2Z2tXRDRYendJRFZ5ekRkTEg2NksxQmNoUVoxRnlpZVl3Vm5pYUZKczNtTXV5UGZBeURDYktKUTkxRmY2Z0ZBTGh0QXBn?oc=5",
-          "new": true
-        },
-        {
-          "date": "2026-12-16 09:08",
-          "title": "[Medical Bio Bulletin] Celltrion unveils preclinical data for injectable autoimmune drug candidate - DongA Science",
-          "source": "DongA Science",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OZTYxdkRMa1haLU1VU2pJMzVsTEpmMnJmSlBtN2E4U3h5aHl0VmZuT1dTMWFVR0ZHeGcyRTBIWE9jQ2pKeHdzOWY5dW1XQ2x3SWprNg?oc=5",
+          "date": "2026-12-17 01:51",
+          "title": "Celltrion Launches Eydenzelt in Brazil to Expand Drug Portfolio - 매일경제",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UU21IV2p0TnVxbU82VTllbWVTVVJKYjZadWlOLUlybFdRX2x3X2tlc2xGQjZxLXVjS1U0SVVvS2FsSldWOTAzdWVidw?oc=5",
           "new": false
         },
         {
-          "date": "2026-12-17 00:23",
-          "title": "Celltrion Launches Eye Drug Eydenzelt in Brazil - Seoul Economic Daily",
-          "source": "Seoul Economic Daily",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUTVzRlVPMGhfbWJMWHhoOVBjWDJfNElheXpRR25MQjl4UlQtbU81eXRjQ0NlTlA0M09hSmg4TWdnV0hEWW9Ec3NXMjZtS1VneEt4bi1QWFF3bzg4dUlqLW01dGNzOEJsTnliOGQ2ZlBWZ1FrT3pfRXd6WncxS0FuemwyWHlqUV8tOEJIa01VTGxpVDVk?oc=5",
+          "date": "2026-12-17 01:32",
+          "title": "Celltrion launches eye disease treatment Eydenzel in Brazil - 헤럴드경제",
+          "source": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VQ2dzejNHT2lUNHlLUlI2SGxNaTQ5bDdoRXpYeFVDeEN2Y0F3Mi1wTndBcDcxY0h2X29CUTVKU2llcy12THBaQV9sWVJNWl8zbERmcnh2VQ?oc=5",
           "new": true
+        },
+        {
+          "date": "2026-12-16 13:26",
+          "title": "Celltrion Stelara (Ustekinumab) Settlement With J&J - Legal 500",
+          "source": "Legal 500",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd1ZyclVCU2xYTDUyY21mUlNUbzZSeUJvdjZvR1pDWVBLUFBFZEdmRE1laTNWQWxBSE0yX01McnpPWklPRDlZUUNjaUFTYnp3MzBuZ0pLX0ZIemFJSk1hX1FyM0prUmJQTEE3TUpVa1NMOHcxUWdqX0UwZUoydHVDRUd0dW03LXprcFBBUHktUy04Ym1rcHc3cXZaLUtzRGhKREpPWEVQdF8zZG9pX0RIWkNJRVdfRzdfYVQ5b3ZhR3J3S1dPQ1owODZGUlE3UEt0WnQ4?oc=5",
+          "new": false
         }
       ],
       "pipeline": [
@@ -1345,52 +1314,38 @@
       "website": [],
       "google_news": [
         {
+          "date": "2026-12-17 06:03",
+          "title": "Samsung Biologics Lands Bigger Asian Contract - Businesskorea",
+          "source": "Businesskorea",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hRGdPcW9lNHR1djU5djBaaTJqR19FZk1uaVNaSXBrMDdOM1BsXzhndmVxMVlPVnZoQ0NvcWtJd2hrZHNwX042dlhkc0RzX0k3OE1PWjhGWFFLSWYwa2RwVnpqSTl5UXRIdTRNbFFGaXM5UndL?oc=5",
+          "new": true
+        },
+        {
+          "date": "2026-12-17 08:31",
+          "title": "Samsung Biologics’ Existing Customer Increases Order Again... Orders Top 1.5 Trillion Won This Year - 매일경제",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hTzk3bUtiMk9HTzJzaGFLRFR2VXduVDRTYVhjTkxGVTJtODlOSGhMb1k5MmZiSXdGVnROTVcyRllLS05ueGUzaGZ2OA?oc=5",
+          "new": true
+        },
+        {
           "date": "2026-12-17 04:23",
           "title": "Samsung Biologics raises Asian drugmaker contract value to 198.6 billion won - Chosunbiz",
           "source": "Chosunbiz",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2t1XzZhSHkybjdmVDRoMkRBcF9iN0gtSVlyNk5WVmZHcTNZdVY2UWZFcmtKTldhaTQ1aVdmX2pLNzZTSUxXbVV6eGphYXNqWU5hNU0tdGxQMXVQSmUxRzJtYXlmU3VjNFlqYnJpeHFMelZhS3o1eUQzZ3ZOMWVOZNIBlAFBVV95cUxQWlJtMWw5eHVic19zTHpIQUxGdmxZeWxacVh3MF9sVnJBVGZlbVd0cHJDaTEyak1hcUU2Yk9VU0JWMEx6aDg4V0Zxc2JQcHBxdHlXajhVTWNHTXBOYjhEVXFTWTVOeGVxTHdnWUUzX05LQ2ZVNEVEbkEyUTNnMzR2Unk3aWdISzJBNjF5UTZ2aTBMZm9t?oc=5",
-          "new": true
-        },
-        {
-          "date": "2026-12-16 23:43",
-          "title": "Samsung Biologics Adds 79.5 Billion Won to Contract, Orders Reach 1.6 Trillion - 매일경제",
-          "source": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SRElZUWZCcDZ2SV95al84WTZTNFFrOFhtckpkTnJvNG1KN1JyeEpQbVk4Q2ZaalpxWW9lclRwRjV1aTZ4YWJ4ZVJydw?oc=5",
-          "new": true
+          "new": false
         },
         {
           "date": "2026-12-17 00:04",
           "title": "Samsung Biologics Logistics Signs $795 Billion Won Expansion Contract with Asian Pharmaceutical Company… \"Order Growth Based on Trust\" - 머니투데이",
           "source": "머니투데이",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tazc5OGx5b3NqXzFhcmthS0doRTVVbVhHdW1KOXZOMnllVVd6Q19FMVNudTJZb1M1Y2xRT2dCZzhRVzA3alRQZU1rMk9qQ2xrenNvXzF6MlQ5cF9oSlVub1N1a2tpVkV4T0dPemhB?oc=5",
-          "new": true
-        },
-        {
-          "date": "2026-12-16 14:44",
-          "title": "Samsung Bioepis explores dual-payload cancer drug to tackle resistance - KED Global",
-          "source": "KED Global",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CN3hKU1RSbEZ4Rjc2aldENHUwR1lORlYwcGdJcGZ3NWpwU25ZZTdyU0NVZlJaNDhjT1VRbUVmOHM3WE9MR3I5eG5UN0ltOUVmZkVDVHQ1VVFHYVJSSDZDY3hnaFBMWWlGRUxoZ21R?oc=5",
           "new": false
         },
         {
-          "date": "2026-12-17 00:05",
-          "title": "Samsung Biologics Signs 79.5 Billion Won CMO Contract Increase with Asian Pharma Firm - 아시아경제",
-          "source": "아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fMmE5ZDFEbU56OV8zdk1Zcm0zLVEwSjM0dXR0X0JoM1h0eTR4VFYwTDZPdHUxc1NWQm9jYUZQckpPOUp1SWdRcDBwWDh3alVfRmxabzlmRkZiRFdFWmxGckFZLS1odktmT1RpS2xxWXdpR0tMVXVsOW56MA?oc=5",
-          "new": true
-        },
-        {
-          "date": "2026-12-17 00:51",
-          "title": "Samsung Biologics signs a 79.4 billion won CDMO expansion contract with an Asian pharmaceutical company - 뉴스웍스",
-          "source": "뉴스웍스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HOEo3U0tVZ2VyTUdTOEJZOWM0UDgwUlEtTk8wRUlZenhHTUdNMlUycWhiNDBKX2REcXJxVExfc3lIWUZ3c3JVS0RwT0lGcE81c0VsWmx0anVheVB4eGVxc0Fya2RncC10aW8tag?oc=5",
-          "new": true
-        },
-        {
-          "date": "2026-12-15 07:18",
-          "title": "K-Bio Companies Eyes Global Expansion at J.P. Morgan Amid Supply Chain Shifts - Businesskorea",
-          "source": "Businesskorea",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wc0RkRFVxSGpnTGlBRmZwVko3bmFCcnBXeThlRlJpR1VSMjVfdy1heWhMTW9XbFNYZXdXNzM0SEtUYjRwYm1WRFdOVnRBWHFwcmtYZWZMU2cyekZ1S3dfY054c05SVEJnUnRSdC1hWTh6Q01C?oc=5",
+          "date": "2026-12-16 23:43",
+          "title": "Samsung Biologics Adds 79.5 Billion Won to Contract, Orders Reach 1.6 Trillion - 매일경제",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SRElZUWZCcDZ2SV95al84WTZTNFFrOFhtckpkTnJvNG1KN1JyeEpQbVk4Q2ZaalpxWW9lclRwRjV1aTZ4YWJ4ZVJydw?oc=5",
           "new": false
         },
         {
@@ -1401,6 +1356,13 @@
           "new": false
         },
         {
+          "date": "2026-12-17 00:51",
+          "title": "Samsung Biologics signs a 79.4 billion won CDMO expansion contract with an Asian pharmaceutical company - 뉴스웍스",
+          "source": "뉴스웍스",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HOEo3U0tVZ2VyTUdTOEJZOWM0UDgwUlEtTk8wRUlZenhHTUdNMlUycWhiNDBKX2REcXJxVExfc3lIWUZ3c3JVS0RwT0lGcE81c0VsWmx0anVheVB4eGVxc0Fya2RncC10aW8tag?oc=5",
+          "new": false
+        },
+        {
           "date": "2026-09-11 07:00",
           "title": "Samsung Biologics Signs $262M Biologics Manufacturing Deal With Undisclosed European Pharma Company - BioPharm International",
           "source": "BioPharm International",
@@ -1408,10 +1370,17 @@
           "new": false
         },
         {
-          "date": "2026-12-16 11:08",
-          "title": "Ildong's Chae Joon Lee: Korea's 30-50% Generic Price Cuts Are Opening a 2027 Window for Global Biotech Buyers - BigGo Finance",
-          "source": "BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pVFBudUhNZ1Y2UktiOFBiUUcwZ1pfcTI1bllnbmZVei01NWZVaGpBNkdGanJXclFiMmdiVVgyUUxLMnJ1MG1ieGQ0YTNheXRhLWRvNjE0d09JRW8?oc=5",
+          "date": "2026-10-23 07:00",
+          "title": "COINS Act, Hengrui, Samsung Biologics—Fierce Pharma Asia - Fierce Pharma",
+          "source": "Fierce Pharma",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMWhXNC11MFA1Q3JReGRudWRSN3dlU2Vzb3JrOHI0Wi1fRGgyZUJCSUQ3UXk5SUFLaklKbnU5U0FzZHJGTWdNUUxKVUlWLVdtcXdmZHFRRXN2UW1yZXFmMGlVc1ctajFRV283MUowV2ZJMDRNRW5OdVFfWkRWWDljaDlCVFE2dzdMYmo1THNTU2s2M0ZBWVlGdHRSX0VHb01vQU9QRmRuNUtTVHhoR2dnSEpmTEpmYTZaNWxhSVI2Mk56Vmxq?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-11-12 08:00",
+          "title": "Samsung Biologics flexes M&A acumen with USD 2.2bn PolyPeptide takeover – Dealspeak APAC - ION Analytics",
+          "source": "ION Analytics",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOclhjVGdJbWVrYTluWGdEYUd1d2o2QWtMX3IwRHdkV0JvNHlhU19adERjMFhzNUUwMDN2TndOdU0zTXF2bFdyTzhfdkJHVmd2QzUwX0g2V3Y4eGg1a0l1NFNieGN0QzVyX2I5b01nLUU4S0RhSkJKV1FWcVZ2QlJ2bFJOSE8yd1FFWnFTZ0dKNjEyTnZCYlJINmpQTFM4bXowVmFRakhrM085blAycDJKUkhvYnl4dUhrZVBiQ05mR0RFZ1pMeVhFTXRTdHJNdw?oc=5",
           "new": false
         }
       ],
@@ -2011,17 +1980,17 @@
           "new": false
         },
         {
+          "date": "2026-11-03 08:00",
+          "title": "Teva Licenses US Rights to Samsung Bioepis TNF Inhibitor Biosimilars - BioPharm International",
+          "source": "BioPharm International",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXNrZE5RZGM2S1Y1dXZBcTh1VFYtWHlCRkdGTkVOWENlUEFMS0VuaGxYb283RktZd3pobmRZUzhKQlRycG5xMnBzWWZHMThuc2FPR3lMbTU4LTBwOTlFRHJQcnRudkhYOW5DaXA0X05tbHNwUDdvUDBtRzVWTjZJdl9NVXN1RTFabXh6NGJRSTZlVXlFRFcxVktwSlk3VzRLa3lxTEt5UVJlNlZmSnBHZlVtcXJoQ3BZd3c?oc=5",
+          "new": false
+        },
+        {
           "date": "2026-12-01 08:00",
           "title": "Samsung Bioepis’ Stelara biosimilar adds ulcerative colitis indication in Europe - Korea Biomedical Review",
           "source": "Korea Biomedical Review",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93OGE5SnlVR3FXeGc4NWtvZmJUWmFNYWU4NV9yQWYwVk1xcXlsbjNkYk5vZ01qcm5IbVRPSjdod1QyZU5NUmJsTThxbk03ZTdhLUsteVJxdVVGYlRSMWhKLWRwcUZnNUpjb3pzSG530gFyQVVfeXFMTk0yRUY3bEItRkJ5TmUtY1h5bkQ2Nm5EQzRRV1hPVnltd2RfVEZZNzEtaFRORW5nVDlLUWpSVzlKOGFuNzJQUjdwd3A0VGc5ekI0cHZmVnd0aDNUaUlQd0tRQWwxX0wxcTRUQ3hYZEFkaXJ3?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-11-27 08:00",
-          "title": "Samsung Bioepis taps Chinese biotech startup to expand global R&D network - The Korea Herald",
-          "source": "The Korea Herald",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ec1dERVJndUdIaGM5cTBOa1hWNFFsS19hUVVTWkt6QnZjRWlEUUpwWDFteGtfRkdTZTVDcFN3aWJDNUdXSFZFU0l3UU9fVkVUSEp1Z1gwMA?oc=5",
           "new": false
         },
         {
@@ -2039,17 +2008,10 @@
           "new": false
         },
         {
-          "date": "2026-07-23 07:00",
-          "title": "Samsung Bioepis Releases Third Quarter 2026 Biosimilar Market Report - BioSpace",
-          "source": "BioSpace",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFhNN1N3eGlNTnpILU9KOWVWX1JRenVtcTNyakhrV2oyMi1aY2pkWmhiMjlJNnlVTlJ2TTdjb2lTV0R2N1JkYWRzNjhBbl9sU3V3cGVTN3R5OGR6WjdxWDRjUUdrNUxnbE5NTFU1NTNZLXNTaVV0MWVtcnQ1TnBqU0R6bFZncXFCT1c4RzZGMmNkTXdQUWVTRTlnRHVRZVROYUp4QmtSQWRSM1lE?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-03-18 07:40",
-          "title": "Sandoz announces partnership agreement with Samsung Bioepis - Sandoz",
-          "source": "Sandoz",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWZHSGpkSEsyYjd4WkdCdENZblJQTDZydUFGQUQxWlBYT3BDdGhkSjlpLTMxWU84U3dlR2l5czliY3NtLXVUUEhWX0toZm5vRVQ1V2FReFZmblcxRjBoOFlEc1h4UlQ3T3BSMWlMWEozOHlRWlQ4X184eHlxUjlWVi1XR19aX2tWajVWUTdhZVljN284cF9vU3NNbnE5ZlcyZGdyZFFudm90N1VZd1E?oc=5",
+          "date": "2026-11-27 08:00",
+          "title": "Samsung Bioepis taps Chinese biotech startup to expand global R&D network - The Korea Herald",
+          "source": "The Korea Herald",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ec1dERVJndUdIaGM5cTBOa1hWNFFsS19hUVVTWkt6QnZjRWlEUUpwWDFteGtfRkdTZTVDcFN3aWJDNUdXSFZFU0l3UU9fVkVUSEp1Z1gwMA?oc=5",
           "new": false
         },
         {
@@ -2057,6 +2019,13 @@
           "title": "Teva expands biosimilars alliance with Samsung Bioepis - PharmaTimes",
           "source": "PharmaTimes",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSEUydjBvdkFmNVcydTg4QjJfOEZwRW9hdDFvVjdqVzF6aWg4ZGRLNWtZcmxhcmdQc2xCeEo1Z0t4cllHb0xnUThFRnlSZmlpMlpKckJYM1BxSXJ1M3JLVGtFbklwT0NjM2ZIbGdmeTV0SUdiZi1fLTN2M2ZpUm1rZDVqTE9ZQ1MxcVY3b3pLcE9XeEY5ZERNSA?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-03-18 07:40",
+          "title": "Sandoz announces partnership agreement with Samsung Bioepis - Sandoz",
+          "source": "Sandoz",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWZHSGpkSEsyYjd4WkdCdENZblJQTDZydUFGQUQxWlBYT3BDdGhkSjlpLTMxWU84U3dlR2l5czliY3NtLXVUUEhWX0toZm5vRVQ1V2FReFZmblcxRjBoOFlEc1h4UlQ3T3BSMWlMWEozOHlRWlQ4X184eHlxUjlWVi1XR19aX2tWajVWUTdhZVljN284cF9vU3NNbnE5ZlcyZGdyZFFudm90N1VZd1E?oc=5",
           "new": false
         }
       ],
@@ -2731,6 +2700,13 @@
       ],
       "google_news": [
         {
+          "date": "2026-12-15 08:36",
+          "title": "Sandoz launches Ondibta® (insulin glargine) in Europe, providing affordable treatment option for tens of millions of people living with diabetes - Sandoz",
+          "source": "Sandoz",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMjNvNzIwX2R4V1hOTzQ3cHQ1eWRsT1NTOXp2Vnhocnh2VzRSWnpnVDUzby05MEhGNFY3WkhndklWbXhnT2dfWGsxS3V1bDFBMXMzemtNblhNdFhsTWZFeW9nU1Y3TlRKMVdaVmNKNlZmNnJtY0hXYzRzdWtfbFZrZUNXaXRvQUFIVlFTakhxVUVMS1hLNlowWlNodE5QUXd5NWI3RGpRcWE1X2hueXd4anJ4MHRKZw?oc=5",
+          "new": false
+        },
+        {
           "date": "2026-12-14 08:00",
           "title": "Sandoz warns estrogen patches to be unavailable in UK through 2028 - Reuters",
           "source": "Reuters",
@@ -2745,11 +2721,11 @@
           "new": false
         },
         {
-          "date": "2026-08-17 07:00",
-          "title": "Sandoz announces strategic collaboration with Henlius on up to 10 biosimilars, further expanding industry-leading pipeline - Sandoz",
-          "source": "Sandoz",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDhSOG5ncUNVUC1ONzRQUEVKUWRObkZQNV9zV1NmX181Z2JUY29UYy1ZTzNMdkZlTG9velJ5c2llME14b3dhcGFZZ1Z2bHBNaFpRZUQxb2hwaHpFd2ZDcWVvWEFXODk1M3dIU2tGUi10a3NYLWhTemdHUlM2Z0VlY1RVamdDTGJoYkMxUjF5d1ZZR1VETWM1ZHBOeEZkMG9lam5nV2xpck5reDROUHJqTTdTUFI0a1lLSXNsNDVMTQ?oc=5",
-          "new": false
+          "date": "2026-12-17 10:58",
+          "title": "Supreme Court Hears Oral Arguments In Sandoz Inc. v. Amgen - Legal 500",
+          "source": "Legal 500",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTHZlRkhOMmF1cGRqUFhKMXFPbDZPN3RXbi0tTlVUbDFGSHVqSUdtdDNCNVBpUmR2ZW9VUWRScVBLRFctaHJnOW5jSkxtM0RIbDE1bURjTVFDcV80OUpmZTdsZFBlcDN5YUF1Nmo1MUJfejlyZ3pLYWhnSlRrYmhQYWtqaWZBc3RIUFBZdGlrVFdqdUQ3akFUVFdRTGNWTElBdHJGWmc3aFphYzE1QlJXc2x4TkpGLVRPMDljN0JkTmVxeE9Lc2RhR2NBMFc4NW1YRTNFMU8wY1pMZnFD?oc=5",
+          "new": true
         },
         {
           "date": "2026-12-15 12:57",
@@ -2773,31 +2749,17 @@
           "new": false
         },
         {
+          "date": "2026-08-17 07:00",
+          "title": "Sandoz announces strategic collaboration with Henlius on up to 10 biosimilars, further expanding industry-leading pipeline - Sandoz",
+          "source": "Sandoz",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDhSOG5ncUNVUC1ONzRQUEVKUWRObkZQNV9zV1NmX181Z2JUY29UYy1ZTzNMdkZlTG9velJ5c2llME14b3dhcGFZZ1Z2bHBNaFpRZUQxb2hwaHpFd2ZDcWVvWEFXODk1M3dIU2tGUi10a3NYLWhTemdHUlM2Z0VlY1RVamdDTGJoYkMxUjF5d1ZZR1VETWM1ZHBOeEZkMG9lam5nV2xpck5reDROUHJqTTdTUFI0a1lLSXNsNDVMTQ?oc=5",
+          "new": false
+        },
+        {
           "date": "2026-12-14 12:01",
           "title": "Sandoz And EirGenix File Pertuzumab Biosimilar In Canada And The US Without Phase III Trial - insights.citeline.com",
           "source": "insights.citeline.com",
           "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOWlTM2hKNG9US3dzU3A2VlJFbE9xZ3pLMXRCczJFa25sX2FSQ2trQUhYWjNnY1NERzBHYjVvdkdnenJLc3M0X2N3Ykx2R205bzhmR1hCbmx0X001UGcwR2h3MGtCVk15N3FzZFlGQnRwNVBkSUYyUWZrRXlUT3VOZk14NExURHNuMkxaMHc1d21PN3d2WDNyZ2FoSlVJZ0daQWk0bk5XU2hNQnlUSWo0c2plc29XcEswVXJZVzg3U1BEUUlYWTJhUHJ5dVEwajlWWkpWdnpGaWwyVi1KaWRrdWw5M2I1NzJXVng4dU93dzBoY1M4NHgwN3ljb244RWJWZ2lPRUwyUmZmOWwtR0FCUWtqbDJ3aWM?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-10-28 06:24",
-          "title": "Sandoz reports strong biosimilar-sales momentum; narrowed full-year net-sales range and upgrade to margin guidance - Sandoz",
-          "source": "Sandoz",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTmMzbWFMSjJEdlIyTjdoZGxod1J4MVBIN0p5a1FNOGdhbkExN20ta1gzdVJtV0NJSlFuWFFZTGJWOXVPVFNFNVFETmwzSnNIbHhZdU9LNFVjVEZnS0V3RTFOQllaNkJ5dkdObktSdkNvNWdtVVdNRGRMSG5WR0NUanpxUEZTeTQyMlhueW9CQ1RrNFA1WjdkZG9Rd24yUUZTMmNYWEc4VXVOd211QzNfaTdnZEdzY1h2VlE?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-09-18 05:21",
-          "title": "Sandoz receives regulatory approval for generic semaglutide in Canada, paving way to expand patient access to key GLP-1 medicine - Sandoz",
-          "source": "Sandoz",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHNVWjBSbEt6TlMtV2RfT2dHUHlhc09hZF9UQ3RKejJlWEo4QnMzOWpSaWtyREpENERXbFE2T0s1emRoamMtbUdfVF9RZEFLSnFpaFdwQ18wUm5Sd3J6Z3J2bURhNVNiTjZPUXZkcFRKaFoxWGhOQ3dtQk1PR0pOVllPU2NYckQzVmwxdktaMXBLVS1aQy1XdzFzQmluTFZVcVV2SzFVQjNkVzFENlpVMzFianNCUEhNdUhlQzczcHk?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-09-29 07:00",
-          "title": "Sandoz opens advanced high-volume drug substance manufacturing centre in Lendava, significantly strengthening in-house capacity and flexibility across leading European biosimilar network - Sandoz",
-          "source": "Sandoz",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUd1T1FqakhSNTdXdG41a2JCTWptOXpzNzRnOFJwUk9XSWtyS3ZCVVF1QS1zYjItVHBBV1dnYWRfZ3dyTjduMkpzWWJPSTB3WHdKSUtyWFlTSlZJMGlYUE5HZmNRUlVlSGZKcHFWaEE1WUh6RG5pdHFhdnJhR2x5OGlmX3BfYVdCZlVYN2x3dUF4ZHRNd3hxYVl0MFNoUVp2YWU0TFN4X3R6YS10SUJEczhtajRlQQ?oc=5",
           "new": false
         }
       ],
@@ -2873,7 +2835,7 @@
           "title": "US biosimilar reform bill could cut costs, accelerate market access for Indian drugmakers - TradingView",
           "source": "TradingView",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTmFJczFZM1pReTFNbHBaTzJ2NDlhYjYzcDhfUnB5Zi1nZHA3ZTk4bHJWeUtNbHdyLVBTNjI2WDFjUzQ0UHhJbHRVYnRyaW16elJFMndJLW5RYkM2WElybU1IMkowT0NnWTNFcEZmM043Vng0Q0lFNVMxOVgweDhWSjQ2aElpZ0FkSVNJdG5NaXNNYU56eHFwMlFiNWdYTFltN2cxTVJrNnJPZEVKU1plZHdicUJmLVAzTkZ6SEdGZmZ4dmFTUzVLMm9kaXBYTnRDV193blNYaVktbHhEcE44RXlFZGRLUQ?oc=5",
-          "new": true
+          "new": false
         },
         {
           "date": "2026-10-14 07:00",
@@ -2897,10 +2859,10 @@
           "new": false
         },
         {
-          "date": "2026-12-16 14:57",
-          "title": "'Please invest in roads': Biocon founder Kiran Mazumdar-Shaw raises concerns over Bengaluru infrastructure - Business Today",
-          "source": "Business Today",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1o0YWVHZlA1Q2VEVERfMjU0bFA1d0pBcHp6UlpnNXdjb3FoMDNxcklrdVBDMTBuMDh1NVZnQmllbXdiN0lJM09yUi1uMGxNVG1YU1B3Yy1TUW9VTFA3NnFLdjlQRWN2Mjk3alV2bWNTYk4wVW5ZUTEtYkJQTTRTZ1RiYXJmTFF4Q0pVbDRBam5GZ3pUdmNVRXNRcWE1cGt1akIyRDI1VmxSZFZxUk9PaWF0MFVuMFpob1JkVUxadGZMaF94bl9xVHdlOWxTVXdabnVCbHpJbUN3MjRPWlJWcXNDbVZFcjV2ZEI1em85ZklCOVRU0gH6AUFVX3lxTE12Uk9Kd3FWYWRjSEZPZXNlaXZtMEJaaFJkRjdNcmhjX0hUbnBTVENNejc0YmtIb2F4M28tcFJtQU5FY0N0SXdtcklac2R5T2hPZmN4OG1PVUdZRlBFUExMVFl5QlZicE9jSXVyd3dNbEFYbEwyaHFjS3BRMDlSalIxeUtVeGd2bmo0WFZmLWhTeGg1SElLOFJoMWRXNEpVOWFOOHZQVzk5V3RVcGJTdHUzbWsxeTBIVVhNTVZRMHcweHlvcGxhMk1pbmhrMlBPUXJMM1hNcW9xZ0NwQ0hBS2d3anpVX0tNdVdTenFyVHJoSkN6VjFCMkRzQXc?oc=5",
+          "date": "2026-11-30 15:03",
+          "title": "Biocon wins Brazilian approval for biosimilar Hertuzo - The Pharma Letter",
+          "source": "The Pharma Letter",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZkltMUcySFFKVmJtZnF5Yk9SVVNNV2o5RW1iT2VYNDhyMHNnMnU5dDExb2ZZV0tHQ0lwaVM4ay0xTU9ONkNRRzhQVDdDSXlYbGVDYWtVSFFnQUFQWThMTmduQ1poR1RfLXY0WGxJNGptU214SWI1TmNKbGlYTFRXRGNhMWk1MGRaMndTc1lRMktrc1ZqSVFtZDhNc3A4aUVJUXVkdw?oc=5",
           "new": false
         },
         {
@@ -2911,17 +2873,17 @@
           "new": false
         },
         {
-          "date": "2026-12-13 09:02",
-          "title": "Biocon revises preferential issue price to ₹376.41 per share - scanx.trade",
-          "source": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1pXOGFyM1hITV83LUNoVm1WUjFBeXNwVDNIRGlSLWRMZFdxN3RwbVJadlZPUEpTOW45YThPeXd5U1lkeXFDTHNvRjNua2xBaU9aMC01N1R0d2pDOWJKdVZWSG9XdUZISzM5S2plTURXNVd5ZFVVZllySVcwQ3NCMlVkRkE1Z0trVzcxWUkxR0YxQXdLYTZTV1F4UmQ1N2pDdm1XYTNaQ3h6cDdnUVZjUDVkZktEUHc?oc=5",
-          "new": false
-        },
-        {
           "date": "2026-11-18 08:00",
           "title": "Biocon’s Pebrilzo Becomes First Breast Cancer Treatment Biosimilar Approved Under EMA’s Tailored Clinical Approach - BioPharm International",
           "source": "BioPharm International",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZzMxQTJ1RXVHczhyRkx3WDRpMnowMW5Qb2cwSG9LMlhCc3czd1d2dWktLUNOdVEzeDlFUzNDbU1RcHR3NTZwWExOMjF6Q3ltbGU1d2xyYWtMd21leHNrc0pVWEhXTEk0NnZGOHZTUmRaTHBDZ0daR2VmY3BNSUNFY1dyVjQyYkg4NmlOaVRBSENmbWwtTnlWU3FnNFl5UHZmS0poTVJDaXZJZ2ZqbXhGQlR3UWp3UERNaE5URFBOa1VZWjNVTk91LVVWT0dFWmlHNkc2bnAyR0NEQlhONjZjeDVsRXRMcUg1Skhpd1VR?oc=5",
+          "new": false
+        },
+        {
+          "date": "1970-01-01 00:00",
+          "title": "Biocon revises preferential issue price to ₹376.41 per share - scanx.trade",
+          "source": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1pXOGFyM1hITV83LUNoVm1WUjFBeXNwVDNIRGlSLWRMZFdxN3RwbVJadlZPUEpTOW45YThPeXd5U1lkeXFDTHNvRjNua2xBaU9aMC01N1R0d2pDOWJKdVZWSG9XdUZISzM5S2plTURXNVd5ZFVVZllySVcwQ3NCMlVkRkE1Z0trVzcxWUkxR0YxQXdLYTZTV1F4UmQ1N2pDdm1XYTNaQ3h6cDdnUVZjUDVkZktEUHc?oc=5",
           "new": false
         },
         {
@@ -3024,17 +2986,17 @@
           "new": false
         },
         {
-          "date": "2026-12-16 12:58",
-          "title": "Resilience returns as a driver - VC Magazin",
-          "source": "VC Magazin",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FZW9BSUpqYUl6c2ZMaUJNWncwNlQyRVFSV2hpTWRSM29lckNKOEhRZTBuQnNGX3l2WmRsa256UFVBU04wUVZlaGhDV2xqRFhPdWdWcWx3WmwtS21EdHFNSnVvLW1LUDlMc2lzaDRBUjRVQS1CWjlhdldnbm1udw?oc=5",
-          "new": true
-        },
-        {
           "date": "2026-07-31 07:00",
           "title": "Fresenius Kabi, Advanz, Accord & Samsung Bioepis in London Court with Takeda/Millennium Over Vedolizumab Biosimilars - Pearce IP",
           "source": "Pearce IP",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeWFaU2Z4UEFEakhpckdmam5qVUJjMEVkQ3BNUXRqdHNKYjBtMGhOR0EyM0c0cTh2N2wtQllSZkEyUm1HaUxJVUI5U3c4T2VJSEZLM2pEU21iZ05JUi1QTVBWZGdTWGRUMUl4alVLZEs0ZFFrYUxRWDRtbnlySU5Zem5BNXF5ZVllRU5ESzhHRWZmMW8wS0ZJcF95MEZuRHQ3NDAwQnE4N2k5QkdwbmJrRVVJeTVid29IVFZaOER3R3dIQmotOGRsQUpjTkxUWUg5V21LSElwZGpIdHB5eFRoVWZ2RQ?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-16 12:58",
+          "title": "Resilience returns as a driver - VC Magazin",
+          "source": "VC Magazin",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FZW9BSUpqYUl6c2ZMaUJNWncwNlQyRVFSV2hpTWRSM29lckNKOEhRZTBuQnNGX3l2WmRsa256UFVBU04wUVZlaGhDV2xqRFhPdWdWcWx3WmwtS21EdHFNSnVvLW1LUDlMc2lzaDRBUjRVQS1CWjlhdldnbm1udw?oc=5",
           "new": false
         },
         {
@@ -3052,17 +3014,17 @@
           "new": false
         },
         {
-          "date": "2026-09-09 07:00",
-          "title": "Five biosimilar manufacturers attack Millenium’s Entyvio patents in London - JUVE Patent",
-          "source": "JUVE Patent",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVl6LWllYi1yMUYxRG8xQzIydWkxS1U3WEdwWThoUmw0RVpXNUpEUUlPcnowZUgxQUhNeWlQUFVkSUJWd2ZGUHFaWEpXeElzRkF0UG9fdGtyUjhIODlHTFA3dU5iVVRoRE9NdFloekFXeWhORzRJLWIyVUhkdmJkYndIbjJYV3BqWDRWTkMyYkY3UUQxMTIyVThkWDZxS0JsWmZjQ1kya2ZfRS1CZEE?oc=5",
-          "new": false
-        },
-        {
           "date": "2026-09-23 07:00",
           "title": "EU General Court Judgment in Case T-455/24 Advanz Pharma v Commission - INSIGHT EU MONITORING",
           "source": "INSIGHT EU MONITORING",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkFwbTROTDNsOGZkY0VYTm1lN016bG5ZakpxU0ZjbHNlTERJeW9NV3BzbzBfeXdOUGtrOU56ODNYOUZHNjFsazB5bkcyZWljeFkyYXJjNGlSLTlZd0lKZGVYN3cxSGpNb0ozZ3pQR0x2V1dvUzNjYWJqUFctSEpXcGlGdHpJaVpTSkUxMjNaa0lPS2FxWDZRZTF5QW1EY0pmRlc4TQ?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-09-09 07:00",
+          "title": "Five biosimilar manufacturers attack Millenium’s Entyvio patents in London - JUVE Patent",
+          "source": "JUVE Patent",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYVl6LWllYi1yMUYxRG8xQzIydWkxS1U3WEdwWThoUmw0RVpXNUpEUUlPcnowZUgxQUhNeWlQUFVkSUJWd2ZGUHFaWEpXeElzRkF0UG9fdGtyUjhIODlHTFA3dU5iVVRoRE9NdFloekFXeWhORzRJLWIyVUhkdmJkYndIbjJYV3BqWDRWTkMyYkY3UUQxMTIyVThkWDZxS0JsWmZjQ1kya2ZfRS1CZEE?oc=5",
           "new": false
         },
         {
@@ -3141,45 +3103,24 @@
       ],
       "google_news": [
         {
+          "date": "2026-12-17 01:46",
+          "title": "Teva Plant to Produce Adenovirus Vaccine for Military - respiratory-therapy.com",
+          "source": "respiratory-therapy.com",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWVR3VlhUeVpLVld5UTY0Ty1TR2JvcDJDNnZoci1CVWZOeGJSTUJZdGNCdVBYNE5kQmJIMEV1ZG5DM2tqdGxCYUktdldBLUFHUy1rTkpmQkgxNVVZZmJ4cW8ybzcwYVduQlRrRUg4Y1FEM3MzYzR2VHZMeGxPSXJES1JLRmlSY29FNmtWTFQtdFhEai1kZS1KQzNONU1KSW1FaS1EeHlaYzlWdzd2MTZaVXlqeVVscHQxQWUwUGxEWGxqSFgzcGNVYUFiN3Zrb2dXVlp2dU53US15TG1zWEg3VEJiQzFWZGtXU1M5UTZn?oc=5",
+          "new": true
+        },
+        {
           "date": "2026-12-16 14:30",
           "title": "Section 271(e)(2) and Off-Label Evidence: Supreme Court Wants Teva's Response in Corcept - Patently-O",
           "source": "Patently-O",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOamo1ZV9ycXVkbFYxVXZUTzlDXzNqd2JBUXhqSHFOY2NyN0oyd2g3ZlAwSTZqc3RmSm9QamVsbFVza2ZWcFBqZnRXYXlmMU5VLTRseHZNSlN2emxEaV80UHNEeG9OSHUxN3JvT2t5QVdzckdlT1A0VlNDY3ZVeTJReXNhbDhFOF9pMnpiZlVweThjaDZSMjlUbE45ZXBmdmEwN19YZG9QYWdiXzdqSWZkTGR1TmEwbGp6Y29rbUZBWUNMUQ?oc=5",
-          "new": true
-        },
-        {
-          "date": "2026-12-16 13:12",
-          "title": "Teva Attacks Boehringer's UK IP For $9.7B Diabetes Drug - Law360",
-          "source": "Law360",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS096SWxvS2JjOXlycF91TTZaRnFzZ3FVc0hvMzh6d1BGaG9kWUkwVGxidEVGdl9NczQydkt1ZU5IUnBOeW5TVHR5S1RxWXFWSTRRamJMazlqajAwdXRmTE1YUXE4VndxWlg3YlJtSEtOb3Brb0lNLUJmLXhpdHh5OGZLem1kVVVTdVk4UUZ4WTB5T0hNN1l4ejlR0gFWQVVfeXFMTjRmdVZwamVHTm14SEZyT2poNmkxUzhKSkxpVzBBb3RDUVJMX1NuanFROGZ6aC1USGRCbjlFcElEdGVJZUJzWHRHaV9HejBYTkl6R3p1MFE?oc=5",
-          "new": true
+          "new": false
         },
         {
           "date": "2026-12-16 08:49",
           "title": "Teva launches interchangeable biosimilars Ponlimsi and Degevma in USA - The Pharma Letter",
           "source": "The Pharma Letter",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU0ZsZDlOdnh2T3UwOU1vVnhVMDZTcmVLQ1g2YkU5dTRBRXhjcExfbHdWTU1WSmVlbUdmMWZSRlVyaURSTzFvcG84bmlwaGloV2J5QmhUYU1uRS1ORUsxTmlqdWxubnlEc0pWTXhQVm5GTDVBeUtiZlJpbDBBNC1SLTBQNGtqR0Q3d3k4cER0S2xfaFJZcUROc05aWVl0RnlGTldqZTJsNzd3QnVtM3l1SWVVbTNVWkdXZEE?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-12-16 13:04",
-          "title": "Tellorah Ag Formed From TEVA and Lakeshore Ag - iGrow News",
-          "source": "iGrow News",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnVHJqVEY2MWdMNzY4NlFWVldSME9YWE5ONk1UcUFMY0IwQ2hyYkZFeGtkOWxVcXNNSDdXV3ZEUWNtQWNieHZiMHF6cTBtYmFXZWZsZG84aXNLQQ?oc=5",
-          "new": true
-        },
-        {
-          "date": "2026-12-10 23:50",
-          "title": "Teva: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2FoclZ2UUFjWnY3bHB0b0QyOVk1am5GNlVWeUZqQlJ0c2QwdldTV2J6Q0ZKQk1FUmxkLVhubDFpa2NSbXVWVU5vdndjU2FibW9PcW5xZW1CX0J4MHRibDVHbEg4UlJ5MlRmd2pXbTV2bnB4bjVzcmxNcHpGVVBtdUc1WXBWamxTME83NmtXdkFZWDkt?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-12-16 09:11",
-          "title": "Is Teva Pharmaceutical Industries (TEVA) Cheap On Its Denosumab Biosimilar Launches? - Simply Wall St",
-          "source": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS0NpZTV2ZzNBZ2hteWF5a3BIcHAweVZpT2NTUjlza3hxeE1kR1Bua1pKeWI5bTFvbEltUTVkeE1EMDREQ002SHU4N3hKSUpCbDMzeU1zSUg4ZGFvOGxKbFRtOFJFWnkyckhhSUFyYlU4Z2tzcUZ0X1NhQklPdU1aQVA5Ty1tWVNGQVlkaEtrWExaZDhvTzQ1UFl6R2hLNENESmV6SGd5UGFzUjhEVzNzdXpyVW8tRzlzWXllaGhVS0VnWDgxMmpXaFdzNUZQVHNLTTlmcVdSYnh2aG5QY0xUWlhsejVhUjJmNnY2Q3ZXYmNBeWxX0gH6AUFVX3lxTE5zZVMxMFFXUXdvaW90QWw0ZHpJdkE5elhEb1dnZWxBZ2xYekJ2aXc4aDdZbVdLTU42V2tDX3dNZlc4c2QzdF9sWmlLSm1oZ2pJSVEyUnhiSk4zdTdLemdXSXdyX09oZ0tZSTd2a0pyaFFLWmo5SzQ3ZGhwOXllM2VieGJxZDAyUzl6N3VKUGJwdC1BUjgwQjFkNUxGc0V4MVJidXQ4cGtIaEtTRVlEVUlfSlVmcWJuVkVQTGlyNFpCcS1XbDlZY0JUdkppb2FXRXo4TUw4b3ZORHFrQk91Y09ZQkdpeFNHQmFESmw4cXFDOG1LY1R6YmJNQWc?oc=5",
           "new": false
         },
         {
@@ -3190,11 +3131,18 @@
           "new": false
         },
         {
-          "date": "2026-12-16 17:20",
-          "title": "Teva Executive VP Hughes Plans Sale of 134,877 Shares | TEVA SEC Filing - Form 144 - StockTitan",
-          "source": "StockTitan",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORkhlZDBoeHFQdkxGYnF6cm94YkZkeGx6Q1o1ZGxPOElUeElobHBGdzZGLWZudDBMaWRJb0N1b2xQQmNScWhHWmhOVjQ2WjBPUTY2WHJHRDFlQzdzWWlxOXBBWDJHcGFYVG9ES0x1cm4zelBIOVM1QkFwcW1hTGNhNVRkalVfYnVZWU5oUEFXNDhYc3VwMUtFaXdnUXNCa3ZhN2JaWklCcXFvaTdJdjNOZg?oc=5",
-          "new": true
+          "date": "2026-12-16 13:12",
+          "title": "Teva Attacks Boehringer's UK IP For $9.7B Diabetes Drug - Law360",
+          "source": "Law360",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS096SWxvS2JjOXlycF91TTZaRnFzZ3FVc0hvMzh6d1BGaG9kWUkwVGxidEVGdl9NczQydkt1ZU5IUnBOeW5TVHR5S1RxWXFWSTRRamJMazlqajAwdXRmTE1YUXE4VndxWlg3YlJtSEtOb3Brb0lNLUJmLXhpdHh5OGZLem1kVVVTdVk4UUZ4WTB5T0hNN1l4ejlR0gFWQVVfeXFMTjRmdVZwamVHTm14SEZyT2poNmkxUzhKSkxpVzBBb3RDUVJMX1NuanFROGZ6aC1USGRCbjlFcElEdGVJZUJzWHRHaV9HejBYTkl6R3p1MFE?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-16 13:04",
+          "title": "Tellorah Ag Formed From TEVA and Lakeshore Ag - iGrow News",
+          "source": "iGrow News",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnVHJqVEY2MWdMNzY4NlFWVldSME9YWE5ONk1UcUFMY0IwQ2hyYkZFeGtkOWxVcXNNSDdXV3ZEUWNtQWNieHZiMHF6cTBtYmFXZWZsZG84aXNLQQ?oc=5",
+          "new": false
         },
         {
           "date": "2026-12-15 13:17",
@@ -3204,11 +3152,25 @@
           "new": false
         },
         {
-          "date": "2026-12-16 17:47",
-          "title": "Form 144 TEVA PHARMACEUTICAL INDUSTRIES LTD For: 16 December By Investing.com - Investing.com Canada",
-          "source": "Investing.com Canada",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2liaDFxS3NaOUM3Tng1V3BFeEF1R3UzVVBJb21lc2dld2Vvc1d2d3ZjUHVtUW5paTBUUnRuZ3hGekxLYXFKeGh3Y0c4cEladURZNjJ3SE9wVlJ4R1BVdlVkWWk5TElzakV6cUd4T0poMTNINC1HS2V5SFFfQUJldFpELXI3blllTmkzeXkxakp0ZjQ3ZGExN21JajJPbjUwS3hpV0w5N2p5YnRLR20xT3RFSHYzWXZjd3pNYw?oc=5",
-          "new": true
+          "date": "2026-11-20 08:00",
+          "title": "Chutes & Ladders—Teva loses R&D head as innovation pivot advances - Fierce Biotech",
+          "source": "Fierce Biotech",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yeFJEWWxCQmZGTk4zcmpYVXlMbzZ2MnJYNEV0dk1NOU4weldVY3RlZkk1NkRUNVV1NDhOUXBYX0NaV3J0MXA5SU1pWDg0WDdyT3dsSERNR2MtSlFQSUYxdWFEa0htZS1jQjVhMVNDdk9YUGY2QlF3cGdPcw?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-11-30 08:00",
+          "title": "Teva’s CEO Just Sold Another 250,000 Shares After a 54% Run in Teva Stock - Yahoo Finance",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcnNNTGNWVDRyRTVwZXlROUdQLW13dno4a0dJMUlQWGQ5RFBCY05ReE5xVWMtRmRpTnE1ZE1HZU5KYzFpWno2R1F4NHljOEhhazRFaks5dzV0aFhkZl8xWVRxVFJoekdickNwdl9mdnhrdDZVRFQ1UURmZVdUU01pNFk4Z3RkWllDUTZUUG4yNUZ0N2hkOFE?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-10-27 07:00",
+          "title": "Teva telegraphs 61 job cuts amid plans to close 'underutilized' New Jersey plant - Fierce Pharma",
+          "source": "Fierce Pharma",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTJaWFZVWTJ6bG9vR2Q4TnVlWEU5c1lqZUM3d3VGcHQwbVVhbFJzcWJRVnQwZjdYeXdkaVVhNUNNNXlEVFVibnhXdDM0TjNNcTU3R0owTlFWVWpQdG1vZzc2ZHpyS3AydV84RXBPbER6cE5CR0dKNVdfUVFzSVFwZ195RE5pV094dHYxWTZsUUR3NF9DSkNhTlhVVTVjYzVSMUpjY0NmWExoRzRkdVM5eQ?oc=5",
+          "new": false
         }
       ],
       "pipeline": []
@@ -3249,6 +3211,41 @@
       ],
       "google_news": [
         {
+          "date": "2026-09-03 07:00",
+          "title": "Novartis MS pill beats older drug in trials, boosts pipeline hopes - Reuters",
+          "source": "Reuters",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaXR3MVBBdGtxMGJRSVQ0NHRoOENMQUdlYWpYWndIazBDb2docE50TkRPd25ENkRqckRmVGs4ZUs4dm01R0RKUFU5dnBOdlJHYWxMa2ZSUmE5bksyYTNpRFdGQkVsRkNxSE15c0RIMF85Y0VkMExPaUJfb1hjZ2t6T18tTWpZTUYta2JMSjZDZjZHeWoyODQ2N1lQN3RWQ0lpLXlRNTlQc01qTUxBRjcwVFNDaXRMVWVtNURkUGNVSlk2bnJrd2ZhNTRLTFlZVFRWZEZ0QnNOOHk3UFdF?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-10-21 07:00",
+          "title": "ADCAN Pharma boosts Pharmaceutical Localization in collaboration with MS Pharma - intlbm",
+          "source": "intlbm",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFg5MFJUb2RVWFpQcVBMS1hQbGVMS0NGc1JobE4zYklwRGlsdkxXZDF6ZU9qTV9NRXRsSGdDbmNza0NfWDNqVFBIR25PUzVDcklrMkJpXzhESHJCSUR4d0NkOFpydUp3YjlKYWZjRGVSZTMySGpGMlF2YXNHRHR3cWxzQ05YbF8yRzNvRnl4dWJUbUttWjZSanYwQll4a3daRU93amkwbTBPYlFNLUlv?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-09-10 07:00",
+          "title": "Retension Pharmaceuticals Appoints LeAnne Bloedon, M.S., RD, as EVP of Clinical Development and Operations, and Kevin Schutz, PharmD, as VP Regulatory Affairs - Business Wire",
+          "source": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPMFhTTzBlT1B0S0FYVkZfb29uVnp6QmN5NGh3R2dFMElYNWYya0x5MzMzMmttLS02M0FyUzdXSXhMZk1vOGc1bHBEemptc213U04zSnhHdTZqQkJYYlJOQkx5NWx2N1F6UnpYZUtjdGJqQ0xGcVd0VDZJR1hKcnhUcW1zYkJ1U3NZbVRMMzlFeDhVNXdkVEc5YWpTc1RTRTUxaGVRSFVjY3hHQmQxWGxncVpfZU8zcUxudy04Vi1QOHZRMFcwNmNsU2N0YmstTWp0TDBVMFNLUnlPeEF4UUhrQmNiY2hjcUlmb3lKQjhSVWx0cUxhNmpTM0QwRVZIeTVXanVDOEJHcHJvYjRsU3RjVmlBcHlfMmUwUDdiMzdzSkZYR3V3SEFEU205ZnV6clNZSnVZ?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-07-23 07:00",
+          "title": "As patents expire, fampridine is cleared for NHS use in MS - pharmaphorum",
+          "source": "pharmaphorum",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VcW5XTm8wS1FjUUgtbkJhTWZ3YmM3eTlHUV9MRzF3SHgtcm5GejhqV1djcno3aFBWT0tEOGtjMUFyME5IanVubFp2aFI5OEdOTGFrWnl0dVlNWWw2OUY4V0VwaURNMzRhOWdjaTJJY0FqRHh0Uk81bFBfU2ZXeUU?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-08-11 07:00",
+          "title": "'My Health in My School' initiative signs health education pact with MS Pharma - وكالة الانباء الاردنية",
+          "source": "وكالة الانباء الاردنية",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFFhNE5EbURISDhFaWFtNnNXZFE1enVoWnd3ZGdHcXlCS1prM1pfTlR2Skh6QllUbkg1WDFKWkJlcDBwbzdWRHZJVVZxY0RqQ2NmeDM5c0pXRDJ0X0ZRUE9OWGhPN2hMR0IzRXhCNWdINHJITDl5TFkyeUJ5ZXZqZkNLak5qQmt3akc2MmJMZ2dtM2M4RnZTRDJGRUF3T1NqMTFfbXY4dXRXT2xXWlE?oc=5",
+          "new": false
+        },
+        {
           "date": "2026-05-20 07:00",
           "title": "MS Pharma wins investment from Olayan Financing - The Pharma Letter",
           "source": "The Pharma Letter",
@@ -3270,41 +3267,6 @@
           "new": false
         },
         {
-          "date": "2026-10-21 07:00",
-          "title": "ADCAN Pharma boosts Pharmaceutical Localization in collaboration with MS Pharma - intlbm",
-          "source": "intlbm",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFg5MFJUb2RVWFpQcVBMS1hQbGVMS0NGc1JobE4zYklwRGlsdkxXZDF6ZU9qTV9NRXRsSGdDbmNza0NfWDNqVFBIR25PUzVDcklrMkJpXzhESHJCSUR4d0NkOFpydUp3YjlKYWZjRGVSZTMySGpGMlF2YXNHRHR3cWxzQ05YbF8yRzNvRnl4dWJUbUttWjZSanYwQll4a3daRU93amkwbTBPYlFNLUlv?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-06-16 07:00",
-          "title": "Jordan: Ali Sharif Zu'bi Advises Olayan Financing Company on Strategic Equity Investment in MS Pharma - IFLR",
-          "source": "IFLR",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX1djM1JNWmZCdy02UzNpOXJxbkhSbTZCcGYxQkw5TlZBS3c4ajZTeThPdmJ3Wk1tTUk0OVM3MjVmUmY1LTRyNWtrdUFLOU1fZ2tQZWNWeGFIUWlJQXI4LXBGcFhSQS1wQlhEak5qZ2ZuY3FEMkZDWG9XTXhHMk1JZHZxMGFBM1h5WE5jbHVMQVRtWGJPenh1SDZFcE1ucVpmVFR4MHVvQ1VzcExzTkF0dF9ySTl0YnR2Mlhha3lGcXdNbFBlNFNDZTFVYmNiT2JoQUlTWm5SNGNxOFpLeGFGMHhzVDloRGpRdDI5S3N4ODc?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-05-18 07:00",
-          "title": "MS Pharma secures strategic minority investment from Olayan Financing Company - The Jordan News Agency - وكالة الانباء الاردنية",
-          "source": "وكالة الانباء الاردنية",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaVMxUVAxYi1mQ3NSWTQya0hUbnFMa3h3MWNCSk5CZ21STDdfbTJiZGF2UElYdUlJZ0dCS080NW1yVmt6Zkx1TUdkdHEydWRja2NBclVqNWRsUlRqZnk4MG1udTNOeC1pd29lRDVHc3FzcWh5SkVycWppV1pzdXVDN0JBSTF5V2pmZnBXMXNhbjZELVhJUFFrTXpHWjRZSGVXSUxDZXk3NmtqZw?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-06-30 07:00",
-          "title": "Petition · Stop big pharma from taking our essential Multiple Sclerosis medications off the PBS. - Australia - Change.org",
-          "source": "Change.org",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXVjRG52cXdUN296UXdqRWtVOUVWNEp3N0JIMnVoU2h4QVI3NFMza1FkTmFzU0NYamlaZVUxdFdxWk03MUdFMHhzeFZyc2VKOExDa0FKV2M4VW9FUjBKTDhSenFIVHE0bDU2M1oxd2Q3Z3NwT2JMaExpSEdidGk0dW9EUGNjUDdjVXc2UFJlS2pPcU01b25mTGlMb1FlNk9UR1MyZmJZZmRDVkJqZ3c?oc=5",
-          "new": false
-        },
-        {
-          "date": "2026-09-10 07:00",
-          "title": "Retension Pharmaceuticals Appoints LeAnne Bloedon, M.S., RD, as EVP of Clinical Development and Operations, and Kevin Schutz, PharmD, as VP Regulatory Affairs - Business Wire",
-          "source": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPMFhTTzBlT1B0S0FYVkZfb29uVnp6QmN5NGh3R2dFMElYNWYya0x5MzMzMmttLS02M0FyUzdXSXhMZk1vOGc1bHBEemptc213U04zSnhHdTZqQkJYYlJOQkx5NWx2N1F6UnpYZUtjdGJqQ0xGcVd0VDZJR1hKcnhUcW1zYkJ1U3NZbVRMMzlFeDhVNXdkVEc5YWpTc1RTRTUxaGVRSFVjY3hHQmQxWGxncVpfZU8zcUxudy04Vi1QOHZRMFcwNmNsU2N0YmstTWp0TDBVMFNLUnlPeEF4UUhrQmNiY2hjcUlmb3lKQjhSVWx0cUxhNmpTM0QwRVZIeTVXanVDOEJHcHJvYjRsU3RjVmlBcHlfMmUwUDdiMzdzSkZYR3V3SEFEU205ZnV6clNZSnVZ?oc=5",
-          "new": false
-        },
-        {
           "date": "2025-09-02 07:00",
           "title": "MS Pharma and Polpharma Biologics Partner to Expand Biosimilar Access in MENA - BioPharm International",
           "source": "BioPharm International",
@@ -3312,10 +3274,10 @@
           "new": false
         },
         {
-          "date": "2026-07-10 07:00",
-          "title": "Teva and Polpharma Biologics sign global licensing deal for Ocrevus biosimilar candidate - Manufacturing Chemist",
-          "source": "Manufacturing Chemist",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcXZHbW54bnRMS2kzLXBrNVpuOV9jQXdjbGNoT2REZEg3a3Q3N1VEcHJUU3JKS3NlenNsVl83eC1BTGFiUndoZk9PUFV5SlhGenQ4ZUpTekpBZWxrQkhzYzJyTXhWSXMzczN1eWlfZE5Bd09wbWVMbHJVeTJTRDFVcGVsaUs2dG9fbGZxbzA1Zmlnb0t5MkFubjZqWW9zNzg?oc=5",
+          "date": "2026-07-11 07:00",
+          "title": "Disputed Questions On Enforceable Debt & Endorsements Post Part-Payments Cannot Be Conclusively... - Verdictum",
+          "source": "Verdictum",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLU1XZUVoZWlIR0QxenJIV2V6X3Z6TXJTSEpkX3ZRdFQzd1hqVjJGQnhCbzJLZUdTRl9WRlpMWUxMWEM2aGJvS05SemV6X3MzMDhPN2dPd29weDNDUkw3eVJzc1ZvSWJuR2Q5by1NdGNWeWlSSnVMVXlqRlhRNThsR0pUU0k5dEEyRWNqcWswOWZYWHFWTDlmeFZvSFE5MnBYdTlIV1czR1RkYkVMdDlOLTV2WGxfdFBlYUJudU5keWg1T0FzdjA5eUNXaGtEbVNsOF9EM2kwTk50a1BGU3A3bDhYeFVVNHVvakpLMHlqU1hSaWRTOW9BNUpISTlPQXVzQk0wS3llM2PSAY4CQVVfeXFMT01Kbk1WeVVOV1k5V2RlY0Q0NEZsdG04ekdwWUowYUt5VWxLSUVXbEpfTVJEYWtISjRvTlpOZjZ3bkM5dHg4RWd2Q1J0ZHFpZlJFOE9yc2MydjRUUkppRDZKLTd4cjdIT1ZyZ3p3UmpqcGVtQ0dLam1MeDZiUXI4RGEtVmhJV0RKOHp4WFBvYmdpZ19Za2VvMEdRNk1kZ2hDc3d3ekdXSDgtTzQxWElYTUZMX2I1WFhFYjI2VlVVWWxseDFPeFdZbjM2blZhY3V6TGpBdDhNT3lJWE9SbWhnWmR1YWFGdkVFSWtsMTRVMThPTWtYbDR2ejRja3ZkMVgyd00xZmY2U09lai1kanRn?oc=5",
           "new": false
         }
       ],
@@ -3401,13 +3363,6 @@
           "new": false
         },
         {
-          "date": "2026-12-15 01:51",
-          "title": "Korean drugmaker HK inno.N licenses K-CAB to Fuji Pharma in Japan - 더파마뉴스",
-          "source": "더파마뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKV2NUY1E1OVdwZ0tXM3hoUUlmLWQ1bVZIRjE3bm9lYmE4NzZfT3Q2dXNJLTBNSjZTTHkyN3JfQ3BLM2QtMWVZS0ZjbmhIeW1BVlZIVkMxdjE3RV9ObmdmUUxvNFVVN1BrcEItM1h2cTFwZG8?oc=5",
-          "new": false
-        },
-        {
           "date": "2026-12-15 05:26",
           "title": "HK inno.N licenses K-CAB to Fuji Pharma for development and sales in Japan - Chosunbiz",
           "source": "Chosunbiz",
@@ -3422,17 +3377,17 @@
           "new": false
         },
         {
-          "date": "2026-12-15 01:49",
-          "title": "HK Inno.N Enters Japan with K-CAB Deal - Businesskorea",
-          "source": "Businesskorea",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAteXh6QTV1clZYRWVOOUdLS0FRU1dXd3k0eTJCOGNQbXF6eEIzS19XZWVwSVY3Ty1BTG1PZ3E4aWtOS0E1UnVMMEh6bW1xNDQxQUFZakdLQjlFZHZvYXFTWi04NUdNSXd3aVgtUC1ydjB5QVhJ?oc=5",
-          "new": false
-        },
-        {
           "date": "2026-12-15 02:38",
           "title": "HK inno.N Signs Fuji Pharma Deal for K-CAB in Japan's 1.6 Trillion-Won Market - 매일경제",
           "source": "매일경제",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWV3pFSzdMSFprSFFEenUxdUtDeVRWRG1SZGFTTlVQdVFuc0t2WVhCaE1hWk1SbVZuT1lNeTJ5RTJCZVdIUmJ2MVZpNA?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-15 01:49",
+          "title": "HK Inno.N Enters Japan with K-CAB Deal - Businesskorea",
+          "source": "Businesskorea",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAteXh6QTV1clZYRWVOOUdLS0FRU1dXd3k0eTJCOGNQbXF6eEIzS19XZWVwSVY3Ty1BTG1PZ3E4aWtOS0E1UnVMMEh6bW1xNDQxQUFZakdLQjlFZHZvYXFTWi04NUdNSXd3aVgtUC1ydjB5QVhJ?oc=5",
           "new": false
         },
         {
@@ -3454,6 +3409,13 @@
           "title": "Fuji Pharma Co falls 2.99% in Friday's session - Global Banking & Finance Review",
           "source": "Global Banking & Finance Review",
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOUtXM2x2SV9aTTNNWHl0S0YyVHkxM0dkWVBYUjBmaVVqT1p3OC03aVFlTUg5Y2szemtQbmE0RC13bE94R1JPM1N2X0VKVWRuUGtzOHFmLU0xOHp0Q2RVaVJ0TWFWUHJpR3Y0a3VkRXNRcW1uazdEdFVyemhtRV9LeEVJTWItdw?oc=5",
+          "new": false
+        },
+        {
+          "date": "2026-12-15 09:55",
+          "title": "HK inno.N Licenses K-CAB to Japan in ₩53.1 Billion Deal, Takes On ₩940 Billion P-CAB Market Head-On - BigGo Finance",
+          "source": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GMmtWYnNZNUYzM1lZZG0xU050WkdRanpKdkc1NFBucmZTb2RTaThkZkMwRVRKMk1kR3ljZVZJS21seDlTb2JIb3k4SHBpWXctWU5teGRFWXJqNXE0LXpsNjhNbzljaHNNQ3pBdGVYR3ZRdjBid1E?oc=5",
           "new": false
         }
       ],

@@ -1,15 +1,42 @@
 {
-  "last_updated": "2026-12-17 06:17:01 IST",
+  "last_updated": "2026-12-17 14:38:34 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
         {
-          "title": "Hemophilia B patients await access to gene therapy that could end lifelong injections",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34223",
-          "category": "People",
-          "author": "Kim Yun-mi",
-          "date": "12.17 15:05",
+          "title": "Huonslab wins Korean approval for recombinant hyaluronidase, its 1st in-house developed drug",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34233",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.17 17:10",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Hanmi Pharmaceutical names R&D chief Choi In-young as new CEO amid management turmoil",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34230",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.17 16:33",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "HK inno.N signs €530 million K-CAB licensing deal with Menarini covering 47 countries",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34228",
+          "category": "Pharma",
+          "author": "Kwon Min-seon",
+          "date": "12.17 15:31",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "ROKIT Healthcare, ROKIT Genomics file 7 patent applications targeting MASH, aging",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34227",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.17 15:27",
           "new": false,
           "tag": "Pipeline"
         },
@@ -29,7 +56,7 @@
           "author": "Kim Yoon-mi",
           "date": "12.17 10:36",
           "new": false,
-          "tag": "Other"
+          "tag": "FDA Approval"
         },
         {
           "title": "Celltrion expands into eye diseases in Brazil with Eydenzelt launch",
@@ -48,69 +75,6 @@
           "date": "12.16 16:48",
           "new": false,
           "tag": "Collaboration"
-        },
-        {
-          "title": "Huons targets growing high-concentration artificial tears market with exclusive NEUL deal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34210",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 14:18",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Onconic seeks H. pylori indication for Jaqbo just weeks after first Chinese approval",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34207",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 13:43",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "[ASH 2026] Hanmi's tuspetinib combination shows 79.4% composite complete remission rate in newly diagnosed AML",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34206",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.16 13:17",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "JW Holdings enters AI-powered lab automation market through exclusive deal with China’s XtalPi",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34203",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 10:20",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Celltrion’s experimental FcRn inhibitor lowers IgG levels in primates",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34205",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.16 10:18",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Hugel looks beyond toxins and fillers with US regenerative aesthetics deal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34202",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 09:36",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "L’Oréal’s venture fund, Weiss deepen bets on Korea’s OliX with ￦45 bil. investment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34201",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 18:18",
-          "new": false,
-          "tag": "Financial"
         }
       ]
     }

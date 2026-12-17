@@ -1,9 +1,89 @@
 {
-  "last_updated": "2026-12-17 06:17:01 IST",
+  "last_updated": "2026-12-17 14:38:34 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Only 1 in 5 children with infantile spasms achieve favorable developmental outcomes by age 3: study",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34235",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.17 17:45",
+          "new": false
+        },
+        {
+          "title": "Samsung Medical Center surgeon becomes 1st Korean in 12 years to join International Hip Society",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34234",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.17 17:39",
+          "new": false
+        },
+        {
+          "title": "Huonslab wins Korean approval for recombinant hyaluronidase, its 1st in-house developed drug",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34233",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.17 17:10",
+          "new": false
+        },
+        {
+          "title": "Korea expands support for physician-scientists, aims to train 1,000 medical AI specialists by 2029",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34232",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.17 17:05",
+          "new": false
+        },
+        {
+          "title": "Korea tightens propofol dosing limits, ADHD drug prescribing rules",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34231",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.17 16:44",
+          "new": false
+        },
+        {
+          "title": "Hanmi Pharmaceutical names R&D chief Choi In-young as new CEO amid management turmoil",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34230",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.17 16:33",
+          "new": false
+        },
+        {
+          "title": "Dong Wha Pharm taps K-pop group RESCENE for first CuLip ad campaign",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34229",
+          "category": "K-Beauty",
+          "author": "Kwon Min-seon",
+          "date": "12.17 15:48",
+          "new": false
+        },
+        {
+          "title": "HK inno.N signs €530 million K-CAB licensing deal with Menarini covering 47 countries",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34228",
+          "category": "Pharma",
+          "author": "Kwon Min-seon",
+          "date": "12.17 15:31",
+          "new": false
+        },
+        {
+          "title": "ROKIT Healthcare, ROKIT Genomics file 7 patent applications targeting MASH, aging",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34227",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.17 15:27",
+          "new": false
+        },
+        {
+          "title": "Ewha Medical Center partners with Japan’s NCGG on dementia research",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34226",
+          "category": "Hospital",
+          "author": "Kim Eun-young",
+          "date": "12.17 15:17",
+          "new": false
+        },
         {
           "title": "Aortic diameter alone may not be enough to guide aortic replacement during valve surgery: study",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34220",
@@ -82,86 +162,6 @@
           "category": "Hospital",
           "author": "Koh Jung Min",
           "date": "12.16 14:54",
-          "new": false
-        },
-        {
-          "title": "Ewha Mokdong Hospital upgrades cardiac cath lab to improve emergency care",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34211",
-          "category": "Hospital",
-          "author": "Kim Eun-young",
-          "date": "12.16 14:26",
-          "new": false
-        },
-        {
-          "title": "Huons targets growing high-concentration artificial tears market with exclusive NEUL deal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34210",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 14:18",
-          "new": false
-        },
-        {
-          "title": "Korea’s drug reviewers hear firsthand what rare disease treatments mean to patients and families",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34209",
-          "category": "Policy",
-          "author": "Kwon Min-seon",
-          "date": "12.16 14:08",
-          "new": false
-        },
-        {
-          "title": "Onconic seeks H. pylori indication for Jaqbo just weeks after first Chinese approval",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34207",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 13:43",
-          "new": false
-        },
-        {
-          "title": "[ASH 2026] Hanmi's tuspetinib combination shows 79.4% composite complete remission rate in newly diagnosed AML",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34206",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.16 13:17",
-          "new": false
-        },
-        {
-          "title": "JW Holdings enters AI-powered lab automation market through exclusive deal with China’s XtalPi",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34203",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 10:20",
-          "new": false
-        },
-        {
-          "title": "Celltrion’s experimental FcRn inhibitor lowers IgG levels in primates",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34205",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.16 10:18",
-          "new": false
-        },
-        {
-          "title": "Hugel looks beyond toxins and fillers with US regenerative aesthetics deal",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34202",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 09:36",
-          "new": false
-        },
-        {
-          "title": "L’Oréal’s venture fund, Weiss deepen bets on Korea’s OliX with ￦45 bil. investment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34201",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 18:18",
-          "new": false
-        },
-        {
-          "title": "K-beauty’s global boom gets a boost as Indonesia, Vietnam and China ease regulatory barriers",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34200",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "12.15 17:10",
           "new": false
         }
       ]
