@@ -1,9 +1,89 @@
 {
-  "last_updated": "2026-12-17 14:38:34 IST",
+  "last_updated": "2026-12-18 05:43:45 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Korean regulator targets 38 sellers over false fertility claims",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34248",
+          "category": "Policy",
+          "author": "Kim Yoon-mi",
+          "date": "12.18 14:32",
+          "new": false
+        },
+        {
+          "title": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34247",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.18 13:40",
+          "new": false
+        },
+        {
+          "title": "New Hanmi Pharmaceutical CEO calls for unity, principles and performance in first message",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34246",
+          "category": "Pharma",
+          "author": "Kwon Min-seon",
+          "date": "12.18 13:38",
+          "new": false
+        },
+        {
+          "title": "What will it take for more Korean physicians to pursue careers in research?",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34244",
+          "category": "Policy",
+          "author": "Kim Eun-young",
+          "date": "12.18 13:33",
+          "new": false
+        },
+        {
+          "title": "G2GBIO licenses long-acting dementia drug to G.L. Pharma in deal worth up to $99 million",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34243",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.18 12:51",
+          "new": false
+        },
+        {
+          "title": "Amorepacific wins inaugural Ban Ki-moon Award for Global Environment Contribution",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34239",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.18 11:37",
+          "new": false
+        },
+        {
+          "title": "[Reporter’s Notebook] Must patients take to the streets every time another daraxonrasib emerges?",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34241",
+          "category": "Opinion",
+          "author": "Kim Yun-mi",
+          "date": "12.18 11:25",
+          "new": false
+        },
+        {
+          "title": "Handok-backed Rezolute’s ersodetug shows 88% response rate in phase 3 tumor hyperinsulinism trial",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34240",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.18 11:00",
+          "new": false
+        },
+        {
+          "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34238",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.18 10:27",
+          "new": false
+        },
+        {
+          "title": "What zombie movies can teach us about outbreak preparedness",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34237",
+          "category": "Life science",
+          "author": "Song Soo-youn",
+          "date": "12.18 09:54",
+          "new": false
+        },
         {
           "title": "Only 1 in 5 children with infantile spasms achieve favorable developmental outcomes by age 3: study",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34235",
@@ -82,86 +162,6 @@
           "category": "Hospital",
           "author": "Kim Eun-young",
           "date": "12.17 15:17",
-          "new": false
-        },
-        {
-          "title": "Aortic diameter alone may not be enough to guide aortic replacement during valve surgery: study",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34220",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.17 15:12",
-          "new": false
-        },
-        {
-          "title": "Hemophilia B patients await access to gene therapy that could end lifelong injections",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34223",
-          "category": "People",
-          "author": "Kim Yun-mi",
-          "date": "12.17 15:05",
-          "new": false
-        },
-        {
-          "title": "[Global Pharma Leadership Voices] Sustainability: Bridging innovation and the future in the age of AI",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34222",
-          "category": "Opinion",
-          "author": "Lee Jin-a",
-          "date": "12.17 11:28",
-          "new": false
-        },
-        {
-          "title": "JW Pharmaceutical to tap microgravity in space for AI-driven drug discovery",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34218",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.17 10:41",
-          "new": false
-        },
-        {
-          "title": "Roche launches liver cancer detection algorithm as Korea’s 1st digital in vitro diagnostic device under new law",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34217",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.17 10:36",
-          "new": false
-        },
-        {
-          "title": "Celltrion expands into eye diseases in Brazil with Eydenzelt launch",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34219",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.17 10:35",
-          "new": false
-        },
-        {
-          "title": "GI Innovation seeks progress in drug licensing talks at JP Morgan Healthcare Conference",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34216",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.16 16:48",
-          "new": false
-        },
-        {
-          "title": "Korea, Taiwan and Japan strengthen cooperation on kidney disease management",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34215",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.16 16:12",
-          "new": false
-        },
-        {
-          "title": "Bill would require foreign-trained nurses to pass preliminary exam for Korean licensure",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34213",
-          "category": "Policy",
-          "author": "Lim Su-min",
-          "date": "12.16 15:41",
-          "new": false
-        },
-        {
-          "title": "[Interview] IBD treatments are restoring patients’ lives, but Korea’s reimbursement rules still delay access",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34212",
-          "category": "Hospital",
-          "author": "Koh Jung Min",
-          "date": "12.16 14:54",
           "new": false
         }
       ]

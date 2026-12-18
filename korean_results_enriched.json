@@ -1,9 +1,36 @@
 {
-  "last_updated": "2026-12-17 14:38:34 IST",
+  "last_updated": "2026-12-18 05:43:45 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "G2GBIO licenses long-acting dementia drug to G.L. Pharma in deal worth up to $99 million",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34243",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.18 12:51",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "Handok-backed Rezolute’s ersodetug shows 88% response rate in phase 3 tumor hyperinsulinism trial",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34240",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.18 11:00",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34238",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.18 10:27",
+          "new": false,
+          "tag": "FDA Approval"
+        },
         {
           "title": "Huonslab wins Korean approval for recombinant hyaluronidase, its 1st in-house developed drug",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34233",
@@ -12,15 +39,6 @@
           "date": "12.17 17:10",
           "new": false,
           "tag": "FDA Approval"
-        },
-        {
-          "title": "Hanmi Pharmaceutical names R&D chief Choi In-young as new CEO amid management turmoil",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34230",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.17 16:33",
-          "new": false,
-          "tag": "Other"
         },
         {
           "title": "HK inno.N signs €530 million K-CAB licensing deal with Menarini covering 47 countries",
@@ -39,42 +57,6 @@
           "date": "12.17 15:27",
           "new": false,
           "tag": "Pipeline"
-        },
-        {
-          "title": "JW Pharmaceutical to tap microgravity in space for AI-driven drug discovery",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34218",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.17 10:41",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Roche launches liver cancer detection algorithm as Korea’s 1st digital in vitro diagnostic device under new law",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34217",
-          "category": "Device/ICT",
-          "author": "Kim Yoon-mi",
-          "date": "12.17 10:36",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Celltrion expands into eye diseases in Brazil with Eydenzelt launch",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34219",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.17 10:35",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "GI Innovation seeks progress in drug licensing talks at JP Morgan Healthcare Conference",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34216",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.16 16:48",
-          "new": false,
-          "tag": "Collaboration"
         }
       ]
     }
