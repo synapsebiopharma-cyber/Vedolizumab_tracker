@@ -1,9 +1,153 @@
 {
-  "last_updated": "2026-12-20 13:41:56 IST",
+  "last_updated": "2026-12-21 17:06:13 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "AriBio finalizes $4.7 bil. Alzheimer's drug deal with Fosun Pharma",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34272",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.21 18:11",
+          "new": false
+        },
+        {
+          "title": "JW Pharmaceutical wins Korean nod for phase 3 bofanglutide trial in type 2 diabetes",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34271",
+          "category": "Pharma",
+          "author": "Kwon Min-seon",
+          "date": "12.21 17:19",
+          "new": false
+        },
+        {
+          "title": "Korea tightens quarantine measures after China reports 3 MERS cases, 1 death",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34270",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.21 17:15",
+          "new": false
+        },
+        {
+          "title": "SD Biosensor, 3 other Korean firms face recalls over inaccurate blood glucose readings",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34268",
+          "category": "Policy",
+          "author": "Kim Yoon-mi",
+          "date": "12.21 16:34",
+          "new": false
+        },
+        {
+          "title": "Fine dust forecasts could save Korea $75 million annually in emergency medical costs: study",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34269",
+          "category": "Hospital",
+          "author": "Kim Eun-young",
+          "date": "12.21 16:28",
+          "new": false
+        },
+        {
+          "title": "Korea University Guro Hospital surpasses 7,000 robotic surgeries",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34267",
+          "category": "Hospital",
+          "author": "Lim Su-min",
+          "date": "12.21 15:29",
+          "new": false
+        },
+        {
+          "title": "CG Bio gains MDSAP certification to support global medical device expansion",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34266",
+          "category": "Device/ICT",
+          "author": "Kwon Min-seon",
+          "date": "12.21 15:12",
+          "new": false
+        },
+        {
+          "title": "[Editor’s Column] What we gain from what we regret",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34265",
+          "category": "Opinion",
+          "author": "Kim Yoon-mi",
+          "date": "12.21 15:01",
+          "new": false
+        },
+        {
+          "title": "CHA Bundang's pediatric emergency observation unit earns high caregiver satisfaction scores",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34264",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.21 14:29",
+          "new": false
+        },
+        {
+          "title": "Korea’s heart attack paradox: Mortality rates fall, but cases rise",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34263",
+          "category": "Hospital",
+          "author": "Kim Yun-mi",
+          "date": "12.21 14:23",
+          "new": false
+        },
+        {
+          "title": "Dermatologists explore aesthetic medicine’s role in postmenopausal well-being",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34262",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.21 14:05",
+          "new": false
+        },
+        {
+          "title": "Emergency imports could push up price of $41,000-a-month pancreatic cancer drug, MFDS says",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34261",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.21 13:28",
+          "new": false
+        },
+        {
+          "title": "ABL Bio to receive $6 mil. milestone from Compass for biliary cancer drug trial",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34260",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.21 13:01",
+          "new": false
+        },
+        {
+          "title": "JW Pharmaceutical launches diabetes combination drug Empagard in Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34259",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.21 11:25",
+          "new": false
+        },
+        {
+          "title": "Yuyu Pharma invests $116K in Hong Kong-Singapore pet food startup Buddy Bites",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34258",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.21 11:10",
+          "new": false
+        },
+        {
+          "title": "Biosolution seeks FDA clearance for phase 1/2 trial of knee cartilage cell therapy",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34255",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.21 10:54",
+          "new": false
+        },
+        {
+          "title": "Korea seeks deeper biopharma ties with China at BIOCHINA 2027",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34257",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.21 10:42",
+          "new": false
+        },
+        {
+          "title": "SK bioscience gets South Africa nod for infant RSV antibody trial",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34256",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.21 10:29",
+          "new": false
+        },
         {
           "title": "Myongji Hospital partners with ActiMedi on AI-powered clinical documentation, research",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34254",
@@ -18,150 +162,6 @@
           "category": "Hospital",
           "author": "Kim Kyoung-Won",
           "date": "12.18 16:27",
-          "new": false
-        },
-        {
-          "title": "Shorter TB treatment cuts dropout rate by two-thirds in drug-resistant patients",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34252",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.18 16:02",
-          "new": false
-        },
-        {
-          "title": "KoDHIA expands support for digital health firms seeking market access",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34251",
-          "category": "Device/ICT",
-          "author": "Kwon Min-seon",
-          "date": "12.18 15:53",
-          "new": false
-        },
-        {
-          "title": "Curocell taps NGeneBio to validate NGS-based lymphoma test for clinical trials",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34250",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.18 15:35",
-          "new": false
-        },
-        {
-          "title": "ROKIT Healthcare signs UAE pact for kidney regeneration technology",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34249",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.18 14:52",
-          "new": false
-        },
-        {
-          "title": "Korean regulator targets 38 sellers over false fertility claims",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34248",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.18 14:32",
-          "new": false
-        },
-        {
-          "title": "Korean bill seeks national kidney disease management system as annual dialysis costs hit $1.9 billion",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34247",
-          "category": "Policy",
-          "author": "Lim Su-min",
-          "date": "12.18 13:40",
-          "new": false
-        },
-        {
-          "title": "New Hanmi Pharmaceutical CEO calls for unity, principles and performance in first message",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34246",
-          "category": "Pharma",
-          "author": "Kwon Min-seon",
-          "date": "12.18 13:38",
-          "new": false
-        },
-        {
-          "title": "What will it take for more Korean physicians to pursue careers in research?",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34244",
-          "category": "Policy",
-          "author": "Kim Eun-young",
-          "date": "12.18 13:33",
-          "new": false
-        },
-        {
-          "title": "G2GBIO licenses long-acting dementia drug to G.L. Pharma in deal worth up to $99 million",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34243",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.18 12:51",
-          "new": false
-        },
-        {
-          "title": "Amorepacific wins inaugural Ban Ki-moon Award for Global Environment Contribution",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34239",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "12.18 11:37",
-          "new": false
-        },
-        {
-          "title": "[Reporter’s Notebook] Must patients take to the streets every time another daraxonrasib emerges?",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34241",
-          "category": "Opinion",
-          "author": "Kim Yun-mi",
-          "date": "12.18 11:25",
-          "new": false
-        },
-        {
-          "title": "Handok-backed Rezolute’s ersodetug shows 88% response rate in phase 3 tumor hyperinsulinism trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34240",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.18 11:00",
-          "new": false
-        },
-        {
-          "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34238",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.18 10:27",
-          "new": false
-        },
-        {
-          "title": "What zombie movies can teach us about outbreak preparedness",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34237",
-          "category": "Life science",
-          "author": "Song Soo-youn",
-          "date": "12.18 09:54",
-          "new": false
-        },
-        {
-          "title": "Only 1 in 5 children with infantile spasms achieve favorable developmental outcomes by age 3: study",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34235",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.17 17:45",
-          "new": false
-        },
-        {
-          "title": "Samsung Medical Center surgeon becomes 1st Korean in 12 years to join International Hip Society",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34234",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.17 17:39",
-          "new": false
-        },
-        {
-          "title": "Huonslab wins Korean approval for recombinant hyaluronidase, its 1st in-house developed drug",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34233",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.17 17:10",
-          "new": false
-        },
-        {
-          "title": "Korea expands support for physician-scientists, aims to train 1,000 medical AI specialists by 2029",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34232",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.17 17:05",
           "new": false
         }
       ]
