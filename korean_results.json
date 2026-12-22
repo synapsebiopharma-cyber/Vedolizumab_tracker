@@ -1,9 +1,89 @@
 {
-  "last_updated": "2026-12-21 17:06:13 IST",
+  "last_updated": "2026-12-22 06:55:59 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Enhertu remains unreimbursed for HER2-low metastatic breast cancer in Korea despite coverage in 40 countries",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34284",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.22 15:54",
+          "new": false
+        },
+        {
+          "title": "AI ‘safety net’ catches brain abnormalities missed by existing AI in emergency CT scans",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34283",
+          "category": "Hospital",
+          "author": "Kim Yoon-mi",
+          "date": "12.22 15:30",
+          "new": false
+        },
+        {
+          "title": "Daewoong wins Korea approval for presbyopia eye drops, entering ophthalmology market",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34282",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.22 14:56",
+          "new": false
+        },
+        {
+          "title": "Korea aims to develop homegrown vaccines within 100 days of a future pandemic",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34280",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.22 14:31",
+          "new": false
+        },
+        {
+          "title": "GLP-1 obesity drugs not linked to higher overall risk of sight-threatening eye complications: study",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34279",
+          "category": "Hospital",
+          "author": "Kwak Sung-sun",
+          "date": "12.22 13:57",
+          "new": false
+        },
+        {
+          "title": "Celltrion to file US IND for quadruple-action obesity drug CT-G32 in January",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34278",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.22 13:32",
+          "new": false
+        },
+        {
+          "title": "Laseroptek gets FDA 510(k) clearance for solid-state vascular laser",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34275",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.22 11:05",
+          "new": false
+        },
+        {
+          "title": "Korean Liver Cancer Association backs global call to prioritize liver cancer in national policies",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34277",
+          "category": "Hospital",
+          "author": "Kim Yun-mi",
+          "date": "12.22 10:50",
+          "new": false
+        },
+        {
+          "title": "Medytox launches Neuramis hyaluronic acid fillers in China",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34276",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.22 10:44",
+          "new": false
+        },
+        {
+          "title": "SK Biopharmaceuticals doses 1st patient in phase 1 trial of radiopharmaceutical SKL35501",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34273",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.22 10:03",
+          "new": false
+        },
         {
           "title": "AriBio finalizes $4.7 bil. Alzheimer's drug deal with Fosun Pharma",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34272",
@@ -82,86 +162,6 @@
           "category": "Hospital",
           "author": "Kim Yun-mi",
           "date": "12.21 14:23",
-          "new": false
-        },
-        {
-          "title": "Dermatologists explore aesthetic medicine’s role in postmenopausal well-being",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34262",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 14:05",
-          "new": false
-        },
-        {
-          "title": "Emergency imports could push up price of $41,000-a-month pancreatic cancer drug, MFDS says",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34261",
-          "category": "Policy",
-          "author": "Kwon Min-seon",
-          "date": "12.21 13:28",
-          "new": false
-        },
-        {
-          "title": "ABL Bio to receive $6 mil. milestone from Compass for biliary cancer drug trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34260",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.21 13:01",
-          "new": false
-        },
-        {
-          "title": "JW Pharmaceutical launches diabetes combination drug Empagard in Korea",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34259",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 11:25",
-          "new": false
-        },
-        {
-          "title": "Yuyu Pharma invests $116K in Hong Kong-Singapore pet food startup Buddy Bites",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34258",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.21 11:10",
-          "new": false
-        },
-        {
-          "title": "Biosolution seeks FDA clearance for phase 1/2 trial of knee cartilage cell therapy",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34255",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 10:54",
-          "new": false
-        },
-        {
-          "title": "Korea seeks deeper biopharma ties with China at BIOCHINA 2027",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34257",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 10:42",
-          "new": false
-        },
-        {
-          "title": "SK bioscience gets South Africa nod for infant RSV antibody trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34256",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.21 10:29",
-          "new": false
-        },
-        {
-          "title": "Myongji Hospital partners with ActiMedi on AI-powered clinical documentation, research",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34254",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.18 16:36",
-          "new": false
-        },
-        {
-          "title": "Korea needs coordinated care to tackle childhood obesity, researchers say",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34253",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.18 16:27",
           "new": false
         }
       ]

@@ -1,9 +1,63 @@
 {
-  "last_updated": "2026-12-21 17:06:13 IST",
+  "last_updated": "2026-12-22 06:55:59 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Enhertu remains unreimbursed for HER2-low metastatic breast cancer in Korea despite coverage in 40 countries",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34284",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.22 15:54",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "Daewoong wins Korea approval for presbyopia eye drops, entering ophthalmology market",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34282",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.22 14:56",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Celltrion to file US IND for quadruple-action obesity drug CT-G32 in January",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34278",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.22 13:32",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "Laseroptek gets FDA 510(k) clearance for solid-state vascular laser",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34275",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.22 11:05",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Medytox launches Neuramis hyaluronic acid fillers in China",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34276",
+          "category": "K-Beauty",
+          "author": "Kim Yoon-mi",
+          "date": "12.22 10:44",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "SK Biopharmaceuticals doses 1st patient in phase 1 trial of radiopharmaceutical SKL35501",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34273",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.22 10:03",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
         {
           "title": "AriBio finalizes $4.7 bil. Alzheimer's drug deal with Fosun Pharma",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34272",
@@ -19,51 +73,6 @@
           "category": "Pharma",
           "author": "Kwon Min-seon",
           "date": "12.21 17:19",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "SD Biosensor, 3 other firm faces recalls over inaccurate blood glucose readings",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34268",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 16:34",
-          "new": false,
-          "tag": "Inspection"
-        },
-        {
-          "title": "ABL Bio to receive $6 mil. milestone from Compass for biliary cancer drug trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34260",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.21 13:01",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "JW Pharmaceutical launches diabetes combination drug Empagard in Korea",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34259",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 11:25",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Biosolution seeks FDA clearance for phase 1/2 trial of knee cartilage cell therapy",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34255",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 10:54",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "SK bioscience gets South Africa nod for infant RSV antibody trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34256",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.21 10:29",
           "new": false,
           "tag": "Clinical Trial"
         }
