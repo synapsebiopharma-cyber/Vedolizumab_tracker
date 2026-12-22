@@ -1,9 +1,49 @@
 {
-  "last_updated": "2026-12-22 06:55:59 IST",
+  "last_updated": "2026-12-22 15:17:14 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "[Reporter’s Notebook] ChatGPT got me to the ER. Then I ignored it.",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34288",
+          "category": "Opinion",
+          "author": "Kim Ji-hye",
+          "date": "12.22 18:04",
+          "new": false
+        },
+        {
+          "title": "SNUH researchers propose precision medicine approach to diabetic kidney disease",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34287",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.22 16:48",
+          "new": false
+        },
+        {
+          "title": "Korea triples production facility size limit in advanced medical complexes",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34286",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.22 16:34",
+          "new": false
+        },
+        {
+          "title": "IVIM Technology, KBSI to develop intravital imaging platform for AI-discovered drugs",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34281",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.22 16:10",
+          "new": false
+        },
+        {
+          "title": "SMC professor named president-elect of Asia Pacific Society for Immunodeficiencies",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34285",
+          "category": "Hospital",
+          "author": "Kim Eun-young",
+          "date": "12.22 15:58",
+          "new": false
+        },
         {
           "title": "Enhertu remains unreimbursed for HER2-low metastatic breast cancer in Korea despite coverage in 40 countries",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34284",
@@ -122,46 +162,6 @@
           "category": "Hospital",
           "author": "Kim Eun-young",
           "date": "12.21 16:28",
-          "new": false
-        },
-        {
-          "title": "Korea University Guro Hospital surpasses 7,000 robotic surgeries",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34267",
-          "category": "Hospital",
-          "author": "Lim Su-min",
-          "date": "12.21 15:29",
-          "new": false
-        },
-        {
-          "title": "CG Bio gains MDSAP certification to support global medical device expansion",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34266",
-          "category": "Device/ICT",
-          "author": "Kwon Min-seon",
-          "date": "12.21 15:12",
-          "new": false
-        },
-        {
-          "title": "[Editor’s Column] What we gain from what we regret",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34265",
-          "category": "Opinion",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 15:01",
-          "new": false
-        },
-        {
-          "title": "CHA Bundang's pediatric emergency observation unit earns high caregiver satisfaction scores",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34264",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 14:29",
-          "new": false
-        },
-        {
-          "title": "Korea’s heart attack paradox: Mortality rates fall, but cases rise",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34263",
-          "category": "Hospital",
-          "author": "Kim Yun-mi",
-          "date": "12.21 14:23",
           "new": false
         }
       ]
