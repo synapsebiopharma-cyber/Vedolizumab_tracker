@@ -1,15 +1,24 @@
 {
-  "last_updated": "2026-12-23 06:23:02 IST",
+  "last_updated": "2026-12-23 15:07:25 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
         {
-          "title": "Y-Biologics taps former Roche executive to accelerate global licensing deals",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34296",
+          "title": "SK bioscience to withdraw Korean approval for its first Covid-19 vaccine",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34309",
           "category": "Bio",
-          "author": "Kim Yun-mi",
-          "date": "12.23 15:09",
+          "author": "Kim Yoon-mi",
+          "date": "12.23 17:34",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "Dong-A ST, US biotech Interon team up to develop oral alternatives to cytokine-targeting biologics",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34307",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.23 17:16",
           "new": false,
           "tag": "Collaboration"
         },
@@ -30,33 +39,6 @@
           "date": "12.23 10:52",
           "new": false,
           "tag": "Inspection"
-        },
-        {
-          "title": "Daewoong wins Korea approval for presbyopia eye drops, entering ophthalmology market",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34282",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.22 14:56",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Celltrion to file US IND for quadruple-action obesity drug CT-G32 in January",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34278",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.22 13:32",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Laseroptek gets FDA 510(k) clearance for solid-state vascular laser",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34275",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.22 11:05",
-          "new": false,
-          "tag": "FDA Approval"
         }
       ]
     }

@@ -1,9 +1,73 @@
 {
-  "last_updated": "2026-12-23 06:23:02 IST",
+  "last_updated": "2026-12-23 15:07:25 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "SK bioscience to withdraw Korean approval for its first Covid-19 vaccine",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34309",
+          "category": "Bio",
+          "author": "Kim Yoon-mi",
+          "date": "12.23 17:34",
+          "new": false
+        },
+        {
+          "title": "Korea to relocate 18 healthcare agencies, including NECA, outside of the Seoul metro region",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34308",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.23 17:19",
+          "new": false
+        },
+        {
+          "title": "Dong-A ST, US biotech Interon team up to develop oral alternatives to cytokine-targeting biologics",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34307",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.23 17:16",
+          "new": false
+        },
+        {
+          "title": "GE HealthCare partners with Flonics on 4D flow MRI tech",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34305",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.23 16:57",
+          "new": false
+        },
+        {
+          "title": "Boramae Medical Center opens urethral reconstruction center for complex stricture cases",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34304",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.23 16:35",
+          "new": false
+        },
+        {
+          "title": "Korea's bioethics panel calls for allowing terminally ill patients to forgo life-sustaining treatment",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34303",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.23 16:27",
+          "new": false
+        },
+        {
+          "title": "Myongji Hospital wins 2 awards for smart medical direction in emergency care",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34302",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.23 15:43",
+          "new": false
+        },
+        {
+          "title": "Korea targets 30 healthcare technologies for development, from autonomous surgical robots to AI",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34301",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.23 15:24",
+          "new": false
+        },
         {
           "title": "Korea mandates data registration for government-funded healthcare R&D",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34295",
@@ -98,70 +162,6 @@
           "category": "Device/ICT",
           "author": "Kim Ji-hye",
           "date": "12.22 16:10",
-          "new": false
-        },
-        {
-          "title": "SMC professor named president-elect of Asia Pacific Society for Immunodeficiencies",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34285",
-          "category": "Hospital",
-          "author": "Kim Eun-young",
-          "date": "12.22 15:58",
-          "new": false
-        },
-        {
-          "title": "Enhertu remains unreimbursed for HER2-low metastatic breast cancer in Korea despite coverage in 40 countries",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34284",
-          "category": "Policy",
-          "author": "Lim Su-min",
-          "date": "12.22 15:54",
-          "new": false
-        },
-        {
-          "title": "AI ‘safety net’ catches brain abnormalities missed by existing AI in emergency CT scans",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34283",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.22 15:30",
-          "new": false
-        },
-        {
-          "title": "Daewoong wins Korea approval for presbyopia eye drops, entering ophthalmology market",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34282",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.22 14:56",
-          "new": false
-        },
-        {
-          "title": "Korea aims to develop homegrown vaccines within 100 days of a future pandemic",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34280",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.22 14:31",
-          "new": false
-        },
-        {
-          "title": "GLP-1 obesity drugs not linked to higher overall risk of sight-threatening eye complications: study",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34279",
-          "category": "Hospital",
-          "author": "Kwak Sung-sun",
-          "date": "12.22 13:57",
-          "new": false
-        },
-        {
-          "title": "Celltrion to file US IND for quadruple-action obesity drug CT-G32 in January",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34278",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.22 13:32",
-          "new": false
-        },
-        {
-          "title": "Laseroptek gets FDA 510(k) clearance for solid-state vascular laser",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34275",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.22 11:05",
           "new": false
         }
       ]
