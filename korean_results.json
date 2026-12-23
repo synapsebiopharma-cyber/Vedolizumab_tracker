@@ -1,9 +1,73 @@
 {
-  "last_updated": "2026-12-22 15:17:14 IST",
+  "last_updated": "2026-12-23 06:23:02 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Korea mandates data registration for government-funded healthcare R&D",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34295",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.23 15:19",
+          "new": false
+        },
+        {
+          "title": "Y-Biologics taps former Roche executive to accelerate global licensing deals",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34296",
+          "category": "Bio",
+          "author": "Kim Yun-mi",
+          "date": "12.23 15:09",
+          "new": false
+        },
+        {
+          "title": "Korean rival to da Vinci surgical robot faces approval delay as regulator requests clinical data",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34298",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.23 14:58",
+          "new": false
+        },
+        {
+          "title": "Korea fast-tracks obesity drug that outperformed semaglutide in interim phase 2 trial",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34299",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.23 14:51",
+          "new": false
+        },
+        {
+          "title": "Mounjaro’s rise puts Korea’s obesity surgery market on a diet",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34294",
+          "category": "Hospital",
+          "author": "Kim Eun-young",
+          "date": "12.23 11:17",
+          "new": false
+        },
+        {
+          "title": "Kolon Life Science eyes US drug ingredient market after FDA inspection",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34292",
+          "category": "Life science",
+          "author": "Kim Yoon-mi",
+          "date": "12.23 10:52",
+          "new": false
+        },
+        {
+          "title": "Viatris Korea brings AI innovators together to reshape cardiovascular care",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34290",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.23 10:16",
+          "new": false
+        },
+        {
+          "title": "[Global Pharma Leadership Voices] No patient should be left behind because of how their disease is classified",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34289",
+          "category": "Opinion",
+          "author": "Christoph Hamann",
+          "date": "12.23 09:46",
+          "new": false
+        },
         {
           "title": "[Reporter’s Notebook] ChatGPT got me to the ER. Then I ignored it.",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34288",
@@ -98,70 +162,6 @@
           "category": "Device/ICT",
           "author": "Kim Ji-hye",
           "date": "12.22 11:05",
-          "new": false
-        },
-        {
-          "title": "Korean Liver Cancer Association backs global call to prioritize liver cancer in national policies",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34277",
-          "category": "Hospital",
-          "author": "Kim Yun-mi",
-          "date": "12.22 10:50",
-          "new": false
-        },
-        {
-          "title": "Medytox launches Neuramis hyaluronic acid fillers in China",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34276",
-          "category": "K-Beauty",
-          "author": "Kim Yoon-mi",
-          "date": "12.22 10:44",
-          "new": false
-        },
-        {
-          "title": "SK Biopharmaceuticals doses 1st patient in phase 1 trial of radiopharmaceutical SKL35501",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34273",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.22 10:03",
-          "new": false
-        },
-        {
-          "title": "AriBio finalizes $4.7 bil. Alzheimer's drug deal with Fosun Pharma",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34272",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.21 18:11",
-          "new": false
-        },
-        {
-          "title": "JW Pharmaceutical wins Korean nod for phase 3 bofanglutide trial in type 2 diabetes",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34271",
-          "category": "Pharma",
-          "author": "Kwon Min-seon",
-          "date": "12.21 17:19",
-          "new": false
-        },
-        {
-          "title": "Korea tightens quarantine measures after China reports 3 MERS cases, 1 death",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34270",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.21 17:15",
-          "new": false
-        },
-        {
-          "title": "SD Biosensor, 3 other Korean firms face recalls over inaccurate blood glucose readings",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34268",
-          "category": "Policy",
-          "author": "Kim Yoon-mi",
-          "date": "12.21 16:34",
-          "new": false
-        },
-        {
-          "title": "Fine dust forecasts could save Korea $75 million annually in emergency medical costs: study",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34269",
-          "category": "Hospital",
-          "author": "Kim Eun-young",
-          "date": "12.21 16:28",
           "new": false
         }
       ]
