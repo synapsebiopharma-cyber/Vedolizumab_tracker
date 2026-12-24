@@ -1,9 +1,45 @@
 {
-  "last_updated": "2026-12-23 15:07:25 IST",
+  "last_updated": "2026-12-24 06:31:33 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Lilly's Kisunla approved in Korea for early Alzheimer's",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34323",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.24 15:07",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "CG MedTech targets 2027 clinical trials for injectable human dermal matrix device",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34322",
+          "category": "Device/ICT",
+          "author": "Kwon Min-seon",
+          "date": "12.24 15:00",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "Hanmi Pharm wins Korean approval for 160 mg enzalutamide tablet for prostate cancer",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34319",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.24 14:01",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Dong-A ST joins Lilly’s AI drug discovery network as Korean participation grows",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34314",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.24 13:28",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "SK bioscience to withdraw Korean approval for its first Covid-19 vaccine",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34309",
@@ -11,7 +47,7 @@
           "author": "Kim Yoon-mi",
           "date": "12.23 17:34",
           "new": false,
-          "tag": "Pipeline"
+          "tag": "Other"
         },
         {
           "title": "Dong-A ST, US biotech Interon team up to develop oral alternatives to cytokine-targeting biologics",
@@ -23,22 +59,13 @@
           "tag": "Collaboration"
         },
         {
-          "title": "Korea fast-tracks obesity drug that outperformed semaglutide in interim phase 2 trial",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34299",
-          "category": "Pharma",
+          "title": "GE HealthCare partners with Flonics on 4D flow MRI tech",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34305",
+          "category": "Device/ICT",
           "author": "Kim Ji-hye",
-          "date": "12.23 14:51",
+          "date": "12.23 16:57",
           "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "Kolon Life Science eyes US drug ingredient market after FDA inspection",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34292",
-          "category": "Life science",
-          "author": "Kim Yoon-mi",
-          "date": "12.23 10:52",
-          "new": false,
-          "tag": "Inspection"
+          "tag": "Collaboration"
         }
       ]
     }
