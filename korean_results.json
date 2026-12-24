@@ -1,9 +1,33 @@
 {
-  "last_updated": "2026-12-24 06:31:33 IST",
+  "last_updated": "2026-12-24 15:03:16 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "SNUH denies murder allegations involving late Hyosung honorary chairman",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34326",
+          "category": "Hospital",
+          "author": "Koh Jung Min",
+          "date": "12.24 17:16",
+          "new": false
+        },
+        {
+          "title": "FDA extends import alert to Huons’ second plant, clouding US export recovery",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34321",
+          "category": "Pharma",
+          "author": "Kim Yoon-mi",
+          "date": "12.24 15:46",
+          "new": false
+        },
+        {
+          "title": "Korea’s diabetes drug reimbursement expansion faces delays over pricing negotiations",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34325",
+          "category": "Policy",
+          "author": "Kwon Min-seon",
+          "date": "12.24 15:34",
+          "new": false
+        },
         {
           "title": "JW Bio Science installs automated tissue embedding system at GC Labs",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34324",
@@ -138,30 +162,6 @@
           "category": "Pharma",
           "author": "Kim Yoon-mi",
           "date": "12.23 17:16",
-          "new": false
-        },
-        {
-          "title": "GE HealthCare partners with Flonics on 4D flow MRI tech",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34305",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.23 16:57",
-          "new": false
-        },
-        {
-          "title": "Boramae Medical Center opens urethral reconstruction center for complex stricture cases",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34304",
-          "category": "Hospital",
-          "author": "Kim Kyoung-Won",
-          "date": "12.23 16:35",
-          "new": false
-        },
-        {
-          "title": "Korea's bioethics panel calls for allowing terminally ill patients to forgo life-sustaining treatment",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34303",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.23 16:27",
           "new": false
         }
       ]
