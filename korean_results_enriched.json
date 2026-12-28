@@ -1,9 +1,27 @@
 {
-  "last_updated": "2026-12-27 14:47:23 IST",
+  "last_updated": "2026-12-28 07:06:25 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Celltrion adds blood cancer drug in Japan with Truxima approval",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34331",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.28 12:16",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Hugel wins nods for botulinum toxin in Türkiye and HA filler in Brazil",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34329",
+          "category": "K-Beauty",
+          "author": "Kim Ji-hye",
+          "date": "12.28 11:29",
+          "new": false,
+          "tag": "FDA Approval"
+        },
         {
           "title": "FDA extends import alert to Huons’ second plant, clouding US export recovery",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34321",
@@ -12,15 +30,6 @@
           "date": "12.24 15:46",
           "new": false,
           "tag": "Inspection"
-        },
-        {
-          "title": "JW Bio Science installs automated tissue embedding system at GC Labs",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34324",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 15:12",
-          "new": false,
-          "tag": "Collaboration"
         },
         {
           "title": "Lilly's Kisunla approved in Korea for early Alzheimer's",
@@ -41,15 +50,6 @@
           "tag": "Clinical Trial"
         },
         {
-          "title": "Daewoong, Chong Kun Dang among 10 newly certified innovative drugmakers; all 15 biotech applicants rejected",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34320",
-          "category": "Pharma",
-          "author": "Kwon Min-seon",
-          "date": "12.24 14:17",
-          "new": false,
-          "tag": "Other"
-        },
-        {
           "title": "Hanmi Pharm wins Korean approval for 160 mg enzalutamide tablet for prostate cancer",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34319",
           "category": "Pharma",
@@ -64,24 +64,6 @@
           "category": "Pharma",
           "author": "Kim Yoon-mi",
           "date": "12.24 13:28",
-          "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "SK bioscience to withdraw Korean approval for its first Covid-19 vaccine",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34309",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.23 17:34",
-          "new": false,
-          "tag": "Pipeline"
-        },
-        {
-          "title": "Dong-A ST, US biotech Interon team up to develop oral alternatives to cytokine-targeting biologics",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34307",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.23 17:16",
           "new": false,
           "tag": "Collaboration"
         }
