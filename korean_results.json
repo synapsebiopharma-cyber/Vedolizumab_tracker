@@ -1,9 +1,137 @@
 {
-  "last_updated": "2026-12-28 07:06:25 IST",
+  "last_updated": "2026-12-29 15:58:35 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Korean cat YouTuber turns to kidney research after 8 years caring for sick pet",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34350",
+          "category": "Life science",
+          "author": "Kim Ji-hye",
+          "date": "12.29 17:22",
+          "new": false
+        },
+        {
+          "title": "Bill seeks to protect healthcare workers as 8 in 10 ER staff experience psychological trauma",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34349",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.29 16:46",
+          "new": false
+        },
+        {
+          "title": "Samsung Medison supplies 6 ultrasound systems to Seoul thyroid clinic",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34348",
+          "category": "Device/ICT",
+          "author": "Kim Ji-hye",
+          "date": "12.29 16:41",
+          "new": false
+        },
+        {
+          "title": "Yuhan licenses 3 allergy drugs aimed at the targets of Xolair and Dupixent",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34347",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.29 16:41",
+          "new": false
+        },
+        {
+          "title": "[Column] Anesthesia by Oriental doctors: Legendary master Hua Tuo reborn or a backdoor around licensing boundaries?",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34346",
+          "category": "Opinion",
+          "author": "Noh Dong-hun",
+          "date": "12.29 16:05",
+          "new": false
+        },
+        {
+          "title": "AriBio LAB to pair phase 2 shingles vaccine with LAMEDITECH's laser",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34345",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.29 15:32",
+          "new": false
+        },
+        {
+          "title": "Celltrion files to test myasthenia gravis injection in US and Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34344",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.29 15:15",
+          "new": false
+        },
+        {
+          "title": "Medical AI reimbursement debate weighs clinical value, costs and physicians’ roles",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34343",
+          "category": "Device/ICT",
+          "author": "Kwon Min-seon",
+          "date": "12.29 13:01",
+          "new": false
+        },
+        {
+          "title": "‘PV patients face 1-year reimbursement barrier despite prospects for treatment-free remission’",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34342",
+          "category": "Pharma",
+          "author": "Kim Yun-mi",
+          "date": "12.29 12:54",
+          "new": false
+        },
+        {
+          "title": "MSD’s Keytruda SC to be covered in Korea for 19 indications",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34341",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.29 12:11",
+          "new": false
+        },
+        {
+          "title": "US startup DoriNano develops cancer vaccine with Korean, Harvard technology",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34340",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.29 11:13",
+          "new": false
+        },
+        {
+          "title": "1 in 3 Koreans seeking health information uses generative AI, including 33% in their 60s",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34339",
+          "category": "Policy",
+          "author": "Kwak Sung-sun",
+          "date": "12.29 11:06",
+          "new": false
+        },
+        {
+          "title": "Courts split over doctors’ license revocation for DUI, prompting constitutional review",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34338",
+          "category": "Policy",
+          "author": "Kim Eun-young",
+          "date": "12.28 18:11",
+          "new": false
+        },
+        {
+          "title": "Kazakhstan extends fast-track route for Korean drugs beyond pilot",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34337",
+          "category": "Policy",
+          "author": "Kim Ji-hye",
+          "date": "12.28 17:31",
+          "new": false
+        },
+        {
+          "title": "Kolmar Korea becomes 1st cosmetics ODM firm to earn YouTube Silver Play Button",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34334",
+          "category": "K-Beauty",
+          "author": "Kim Ji-hye",
+          "date": "12.28 17:18",
+          "new": false
+        },
+        {
+          "title": "EU mandates drug supply safeguards to protect patients when drugmakers exit market",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34336",
+          "category": "Pharma",
+          "author": "Kim Yun-mi",
+          "date": "12.28 16:57",
+          "new": false
+        },
         {
           "title": "[2026 Year in Review] Korea expands treatment options, but access remains uneven",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34335",
@@ -13,7 +141,7 @@
           "new": false
         },
         {
-          "title": "Blood transfusions linked to higher infection, mortality risks after hip replacement: SBUBH study",
+          "title": "Blood transfusions linked to higher infection, mortality risks after hip replacement: SNUBH study",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34333",
           "category": "Hospital",
           "author": "Kim Ji-hye",
@@ -34,134 +162,6 @@
           "category": "Bio",
           "author": "Kim Ji-hye",
           "date": "12.28 12:16",
-          "new": false
-        },
-        {
-          "title": "Hugel wins nods for botulinum toxin in Türkiye and HA filler in Brazil",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34329",
-          "category": "K-Beauty",
-          "author": "Kim Ji-hye",
-          "date": "12.28 11:29",
-          "new": false
-        },
-        {
-          "title": "Korea's Lunit to supply AI for Egypt's national breast cancer screening",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34328",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.28 11:26",
-          "new": false
-        },
-        {
-          "title": "SNUH denies murder allegations involving late Hyosung honorary chairman",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34326",
-          "category": "Hospital",
-          "author": "Koh Jung Min",
-          "date": "12.24 17:16",
-          "new": false
-        },
-        {
-          "title": "FDA extends import alert to Huons’ second plant, clouding US export recovery",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34321",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 15:46",
-          "new": false
-        },
-        {
-          "title": "Korea’s diabetes drug reimbursement expansion faces delays over pricing negotiations",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34325",
-          "category": "Policy",
-          "author": "Kwon Min-seon",
-          "date": "12.24 15:34",
-          "new": false
-        },
-        {
-          "title": "JW Bio Science installs automated tissue embedding system at GC Labs",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34324",
-          "category": "Bio",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 15:12",
-          "new": false
-        },
-        {
-          "title": "Lilly's Kisunla approved in Korea for early Alzheimer's",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34323",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.24 15:07",
-          "new": false
-        },
-        {
-          "title": "CG MedTech targets 2027 clinical trials for injectable human dermal matrix device",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34322",
-          "category": "Device/ICT",
-          "author": "Kwon Min-seon",
-          "date": "12.24 15:00",
-          "new": false
-        },
-        {
-          "title": "Daewoong, Chong Kun Dang among 10 newly certified innovative drugmakers; all 15 biotech applicants rejected",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34320",
-          "category": "Pharma",
-          "author": "Kwon Min-seon",
-          "date": "12.24 14:17",
-          "new": false
-        },
-        {
-          "title": "Hanmi Pharm wins Korean approval for 160 mg enzalutamide tablet for prostate cancer",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34319",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 14:01",
-          "new": false
-        },
-        {
-          "title": "Pluvicto, subcutaneous Darzalex fail to clear initial reimbursement review in Korea; Imfinzi sees mixed results",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34318",
-          "category": "Policy",
-          "author": "You Ji-young",
-          "date": "12.24 13:58",
-          "new": false
-        },
-        {
-          "title": "SNUBH reports zero liver cancer surgery mortality, strong gastric cancer survival outcomes",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34313",
-          "category": "Hospital",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 13:42",
-          "new": false
-        },
-        {
-          "title": "Lotte Biologics’ Songdo Bio Campus earns ISO 45001, ISO 14001 certifications",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34317",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.24 13:32",
-          "new": false
-        },
-        {
-          "title": "Dong-A ST joins Lilly’s AI drug discovery network as Korean participation grows",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34314",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 13:28",
-          "new": false
-        },
-        {
-          "title": "[2026 Year in Review] Korean drugmakers make gains but face hurdles in global drug development",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34316",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.24 13:26",
-          "new": false
-        },
-        {
-          "title": "Korea to expand EMTs’ authority to administer epinephrine for anaphylaxis",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34315",
-          "category": "Policy",
-          "author": "Kwak Sung-sun",
-          "date": "12.24 11:36",
           "new": false
         }
       ]

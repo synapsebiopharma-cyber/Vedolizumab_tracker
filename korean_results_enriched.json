@@ -1,9 +1,54 @@
 {
-  "last_updated": "2026-12-28 07:06:25 IST",
+  "last_updated": "2026-12-29 15:58:35 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Yuhan licenses 3 allergy drugs aimed at the targets of Xolair and Dupixent",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34347",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.29 16:41",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "AriBio LAB to pair phase 2 shingles vaccine with LAMEDITECH's laser",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34345",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.29 15:32",
+          "new": false,
+          "tag": "Collaboration"
+        },
+        {
+          "title": "Celltrion files to test myasthenia gravis injection in US and Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34344",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.29 15:15",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "MSD’s Keytruda SC to be covered in Korea for 19 indications",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34341",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.29 12:11",
+          "new": false,
+          "tag": "Other"
+        },
+        {
+          "title": "US startup DoriNano develops cancer vaccine with Korean, Harvard technology",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34340",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.29 11:13",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "Celltrion adds blood cancer drug in Japan with Truxima approval",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34331",
@@ -12,60 +57,6 @@
           "date": "12.28 12:16",
           "new": false,
           "tag": "FDA Approval"
-        },
-        {
-          "title": "Hugel wins nods for botulinum toxin in Türkiye and HA filler in Brazil",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34329",
-          "category": "K-Beauty",
-          "author": "Kim Ji-hye",
-          "date": "12.28 11:29",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "FDA extends import alert to Huons’ second plant, clouding US export recovery",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34321",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 15:46",
-          "new": false,
-          "tag": "Inspection"
-        },
-        {
-          "title": "Lilly's Kisunla approved in Korea for early Alzheimer's",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34323",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.24 15:07",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "CG MedTech targets 2027 clinical trials for injectable human dermal matrix device",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34322",
-          "category": "Device/ICT",
-          "author": "Kwon Min-seon",
-          "date": "12.24 15:00",
-          "new": false,
-          "tag": "Clinical Trial"
-        },
-        {
-          "title": "Hanmi Pharm wins Korean approval for 160 mg enzalutamide tablet for prostate cancer",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34319",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 14:01",
-          "new": false,
-          "tag": "FDA Approval"
-        },
-        {
-          "title": "Dong-A ST joins Lilly’s AI drug discovery network as Korean participation grows",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34314",
-          "category": "Pharma",
-          "author": "Kim Yoon-mi",
-          "date": "12.24 13:28",
-          "new": false,
-          "tag": "Collaboration"
         }
       ]
     }
