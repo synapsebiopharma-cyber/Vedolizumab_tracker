@@ -1,9 +1,45 @@
 {
-  "last_updated": "2026-12-29 15:58:35 IST",
+  "last_updated": "2026-12-30 06:58:35 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Yuhan's AI platform to evaluate thousands of drug candidates at once",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34358",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.30 15:11",
+          "new": false,
+          "tag": "Pipeline"
+        },
+        {
+          "title": "JW Pharmaceutical cleared to take Gan & Lee's every-two-week GLP-1 into phase 3 obesity trial in Korea",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34357",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.30 15:10",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "Samsung Bioepis joins Formycon in FDA review for Keytruda biosimilar",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34355",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.30 14:29",
+          "new": false,
+          "tag": "FDA Approval"
+        },
+        {
+          "title": "Samsung Biologics' CDMO pact with European pharma nearly triples to $201M",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34351",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.30 11:49",
+          "new": false,
+          "tag": "Collaboration"
+        },
         {
           "title": "Yuhan licenses 3 allergy drugs aimed at the targets of Xolair and Dupixent",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34347",
@@ -11,7 +47,7 @@
           "author": "Kim Ji-hye",
           "date": "12.29 16:41",
           "new": false,
-          "tag": "Pipeline"
+          "tag": "Collaboration"
         },
         {
           "title": "AriBio LAB to pair phase 2 shingles vaccine with LAMEDITECH's laser",
@@ -20,7 +56,7 @@
           "author": "Kim Ji-hye",
           "date": "12.29 15:32",
           "new": false,
-          "tag": "Collaboration"
+          "tag": "Clinical Trial"
         },
         {
           "title": "Celltrion files to test myasthenia gravis injection in US and Korea",
@@ -47,16 +83,7 @@
           "author": "Kim Ji-hye",
           "date": "12.29 11:13",
           "new": false,
-          "tag": "Collaboration"
-        },
-        {
-          "title": "Celltrion adds blood cancer drug in Japan with Truxima approval",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34331",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.28 12:16",
-          "new": false,
-          "tag": "FDA Approval"
+          "tag": "Pipeline"
         }
       ]
     }
