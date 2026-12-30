@@ -1,9 +1,27 @@
 {
-  "last_updated": "2026-12-30 06:58:35 IST",
+  "last_updated": "2026-12-30 15:29:31 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "SK's cenobamate linked to fewer seizures in small emergency-treatment study",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34362",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.30 18:24",
+          "new": false,
+          "tag": "Clinical Trial"
+        },
+        {
+          "title": "Hengrui sheds FDA warning letter as liver cancer combo awaits 4th decision",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34359",
+          "category": "Pharma",
+          "author": "Kim Ji-hye",
+          "date": "12.30 16:30",
+          "new": false,
+          "tag": "Inspection"
+        },
         {
           "title": "Yuhan's AI platform to evaluate thousands of drug candidates at once",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34358",
@@ -66,24 +84,6 @@
           "date": "12.29 15:15",
           "new": false,
           "tag": "Clinical Trial"
-        },
-        {
-          "title": "MSD’s Keytruda SC to be covered in Korea for 19 indications",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34341",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.29 12:11",
-          "new": false,
-          "tag": "Other"
-        },
-        {
-          "title": "US startup DoriNano develops cancer vaccine with Korean, Harvard technology",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34340",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.29 11:13",
-          "new": false,
-          "tag": "Pipeline"
         }
       ]
     }
