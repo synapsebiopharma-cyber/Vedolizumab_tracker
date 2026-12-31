@@ -1,9 +1,81 @@
 {
-  "last_updated": "2026-12-30 15:29:31 IST",
+  "last_updated": "2026-12-31 07:00:28 IST",
   "sources": [
     {
       "source": "Korea Biomedical Review",
       "articles": [
+        {
+          "title": "Korea's new CDMO law swaps licensing for registration at export-only plants",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34371",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.31 15:07",
+          "new": false
+        },
+        {
+          "title": "Celltrion wins Korean nod for autoinjector version of J&J's Stelara biosimilar",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34370",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.31 14:39",
+          "new": false
+        },
+        {
+          "title": "Genmab lists Celltrion's Avastin biosimilar in phase 3 ovarian cancer ADC trial",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34366",
+          "category": "Bio",
+          "author": "Kim Ji-hye",
+          "date": "12.31 14:38",
+          "new": false
+        },
+        {
+          "title": "Korea launches ₩388 billion in policy funds to ease drug development financing bottlenecks",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34369",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.31 14:28",
+          "new": false
+        },
+        {
+          "title": "Cancer drug administration cut to 1 minute, but reimbursement system lags, SMC hematologist notes",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34368",
+          "category": "Policy",
+          "author": "Kim Yun-mi",
+          "date": "12.31 14:16",
+          "new": false
+        },
+        {
+          "title": "Israel grants world’s 1st approval of Alpha DaRT for pancreatic cancer",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34367",
+          "category": "Pharma",
+          "author": "Kim Kyoung-Won",
+          "date": "12.31 14:11",
+          "new": false
+        },
+        {
+          "title": "6 in 10 Koreans aged 50 or older have low bone density, warranting early intervention",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34365",
+          "category": "Policy",
+          "author": "Lee Chang-ho",
+          "date": "12.31 13:50",
+          "new": false
+        },
+        {
+          "title": "Doctors fear Japan’s GLP-1 pill approval could fuel Korean weight-loss drug tourism",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34364",
+          "category": "Hospital",
+          "author": "Kim Kyoung-Won",
+          "date": "12.31 13:43",
+          "new": false
+        },
+        {
+          "title": "State health insurer seeks to exercise judicial police powers in January, despite doctors’ vehement opposition",
+          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34363",
+          "category": "Policy",
+          "author": "Lim Su-min",
+          "date": "12.31 11:09",
+          "new": false
+        },
         {
           "title": "SK's cenobamate linked to fewer seizures in small emergency-treatment study",
           "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34362",
@@ -90,78 +162,6 @@
           "category": "Policy",
           "author": "Kwon Min-seon",
           "date": "12.30 11:47",
-          "new": false
-        },
-        {
-          "title": "KRPIA calls for overhaul of innovative drug value assessment, ICER threshold adjustments",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34352",
-          "category": "Pharma",
-          "author": "Kim Yun-mi",
-          "date": "12.30 11:10",
-          "new": false
-        },
-        {
-          "title": "Korean cat YouTuber turns to kidney research after 8 years caring for sick pet",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34350",
-          "category": "Life science",
-          "author": "Kim Ji-hye",
-          "date": "12.29 17:22",
-          "new": false
-        },
-        {
-          "title": "Bill seeks to protect healthcare workers as 8 in 10 ER staff experience psychological trauma",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34349",
-          "category": "Policy",
-          "author": "Lim Su-min",
-          "date": "12.29 16:46",
-          "new": false
-        },
-        {
-          "title": "Samsung Medison supplies 6 ultrasound systems to Seoul thyroid clinic",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34348",
-          "category": "Device/ICT",
-          "author": "Kim Ji-hye",
-          "date": "12.29 16:41",
-          "new": false
-        },
-        {
-          "title": "Yuhan licenses 3 allergy drugs aimed at the targets of Xolair and Dupixent",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34347",
-          "category": "Pharma",
-          "author": "Kim Ji-hye",
-          "date": "12.29 16:41",
-          "new": false
-        },
-        {
-          "title": "[Column] Anesthesia by Oriental doctors: Legendary master Hua Tuo reborn or a backdoor around licensing boundaries?",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34346",
-          "category": "Opinion",
-          "author": "Noh Dong-hun",
-          "date": "12.29 16:05",
-          "new": false
-        },
-        {
-          "title": "AriBio LAB to pair phase 2 shingles vaccine with LAMEDITECH's laser",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34345",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.29 15:32",
-          "new": false
-        },
-        {
-          "title": "Celltrion files to test myasthenia gravis injection in US and Korea",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34344",
-          "category": "Bio",
-          "author": "Kim Ji-hye",
-          "date": "12.29 15:15",
-          "new": false
-        },
-        {
-          "title": "Medical AI reimbursement debate weighs clinical value, costs and physicians’ roles",
-          "link": "https://www.koreabiomed.com/news/articleView.html?idxno=34343",
-          "category": "Device/ICT",
-          "author": "Kwon Min-seon",
-          "date": "12.29 13:01",
           "new": false
         }
       ]
